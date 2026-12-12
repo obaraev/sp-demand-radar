@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-12T15:29Z",
+ "updated": "2026-12-12T15:49Z",
  "mock": false,
- "category_today": "6_bens_reparos",
+ "category_today": "all",
  "status": "ok",
- "keywords_tracked": 400,
- "supply_checked": 15,
- "spend_month": 0.12,
+ "keywords_tracked": 2786,
+ "supply_checked": 636,
+ "spend_month": 1.17,
  "budget_month": 15,
  "spend_by_month": {
-  "2026-12": 0.12
+  "2026-12": 1.17
  },
  "categories": [
   "1_casa_reforma",
@@ -40,6 +40,29 @@
     "location resolved: Sao Paulo,State of Sao Paulo,Brazil = 1001773",
     "6_bens_reparos: 15176 suggestions, 400 kept after filters",
     "supply checks done: 15"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "category": "all",
+   "status": "ok",
+   "cost": 1.05,
+   "log": [
+    "run 2026-12-12T15:32:53Z",
+    "1_casa_reforma: 12524 suggestions, 400 kept after filters",
+    "1_casa_reforma: supply checks done: 30",
+    "2_saude_beleza: 12091 suggestions, 400 kept after filters",
+    "2_saude_beleza: supply checks done: 30",
+    "3_educacao_criancas: 7527 suggestions, 400 kept after filters",
+    "3_educacao_criancas: supply checks done: 30",
+    "4_pets: 8736 suggestions, 400 kept after filters",
+    "4_pets: supply checks done: 30",
+    "5_comida_eventos: 14154 suggestions, 400 kept after filters",
+    "5_comida_eventos: supply checks done: 30",
+    "6_bens_reparos: 15185 suggestions, 400 kept after filters",
+    "6_bens_reparos: supply checks done: 30",
+    "7_auto_servicos: 9083 suggestions, 400 kept after filters",
+    "7_auto_servicos: supply checks done: 30"
    ]
   }
  ]

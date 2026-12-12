@@ -21,10 +21,33 @@
     "6_bens_reparos: 15176 suggestions, 400 kept after filters",
     "supply checks done: 15"
    ]
+  },
+  {
+   "date": "2026-12-12",
+   "category": "all",
+   "status": "ok",
+   "cost": 1.05,
+   "log": [
+    "run 2026-12-12T15:32:53Z",
+    "1_casa_reforma: 12524 suggestions, 400 kept after filters",
+    "1_casa_reforma: supply checks done: 30",
+    "2_saude_beleza: 12091 suggestions, 400 kept after filters",
+    "2_saude_beleza: supply checks done: 30",
+    "3_educacao_criancas: 7527 suggestions, 400 kept after filters",
+    "3_educacao_criancas: supply checks done: 30",
+    "4_pets: 8736 suggestions, 400 kept after filters",
+    "4_pets: supply checks done: 30",
+    "5_comida_eventos: 14154 suggestions, 400 kept after filters",
+    "5_comida_eventos: supply checks done: 30",
+    "6_bens_reparos: 15185 suggestions, 400 kept after filters",
+    "6_bens_reparos: supply checks done: 30",
+    "7_auto_servicos: 9083 suggestions, 400 kept after filters",
+    "7_auto_servicos: supply checks done: 30"
+   ]
   }
  ],
  "spend": {
-  "2026-12": 0.12
+  "2026-12": 1.17
  },
  "location_code": 1001773
 }
