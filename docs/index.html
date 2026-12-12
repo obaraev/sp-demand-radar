@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SP Demand Radar</title>
+<meta name="robots" content="noindex">
+<style>
+  :root {
+    --bg: #f6f5f1; --card: #ffffff; --ink: #1c1b19; --muted: #6f6c64; --line: #e4e1d8;
+    --accent: #0f6e56; --accent-soft: #dcefe8; --warn: #b4541a; --warn-soft: #f8e6d8;
+    --bar: #0f6e56; --bar-bg: #ecebe5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#151513; --card:#1e1d1b; --ink:#ecebe6; --muted:#9d9a91; --line:#2f2e2a;
+      --accent:#4cc19b; --accent-soft:#173a30; --warn:#f0a06a; --warn-soft:#3a2516; --bar:#4cc19b; --bar-bg:#2a2926; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font: 14px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif; }
+  .wrap { max-width: 1240px; margin: 0 auto; padding: 28px 20px 60px; }
+  header h1 { font-size: 26px; margin: 0; letter-spacing: -0.02em; }
+  header p { margin: 4px 0 0; color: var(--muted); }
+  .banner { margin: 16px 0 0; padding: 10px 14px; border-radius: 8px; background: var(--warn-soft); color: var(--warn); }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; margin: 20px 0; }
+  .stat { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+  .stat .k { color: var(--muted); font-size: 12px; }
+  .stat .v { font-size: 20px; font-weight: 600; margin-top: 2px; font-variant-numeric: tabular-nums; }
+  .tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--line); margin-bottom: 14px; }
+  .tab { padding: 8px 14px; cursor: pointer; border: none; background: none; color: var(--muted);
+    font: inherit; border-bottom: 2px solid transparent; margin-bottom: -1px; }
+  .tab.on { color: var(--ink); border-bottom-color: var(--accent); font-weight: 600; }
+  .filters { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 12px; }
+  .filters input, .filters select { font: inherit; padding: 6px 10px; border: 1px solid var(--line);
+    border-radius: 7px; background: var(--card); color: var(--ink); }
+  .filters label { color: var(--muted); font-size: 13px; display: flex; gap: 6px; align-items: center; }
+  .count { color: var(--muted); font-size: 13px; margin-left: auto; }
+  table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line);
+    border-radius: 10px; overflow: hidden; }
+  th, td { padding: 8px 10px; text-align: left; border-bottom: 1px solid var(--line); white-space: nowrap; }
+  th { font-size: 12px; color: var(--muted); font-weight: 500; cursor: pointer; user-select: none; background: var(--card); }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  tr.row { cursor: pointer; }
+  tr.row:hover td { background: var(--bg); }
+  td.kw { white-space: normal; font-weight: 500; min-width: 220px; }
+  .chip { font-size: 11px; padding: 2px 7px; border-radius: 99px; background: var(--accent-soft); color: var(--accent); }
+  .new { font-size: 10px; padding: 1px 5px; border-radius: 4px; background: var(--warn-soft); color: var(--warn); margin-left: 6px; }
+  .sbar { display: inline-flex; align-items: center; gap: 8px; }
+  .sbar i { display: block; width: 60px; height: 6px; background: var(--bar-bg); border-radius: 3px; overflow: hidden; }
+  .sbar i b { display: block; height: 100%; background: var(--bar); }
+  .up { color: var(--accent); } .down { color: var(--warn); }
+  .detail td { background: var(--bg); white-space: normal; padding: 16px 18px; }
+  .dgrid { display: grid; grid-template-columns: 1fr 1fr 1.3fr; gap: 24px; }
+  @media (max-width: 900px) { .dgrid { grid-template-columns: 1fr; } }
+  .dgrid h4 { margin: 0 0 8px; font-size: 12px; color: var(--muted); font-weight: 500; text-transform: uppercase; letter-spacing: .04em; }
+  .comp { display: grid; grid-template-columns: 70px 1fr 34px; gap: 8px; align-items: center; margin: 5px 0; font-size: 13px; }
+  .comp i { height: 8px; background: var(--bar-bg); border-radius: 4px; overflow: hidden; }
+  .comp i b { display: block; height: 100%; background: var(--bar); }
+  .places { margin: 0; padding: 0; list-style: none; font-size: 13px; }
+  .places li { padding: 4px 0; border-bottom: 1px dashed var(--line); display: flex; justify-content: space-between; gap: 10px; }
+  .places li span:last-child { color: var(--muted); white-space: nowrap; }
+  a { color: var(--accent); }
+  .links { margin-top: 10px; font-size: 13px; display: flex; gap: 14px; }
+  .runs td { white-space: normal; font-size: 13px; }
+  .runs pre { margin: 0; white-space: pre-wrap; font-size: 12px; color: var(--muted); }
+  .ok { color: var(--accent); } .bad { color: var(--warn); }
+  footer { margin-top: 28px; color: var(--muted); font-size: 13px; max-width: 820px; }
+  footer code { background: var(--card); padding: 1px 5px; border-radius: 4px; border: 1px solid var(--line); }
+  .empty { padding: 30px; text-align: center; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>SP Demand Radar</h1>
+    <p>What São Paulo searches for, what it's worth, and how well it's served. Updated daily on its own.</p>
+  </header>
+  <div id="banner"></div>
+  <div class="stats" id="stats"></div>
+
+  <div class="tabs">
+    <button class="tab on" data-tab="leads">Leads</button>
+    <button class="tab" data-tab="pending">Pipeline (not yet supply-checked)</button>
+    <button class="tab" data-tab="runs">Run log</button>
+  </div>
+
+  <div id="view-list">
+    <div class="filters">
+      <input id="q" placeholder="Search keyword…" size="24">
+      <select id="cat"><option value="">All categories</option></select>
+      <label>Min volume <input id="minvol" type="number" value="0" step="100" style="width:90px"></label>
+      <label><input id="onlynew" type="checkbox"> New in last 7 days</label>
+      <span class="count" id="count"></span>
+    </div>
+    <table>
+      <thead><tr id="thead"></tr></thead>
+      <tbody id="tbody"></tbody>
+    </table>
+  </div>
+  <div id="view-runs" hidden>
+    <table class="runs"><thead><tr><th>Date</th><th>Category</th><th>Status</th><th class="num">Cost</th><th>Log</th></tr></thead>
+      <tbody id="runbody"></tbody></table>
+  </div>
+
+  <footer>
+    <p><b>How the score works (0–100).</b> Score = gap × (45% demand + 35% value + 20% growth).
+      <b>Demand</b>: monthly Google searches in São Paulo city (50 → 0, 20k+ → 1, log scale).
+      <b>Value</b>: what advertisers pay per click (US$0.35 → 0, US$8+ → 1). High CPC means each customer is worth a lot.
+      <b>Growth</b>: last 3 months vs the same months a year ago (flat = 0.5, doubled = 1).
+      <b>Gap</b>: from the top 20 Google Maps results: fewer than 5 results → 1; otherwise falls by ⅙ for every strong provider (★4.6+ with 100+ reviews).</p>
+    <p>A high score is a candidate, not a business: it can also mean nobody does it because it doesn't pay. Data: DataForSEO (Google Ads + Google Maps).</p>
+  </footer>
+</div>
+
+<script>
+const $ = s => document.querySelector(s);
+const fmt = n => n == null ? "–" : n >= 1000 ? (n/1000).toFixed(n >= 10000 ? 0 : 1) + "k" : String(n);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const catName = c => c.replace(/^\d+_/, "").replace(/_/g, " ");
+let META = {}, LEADS = [], PENDING = [], tab = "leads", sortKey = "score", sortDir = -1, open = null;
+
+const COLS = {
+  leads: [
+    ["score","Score",1],["keyword","Keyword",0],["category","Category",0],["volume","Searches/mo",1],
+    ["cpc","CPC US$",1],["growth","YoY",1],["strong","Strong providers",1],["avg","Avg ★",1],["weeks_seen","Weeks seen",1],["first_seen","First seen",0]],
+  pending: [
+    ["pre_score","Pre-score",1],["keyword","Keyword",0],["category","Category",0],["volume","Searches/mo",1],
+    ["cpc","CPC US$",1],["growth","YoY",1],["weeks_seen","Weeks seen",1],["first_seen","First seen",0]],
+};
+const val = (r, k) => k === "strong" ? r.supply?.strong : k === "avg" ? r.supply?.avg_rating : r[k];
+
+async function load() {
+  const get = f => fetch("data/" + f + "?t=" + Date.now()).then(r => r.ok ? r.json() : null).catch(() => null);
+  [META, LEADS, PENDING] = await Promise.all([get("meta.json"), get("leads.json"), get("pending.json")]);
+  META ||= {}; LEADS ||= []; PENDING ||= [];
+  if (META.mock) $("#banner").innerHTML = '<div class="banner">Showing <b>test data</b>. Real data appears after the first live run.</div>';
+  else if (META.status && META.status !== "ok") $("#banner").innerHTML = `<div class="banner">Last run status: <b>${esc(META.status)}</b>. See the run log.</div>`;
+  const spend = META.spend_month ?? 0, budget = META.budget_month ?? 0;
+  $("#stats").innerHTML = [
+    ["Last update", META.updated ? new Date(META.updated + (META.updated.endsWith("Z") ? "" : "Z")).toLocaleString() : "never"],
+    ["Today's category", META.category_today ? catName(META.category_today) : "–"],
+    ["Queries tracked", fmt(META.keywords_tracked)],
+    ["Supply-checked", fmt(META.supply_checked)],
+    ["Spend this month", `$${spend.toFixed(2)} / $${budget}`],
+  ].map(([k,v]) => `<div class="stat"><div class="k">${k}</div><div class="v">${esc(v)}</div></div>`).join("");
+  (META.categories || []).forEach(c => $("#cat").insertAdjacentHTML("beforeend", `<option value="${esc(c)}">${esc(catName(c))}</option>`));
+  render();
+}
+
+function rows() {
+  const q = $("#q").value.trim().toLowerCase(), cat = $("#cat").value, minv = +$("#minvol").value || 0;
+  const weekAgo = new Date(Date.now() - 7*864e5).toISOString().slice(0,10);
+  let list = (tab === "leads" ? LEADS : PENDING).filter(r =>
+    (!q || r.keyword.includes(q)) && (!cat || r.category === cat) && r.volume >= minv &&
+    (!$("#onlynew").checked || r.first_seen >= weekAgo));
+  return list.sort((a, b) => {
+    const x = val(a, sortKey), y = val(b, sortKey);
+    if (x == null) return 1; if (y == null) return -1;
+    return (x > y ? 1 : x < y ? -1 : 0) * sortDir;
+  });
+}
+
+function bar(v, max=100) { return `<span class="sbar"><i><b style="width:${Math.max(0, Math.min(100, v/max*100))}%"></b></i>${v ?? "–"}</span>`; }
+function yoy(g) { if (g == null) return "–"; const p = Math.round((g-1)*100); return `<span class="${p>=0?"up":"down"}">${p>=0?"+":""}${p}%</span>`; }
+
+function render() {
+  $("#view-list").hidden = tab === "runs"; $("#view-runs").hidden = tab !== "runs";
+  if (tab === "runs") return renderRuns();
+  const cols = COLS[tab];
+  if (!cols.some(c => c[0] === sortKey)) { sortKey = cols[0][0]; sortDir = -1; }
+  $("#thead").innerHTML = cols.map(([k, l, n]) =>
+    `<th class="${n?"num":""}" data-k="${k}">${l}${k===sortKey ? (sortDir<0?" ↓":" ↑") : ""}</th>`).join("");
+  const list = rows();
+  const weekAgo = new Date(Date.now() - 7*864e5).toISOString().slice(0,10);
+  $("#count").textContent = `${list.length} queries`;
+  if (!list.length) { $("#tbody").innerHTML = `<tr><td colspan="${cols.length}" class="empty">Nothing here yet.</td></tr>`; return; }
+  $("#tbody").innerHTML = list.slice(0, 300).map(r => {
+    const cells = cols.map(([k,,n]) => {
+      if (k === "score" || k === "pre_score") return `<td>${bar(r[k])}</td>`;
+      if (k === "keyword") return `<td class="kw">${esc(r.keyword)}${r.first_seen >= weekAgo ? '<span class="new">new</span>' : ""}</td>`;
+      if (k === "category") return `<td><span class="chip">${esc(catName(r.category))}</span></td>`;
+      if (k === "volume") return `<td class="num">${fmt(r.volume)}</td>`;
+      if (k === "cpc") return `<td class="num">${r.cpc?.toFixed(2)}</td>`;
+      if (k === "growth") return `<td class="num">${yoy(r.growth)}</td>`;
+      if (k === "strong") return `<td class="num">${r.supply.strong} / ${r.supply.results}</td>`;
+      if (k === "avg") return `<td class="num">${r.supply.avg_rating ?? "–"}</td>`;
+      return `<td class="${n?"num":""}">${esc(r[k])}</td>`;
+    }).join("");
+    const detail = open === r.keyword ? `<tr class="detail"><td colspan="${cols.length}">${detailHTML(r)}</td></tr>` : "";
+    return `<tr class="row" data-kw="${esc(r.keyword)}">${cells}</tr>${detail}`;
+  }).join("");
+}
+
+function spark(m) {
+  if (!m || m.length < 2) return "<p>No history.</p>";
+  const w = 300, h = 70, max = Math.max(...m, 1);
+  const pts = m.map((v,i) => `${(i/(m.length-1)*w).toFixed(1)},${(h - v/max*(h-6) - 3).toFixed(1)}`).join(" ");
+  return `<svg width="100%" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" style="max-width:${w}px;height:${h}px">
+    <polyline fill="none" stroke="var(--bar)" stroke-width="2" points="${pts}"/></svg>
+    <div style="font-size:12px;color:var(--muted)">Last ${m.length} months · peak ${fmt(max)}/mo</div>`;
+}
+
+function detailHTML(r) {
+  const c = r.components || {};
+  const comp = ["demand","value","growth","gap"].map(k =>
+    `<div class="comp"><span>${k}</span><i><b style="width:${(c[k]??0)*100}%"></b></i><span>${c[k] ?? "–"}</span></div>`).join("");
+  const s = r.supply;
+  const places = s ? `<ul class="places">${(s.top||[]).map(p =>
+      `<li><span>${p.url ? `<a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a>` : esc(p.title)}</span>
+       <span>${p.rating ?? "–"}★ · ${fmt(p.votes)} reviews</span></li>`).join("")}</ul>
+       <div style="font-size:12px;color:var(--muted);margin-top:6px">${s.results} results on Maps · median ${fmt(s.median_votes)} reviews · checked ${esc(s.checked)}</div>`
+    : "<p>Not checked yet.</p>";
+  const q = encodeURIComponent(r.keyword + " são paulo");
+  return `<div class="dgrid">
+    <div><h4>Search volume</h4>${spark(r.monthly)}</div>
+    <div><h4>Score parts</h4>${comp}<div style="font-size:12px;color:var(--muted);margin-top:6px">Competition index (ads): ${r.competition_index ?? "–"}</div></div>
+    <div><h4>Who shows up on Google Maps</h4>${places}
+      <div class="links"><a href="https://www.google.com/search?q=${q}" target="_blank" rel="noopener">Google it</a>
+      <a href="https://www.google.com/maps/search/${q}" target="_blank" rel="noopener">Open in Maps</a></div></div>
+  </div>`;
+}
+
+function renderRuns() {
+  const runs = (META.recent_runs || []).slice().reverse();
+  $("#runbody").innerHTML = runs.length ? runs.map(r => `<tr><td>${esc(r.date)}</td><td>${esc(catName(r.category))}</td>
+    <td class="${r.status==="ok"?"ok":"bad"}">${esc(r.status)}</td><td class="num">$${(r.cost||0).toFixed(3)}</td>
+    <td><pre>${esc((r.log||[]).join("\n"))}</pre></td></tr>`).join("") : `<tr><td colspan="5" class="empty">No runs yet.</td></tr>`;
+}
+
+document.addEventListener("click", e => {
+  const t = e.target.closest(".tab");
+  if (t) { document.querySelectorAll(".tab").forEach(x => x.classList.toggle("on", x === t)); tab = t.dataset.tab; open = null; render(); return; }
+  const th = e.target.closest("th[data-k]");
+  if (th) { const k = th.dataset.k; sortDir = k === sortKey ? -sortDir : -1; sortKey = k; render(); return; }
+  const row = e.target.closest("tr.row");
+  if (row && !e.target.closest("a")) { open = open === row.dataset.kw ? null : row.dataset.kw; render(); }
+});
+["#q","#cat","#minvol","#onlynew"].forEach(s => $(s).addEventListener("input", render));
+load();
+</script>
+</body>
+</html>

@@ -1,0 +1,341 @@
+"""SP Demand Radar — daily scan of São Paulo search demand vs. local supply.
+
+Each run:
+  1. picks today's category (rotates by weekday),
+  2. expands its seed terms into real search queries with São Paulo city volume, CPC and
+     24 months of history (DataForSEO Google Ads keywords_for_keywords),
+  3. checks supply on Google Maps for the most promising queries,
+  4. scores every query: demand x value x growth x gap,
+  5. saves everything to docs/data/ for the dashboard and remembers it across runs.
+
+Env: DATAFORSEO_LOGIN, DATAFORSEO_PASSWORD. MOCK=1 runs offline with fake data.
+Optional: CATEGORY=<key> to force a category.
+"""
+import base64
+import datetime as dt
+import json
+import math
+import os
+import random
+import statistics
+import sys
+import time
+import traceback
+import urllib.error
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+DATA = ROOT / "docs" / "data"
+API = "https://api.dataforseo.com/v3"
+MOCK = os.environ.get("MOCK") == "1"
+TODAY = dt.date.today()
+
+
+# ---------------------------------------------------------------- storage
+
+def load_json(path, default):
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return default
+
+
+def save_json(path, obj):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(obj, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+# ---------------------------------------------------------------- API
+
+class Budget(Exception):
+    pass
+
+
+class Client:
+    def __init__(self, state, budget):
+        self.state = state
+        self.budget = budget
+        login = os.environ.get("DATAFORSEO_LOGIN", "")
+        pw = os.environ.get("DATAFORSEO_PASSWORD", "")
+        if not MOCK and not (login and pw):
+            raise SystemExit("DATAFORSEO_LOGIN / DATAFORSEO_PASSWORD not set")
+        self.auth = base64.b64encode(f"{login}:{pw}".encode()).decode()
+        self.run_cost = 0.0
+
+    def month_spend(self):
+        return self.state.setdefault("spend", {}).get(TODAY.strftime("%Y-%m"), 0.0)
+
+    def _add_cost(self, cost):
+        cost = float(cost or 0)
+        self.run_cost += cost
+        key = TODAY.strftime("%Y-%m")
+        spend = self.state.setdefault("spend", {})
+        spend[key] = round(spend.get(key, 0.0) + cost, 4)
+
+    def call(self, method, path, body=None):
+        if self.month_spend() >= self.budget:
+            raise Budget(f"monthly budget ${self.budget} reached")
+        if MOCK:
+            return mock_response(path, body)
+        data = json.dumps(body).encode() if body is not None else None
+        req = urllib.request.Request(API + path, data=data, method=method, headers={
+            "Authorization": "Basic " + self.auth, "Content-Type": "application/json"})
+        for attempt in range(3):
+            try:
+                with urllib.request.urlopen(req, timeout=180) as r:
+                    resp = json.loads(r.read().decode())
+                break
+            except (urllib.error.URLError, TimeoutError) as e:
+                if attempt == 2:
+                    raise
+                time.sleep(10 * (attempt + 1))
+        self._add_cost(resp.get("cost"))
+        if resp.get("status_code") != 20000:
+            raise RuntimeError(f"API error {resp.get('status_code')}: {resp.get('status_message')}")
+        task = resp["tasks"][0]
+        if task.get("status_code") != 20000:
+            raise RuntimeError(f"Task error {task.get('status_code')}: {task.get('status_message')}")
+        return task.get("result") or []
+
+
+# ---------------------------------------------------------------- steps
+
+def resolve_location(client, cfg, state, log):
+    if state.get("location_code"):
+        return state["location_code"]
+    code = cfg["fallback_location_code"]
+    try:
+        locs = client.call("GET", "/keywords_data/google_ads/locations/br")
+        target = cfg["city_search"].lower()
+        cities = [l for l in locs if (l.get("location_type") or "").lower() == "city"
+                  and l.get("location_name", "").lower().startswith(target + ",")]
+        if cities:
+            code = cities[0]["location_code"]
+            log.append(f"location resolved: {cities[0]['location_name']} = {code}")
+        else:
+            log.append("WARNING: São Paulo city not found, using Brazil-wide volumes")
+    except Exception as e:
+        log.append(f"WARNING: location lookup failed ({e}); using fallback {code}")
+    state["location_code"] = code
+    return code
+
+
+def growth_of(monthly):
+    """Last 3 months vs same 3 months a year earlier. Returns ratio or None."""
+    pts = sorted((m["year"], m["month"], m.get("search_volume") or 0) for m in monthly or [])
+    if len(pts) < 15:
+        return None
+    recent = sum(p[2] for p in pts[-3:])
+    prior = sum(p[2] for p in pts[-15:-12])
+    if prior <= 0:
+        return None
+    return round(recent / prior, 2)
+
+
+def expand_demand(client, cfg, category, seeds, loc, log):
+    date_from = (TODAY.replace(day=1) - dt.timedelta(days=730)).replace(day=1).isoformat()
+    res = client.call("POST", "/keywords_data/google_ads/keywords_for_keywords/live", [{
+        "keywords": seeds[:20], "location_code": loc, "language_code": cfg["language_code"],
+        "date_from": date_from, "sort_by": "search_volume"}])
+    excl = [t.lower() for t in cfg["exclude_terms"]]
+    kept = []
+    for it in res:
+        kw = (it.get("keyword") or "").strip().lower()
+        vol = it.get("search_volume") or 0
+        cpc = it.get("cpc") or 0
+        if not kw or vol < cfg["min_volume"] or cpc < cfg["min_cpc_usd"]:
+            continue
+        if any(t in kw for t in excl):
+            continue
+        monthly = sorted(it.get("monthly_searches") or [], key=lambda m: (m["year"], m["month"]))
+        kept.append({
+            "keyword": kw, "volume": vol, "cpc": round(cpc, 2),
+            "competition_index": it.get("competition_index"),
+            "monthly": [m.get("search_volume") or 0 for m in monthly][-24:],
+            "growth": growth_of(monthly),
+        })
+    kept.sort(key=lambda k: k["volume"] * k["cpc"], reverse=True)
+    kept = kept[:cfg["max_keywords_kept_per_run"]]
+    log.append(f"{category}: {len(res)} suggestions, {len(kept)} kept after filters")
+    return kept
+
+
+def check_supply(client, cfg, keyword):
+    res = client.call("POST", "/serp/google/maps/live/advanced", [{
+        "keyword": keyword, "location_coordinate": cfg["maps_coordinate"],
+        "language_code": cfg["language_code"], "depth": cfg["maps_depth"]}])
+    items = []
+    for r in res:
+        items += [i for i in (r.get("items") or []) if i.get("type") == "maps_search"]
+    places = []
+    for i in items:
+        rt = i.get("rating") or {}
+        places.append({"title": i.get("title"), "category": i.get("category"),
+                       "rating": rt.get("value"), "votes": rt.get("votes_count") or 0,
+                       "url": i.get("url") or (f"https://{i['domain']}" if i.get("domain") else None)})
+    rated = [p for p in places if p["rating"]]
+    strong = [p for p in rated if p["rating"] >= 4.6 and p["votes"] >= 100]
+    return {
+        "checked": TODAY.isoformat(),
+        "results": len(places),
+        "strong": len(strong),
+        "avg_rating": round(statistics.mean(p["rating"] for p in rated), 2) if rated else None,
+        "median_votes": int(statistics.median(p["votes"] for p in places)) if places else 0,
+        "top": places[:6],
+    }
+
+
+# ---------------------------------------------------------------- scoring
+
+def clip(x, lo=0.0, hi=1.0):
+    return max(lo, min(hi, x))
+
+
+def components(rec):
+    demand = clip((math.log10(max(rec["volume"], 1)) - math.log10(50)) / (math.log10(20000) - math.log10(50)))
+    value = clip(math.log10(max(rec["cpc"], 0.01) / 0.35) / math.log10(8 / 0.35))
+    g = rec.get("growth")
+    growth = 0.5 if g is None else clip(0.5 + math.log2(max(g, 0.01)) / 2)
+    s = rec.get("supply")
+    if not s:
+        gap = None
+    elif s["results"] < 5:
+        gap = 1.0
+    else:
+        gap = clip(1 - s["strong"] / 6)
+    return {"demand": round(demand, 2), "value": round(value, 2), "growth": round(growth, 2),
+            "gap": None if gap is None else round(gap, 2)}
+
+
+def score(c):
+    base = 0.45 * c["demand"] + 0.35 * c["value"] + 0.20 * c["growth"]
+    if c["gap"] is None:
+        return None, round(100 * base, 1)  # (final, pre-score)
+    return round(100 * base * c["gap"], 1), round(100 * base, 1)
+
+
+def weeks_seen(dates):
+    return len({dt.date.fromisoformat(d).isocalendar()[:2] for d in dates})
+
+
+# ---------------------------------------------------------------- main
+
+def main():
+    cfg = load_json(ROOT / "config.json", None)
+    state = load_json(DATA / "state.json", {})
+    db = load_json(DATA / "keywords.json", {})
+    if not MOCK and load_json(DATA / "meta.json", {}).get("mock"):
+        state, db = {}, {}  # first live run: throw away the test data
+    log = [f"run {dt.datetime.now(dt.timezone.utc).replace(tzinfo=None).isoformat(timespec='seconds')}Z{' (MOCK)' if MOCK else ''}"]
+    client = Client(state, cfg["monthly_budget_usd"])
+    status = "ok"
+    cats = sorted(cfg["categories"])
+    category = os.environ.get("CATEGORY") or cats[TODAY.weekday() % len(cats)]
+
+    try:
+        loc = resolve_location(client, cfg, state, log)
+        kept = expand_demand(client, cfg, category, cfg["categories"][category], loc, log)
+        for k in kept:
+            rec = db.get(k["keyword"]) or {"keyword": k["keyword"], "category": category,
+                                            "first_seen": TODAY.isoformat(), "seen": []}
+            rec.update(k)
+            if TODAY.isoformat() not in rec["seen"]:
+                rec["seen"].append(TODAY.isoformat())
+            rec["last_seen"] = TODAY.isoformat()
+            db[k["keyword"]] = rec
+
+        # pick supply checks: best pre-scores among today's keywords without fresh supply data
+        stale_before = (TODAY - dt.timedelta(days=cfg["supply_recheck_days"])).isoformat()
+        cands = [db[k["keyword"]] for k in kept
+                 if not db[k["keyword"]].get("supply") or db[k["keyword"]]["supply"]["checked"] < stale_before]
+        cands.sort(key=lambda r: score(components(r))[1], reverse=True)
+        checked = 0
+        for rec in cands[:cfg["supply_checks_per_run"]]:
+            try:
+                rec["supply"] = check_supply(client, cfg, rec["keyword"])
+                checked += 1
+            except Budget:
+                raise
+            except Exception as e:
+                log.append(f"supply check failed for '{rec['keyword']}': {e}")
+        log.append(f"supply checks done: {checked}")
+    except Budget as e:
+        status = "budget"
+        log.append(f"STOPPED: {e}")
+    except Exception as e:
+        status = "error"
+        log.append("ERROR: " + "".join(traceback.format_exception_only(type(e), e)).strip())
+        traceback.print_exc()
+
+    # rescore everything
+    for rec in db.values():
+        c = components(rec)
+        rec["components"] = c
+        rec["score"], rec["pre_score"] = score(c)
+        rec["weeks_seen"] = weeks_seen(rec["seen"])
+
+    leads = sorted((r for r in db.values() if r.get("score") is not None),
+                   key=lambda r: r["score"], reverse=True)[:500]
+    pending = sorted((r for r in db.values() if r.get("score") is None),
+                     key=lambda r: r["pre_score"], reverse=True)[:150]
+    runs = state.setdefault("runs", [])
+    runs.append({"date": TODAY.isoformat(), "category": category, "status": status,
+                 "cost": round(client.run_cost, 4), "log": log})
+    state["runs"] = runs[-120:]
+    meta = {
+        "updated": dt.datetime.now(dt.timezone.utc).replace(tzinfo=None).isoformat(timespec="minutes") + "Z",
+        "mock": MOCK,
+        "category_today": category,
+        "status": status,
+        "keywords_tracked": len(db),
+        "supply_checked": sum(1 for r in db.values() if r.get("supply")),
+        "spend_month": round(client.month_spend(), 2),
+        "budget_month": cfg["monthly_budget_usd"],
+        "spend_by_month": state.get("spend", {}),
+        "categories": cats,
+        "recent_runs": state["runs"][-14:],
+    }
+    save_json(DATA / "keywords.json", db)
+    save_json(DATA / "state.json", state)
+    save_json(DATA / "leads.json", leads)
+    save_json(DATA / "pending.json", pending)
+    save_json(DATA / "meta.json", meta)
+    print("\n".join(log))
+    print(f"status={status} cost=${client.run_cost:.4f} tracked={len(db)} leads={len(leads)}")
+    return 0 if status in ("ok", "budget") else 1
+
+
+# ---------------------------------------------------------------- mock
+
+def mock_response(path, body):
+    rnd = random.Random(json.dumps(body, sort_keys=True) if body else path)
+    if "locations" in path:
+        return [{"location_code": 1001773, "location_name": "Sao Paulo,State of Sao Paulo,Brazil",
+                 "location_type": "City"}]
+    if "keywords_for_keywords" in path:
+        seeds = body[0]["keywords"]
+        out = []
+        for s in seeds:
+            for suffix in ["", " perto de mim", " zona sul", " preço", " 24h", " pinheiros", " moema", " itaim"]:
+                months = []
+                base = rnd.randint(30, 9000)
+                trend = rnd.uniform(0.7, 1.8)
+                for i in range(24):
+                    d = TODAY.replace(day=1) - dt.timedelta(days=30 * (24 - i))
+                    months.append({"year": d.year, "month": d.month,
+                                   "search_volume": int(base * (1 + (trend - 1) * i / 23) * rnd.uniform(0.85, 1.15))})
+                out.append({"keyword": s + suffix, "search_volume": base, "cpc": round(rnd.uniform(0.1, 6), 2),
+                            "competition_index": rnd.randint(0, 100), "monthly_searches": months})
+        return out
+    if "maps" in path:
+        n = rnd.choice([2, 4, 8, 12, 20])
+        return [{"items": [{"type": "maps_search", "title": f"Negócio {i+1} — {body[0]['keyword']}",
+                            "category": "Serviço", "domain": None,
+                            "rating": {"value": round(rnd.uniform(3.4, 5.0), 1), "votes_count": rnd.randint(0, 900)}}
+                           for i in range(n)]}]
+    return []
+
+
+if __name__ == "__main__":
+    sys.exit(main())
