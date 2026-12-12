@@ -1,0 +1,247 @@
+[
+ {
+  "keyword": "terraço itália",
+  "category": "5_comida_eventos",
+  "volume": 40500,
+  "cpc": 0.71,
+  "growth": 1.0
+ },
+ {
+  "keyword": "restaurante figueira rubaiyat",
+  "category": "5_comida_eventos",
+  "volume": 33100,
+  "cpc": 0.49,
+  "growth": 0.82
+ },
+ {
+  "keyword": "fazenda churrascada",
+  "category": "5_comida_eventos",
+  "volume": 22200,
+  "cpc": 0.38,
+  "growth": 0.83
+ },
+ {
+  "keyword": "varanda estaiada",
+  "category": "5_comida_eventos",
+  "volume": 22200,
+  "cpc": 0.38,
+  "growth": 1.04
+ },
+ {
+  "keyword": "muza restaurante",
+  "category": "5_comida_eventos",
+  "volume": 8100,
+  "cpc": 0.55,
+  "growth": 0.76
+ },
+ {
+  "keyword": "saint tropez confeitaria",
+  "category": "5_comida_eventos",
+  "volume": 6600,
+  "cpc": 0.51,
+  "growth": 1.15
+ },
+ {
+  "keyword": "marques hamburguer",
+  "category": "5_comida_eventos",
+  "volume": 6600,
+  "cpc": 0.44,
+  "growth": 2.2
+ },
+ {
+  "keyword": "escola bilíngue pueri domus verbo divino",
+  "category": "3_educacao_criancas",
+  "volume": 4400,
+  "cpc": 0.36,
+  "growth": 1.32
+ },
+ {
+  "keyword": "murakami restaurante",
+  "category": "5_comida_eventos",
+  "volume": 4400,
+  "cpc": 2.47,
+  "growth": 1.07
+ },
+ {
+  "keyword": "votre brasserie",
+  "category": "5_comida_eventos",
+  "volume": 4400,
+  "cpc": 1.79,
+  "growth": 0.66
+ },
+ {
+  "keyword": "jun sakamoto",
+  "category": "5_comida_eventos",
+  "volume": 4400,
+  "cpc": 0.8,
+  "growth": 0.94
+ },
+ {
+  "keyword": "mansão adélia prado buffet evento perfeito",
+  "category": "5_comida_eventos",
+  "volume": 3600,
+  "cpc": 0.75,
+  "growth": 1.23
+ },
+ {
+  "keyword": "santo sofa",
+  "category": "6_bens_reparos",
+  "volume": 2400,
+  "cpc": 0.51,
+  "growth": 1.05
+ },
+ {
+  "keyword": "nit bar de tapas",
+  "category": "5_comida_eventos",
+  "volume": 2400,
+  "cpc": 2.41,
+  "growth": 1.0
+ },
+ {
+  "keyword": "joalheria paulista",
+  "category": "6_bens_reparos",
+  "volume": 1600,
+  "cpc": 0.8,
+  "growth": 0.94
+ },
+ {
+  "keyword": "carlota restaurante",
+  "category": "5_comida_eventos",
+  "volume": 1300,
+  "cpc": 3.79,
+  "growth": 1.07
+ },
+ {
+  "keyword": "fitó restaurante",
+  "category": "5_comida_eventos",
+  "volume": 1300,
+  "cpc": 1.05,
+  "growth": 1.7
+ },
+ {
+  "keyword": "amare hospital veterinário 24 horas",
+  "category": "4_pets",
+  "volume": 1000,
+  "cpc": 0.87,
+  "growth": 2.29
+ },
+ {
+  "keyword": "guldi colchões",
+  "category": "6_bens_reparos",
+  "volume": 880,
+  "cpc": 1.03,
+  "growth": 1.19
+ },
+ {
+  "keyword": "buffet além d alegria",
+  "category": "3_educacao_criancas",
+  "volume": 880,
+  "cpc": 1.91,
+  "growth": 1.33
+ },
+ {
+  "keyword": "aubrick escola bilíngue multicultural unidade demóstenes",
+  "category": "3_educacao_criancas",
+  "volume": 880,
+  "cpc": 0.86,
+  "growth": 1.37
+ },
+ {
+  "keyword": "bss blindado",
+  "category": "7_auto_servicos",
+  "volume": 720,
+  "cpc": 2.8,
+  "growth": 0.77
+ },
+ {
+  "keyword": "fliper barbearia",
+  "category": "2_saude_beleza",
+  "volume": 590,
+  "cpc": 3.43,
+  "growth": 1.0
+ },
+ {
+  "keyword": "pet shop bicharada",
+  "category": "4_pets",
+  "volume": 590,
+  "cpc": 1.25,
+  "growth": 1.74
+ },
+ {
+  "keyword": "vrz blindados",
+  "category": "7_auto_servicos",
+  "volume": 590,
+  "cpc": 3.11,
+  "growth": 0.94
+ },
+ {
+  "keyword": "detetizar",
+  "category": "1_casa_reforma",
+  "volume": 480,
+  "cpc": 6.18,
+  "growth": 1.23
+ },
+ {
+  "keyword": "espaço th eventos",
+  "category": "5_comida_eventos",
+  "volume": 480,
+  "cpc": 2.08,
+  "growth": 1.86
+ },
+ {
+  "keyword": "cosi restaurante",
+  "category": "5_comida_eventos",
+  "volume": 480,
+  "cpc": 1.54,
+  "growth": 1.74
+ },
+ {
+  "keyword": "esfera berçário e educação infantil",
+  "category": "3_educacao_criancas",
+  "volume": 320,
+  "cpc": 1.74,
+  "growth": 1.43
+ },
+ {
+  "keyword": "showa natacao",
+  "category": "3_educacao_criancas",
+  "volume": 320,
+  "cpc": 0.68,
+  "growth": 4.54
+ },
+ {
+  "keyword": "escola adoleta berçário e educação infantil",
+  "category": "3_educacao_criancas",
+  "volume": 260,
+  "cpc": 1.56,
+  "growth": 1.44
+ },
+ {
+  "keyword": "mirandinha berçário e educação infantil",
+  "category": "3_educacao_criancas",
+  "volume": 260,
+  "cpc": 1.54,
+  "growth": 1.14
+ },
+ {
+  "keyword": "pet shop bons amigos",
+  "category": "4_pets",
+  "volume": 260,
+  "cpc": 1.14,
+  "growth": 2.35
+ },
+ {
+  "keyword": "club pet shop",
+  "category": "4_pets",
+  "volume": 260,
+  "cpc": 0.98,
+  "growth": 2.14
+ },
+ {
+  "keyword": "concierge bradesco",
+  "category": "7_auto_servicos",
+  "volume": 260,
+  "cpc": 3.57,
+  "growth": 1.08
+ }
+]

@@ -6,7 +6,7 @@
   "maps_coordinate": "-23.5700,-46.6700,13z",
   "maps_depth": 20,
   "min_volume": 50,
-  "min_cpc_usd": 0.35,
+  "min_cpc_usd": 0.6,
   "supply_checks_per_run": 30,
   "supply_recheck_days": 28,
   "monthly_budget_usd": 15,

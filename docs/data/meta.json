@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-12T15:49Z",
+ "updated": "2026-12-12T15:55Z",
  "mock": false,
- "category_today": "all",
+ "category_today": "6_bens_reparos",
  "status": "ok",
  "keywords_tracked": 2786,
- "supply_checked": 636,
+ "supply_checked": 661,
  "spend_month": 1.17,
  "budget_month": 15,
  "spend_by_month": {

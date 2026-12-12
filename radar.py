@@ -165,8 +165,10 @@ def expand_demand(client, cfg, category, seeds, loc, log):
         if any(t in kw for t in excl):
             continue
         monthly = sorted(it.get("monthly_searches") or [], key=lambda m: (m["year"], m["month"]))
+        concepts = ((it.get("keyword_annotations") or {}).get("concepts") or [])
+        brand = any(((c.get("concept_group") or {}).get("type") or "").lower() == "brand" for c in concepts)
         kept.append({
-            "keyword": kw, "volume": vol, "cpc": round(cpc, 2),
+            "keyword": kw, "volume": vol, "cpc": round(cpc, 2), "brand": brand,
             "competition_index": it.get("competition_index"),
             "monthly": [m.get("search_volume") or 0 for m in monthly][-24:],
             "growth": growth_of(monthly),
@@ -231,9 +233,25 @@ def clip(x, lo=0.0, hi=1.0):
     return max(lo, min(hi, x))
 
 
+def is_navigational(rec):
+    """Someone looking for one specific place or brand, not an open need."""
+    s = rec.get("supply")
+    if rec.get("brand"):
+        return True
+    if not s:
+        return False
+    if s["results"] <= 3:
+        return True
+    if s["results"] < 10 and s["top"]:
+        title = " " + cluster_key(s["top"][0].get("title") or "") + " "
+        words = cluster_key(rec["keyword"]).split()
+        return bool(words) and all(f" {w} " in title for w in words)
+    return False
+
+
 def components(rec):
     demand = clip((math.log10(max(rec["volume"], 1)) - math.log10(50)) / (math.log10(20000) - math.log10(50)))
-    value = clip(math.log10(max(rec["cpc"], 0.01) / 0.35) / math.log10(8 / 0.35))
+    value = clip(math.log10(max(rec["cpc"], 0.01) / 0.6) / math.log10(8 / 0.6))
     g = rec.get("growth")
     growth = 0.5 if g is None else clip(0.5 + math.log2(max(g, 0.01)) / 2)
     s = rec.get("supply")
@@ -248,7 +266,7 @@ def components(rec):
 
 
 def score(c):
-    base = 0.45 * c["demand"] + 0.35 * c["value"] + 0.20 * c["growth"]
+    base = 0.35 * c["demand"] + 0.45 * c["value"] + 0.20 * c["growth"]
     if c["gap"] is None:
         return None, round(100 * base, 1)  # (final, pre-score)
     return round(100 * base * c["gap"], 1), round(100 * base, 1)
@@ -314,7 +332,7 @@ def run_category(client, cfg, category, loc, db, log):
         for k in kept:
             r = db[k["keyword"]]
             g = cluster_key(r["keyword"])
-            if g in fresh:
+            if g in fresh or r.get("brand"):
                 continue
             if g not in best or score(components(r))[1] > score(components(best[g]))[1]:
                 best[g] = r
@@ -344,11 +362,34 @@ def run_category(client, cfg, category, loc, db, log):
 
 
 def finish(cfg, state, db, client, log, status, category, cats):
-    # share the newest supply check across each group of variants
+    # group variants: same normalised words, OR identical Google stats (Google reports close
+    # variants like "psicopedagoga"/"psicopedagogia" with exactly the same numbers)
+    parent = {}
+
+    def find(x):
+        while parent.setdefault(x, x) != x:
+            parent[x] = parent[parent[x]]
+            x = parent[x]
+        return x
+
+    by_sig = {}
+    for r in db.values():
+        ck = cluster_key(r["keyword"])
+        find(ck)
+        if len(r.get("monthly") or []) >= 12:
+            sig = (r["volume"], r["cpc"], r.get("competition_index"), tuple(r["monthly"]))
+            if sig in by_sig:
+                a, b = find(ck), find(by_sig[sig])
+                if a != b:
+                    parent[max(a, b)] = min(a, b)
+            else:
+                by_sig[sig] = ck
     groups = {}
     for r in db.values():
-        r["group"] = cluster_key(r["keyword"])
+        r["group"] = find(cluster_key(r["keyword"]))
         groups.setdefault(r["group"], []).append(r)
+
+    # share the newest supply check across each group of variants
     for rs in groups.values():
         sup = max((r["supply"] for r in rs if r.get("supply")), key=lambda x: x["checked"], default=None)
         if sup:
@@ -376,8 +417,26 @@ def finish(cfg, state, db, client, log, status, category, cats):
             rows.append(row)
         return sorted(rows, key=lambda r: r[key], reverse=True)
 
-    leads = collapse([r for r in db.values() if r.get("score") is not None], "score")[:500]
-    pending = collapse([r for r in db.values() if r.get("score") is None], "pre_score")[:150]
+    open_needs = [r for r in db.values() if not is_navigational(r) and r["cpc"] >= cfg["min_cpc_usd"]]
+    leads = collapse([r for r in open_needs if r.get("score") is not None], "score")[:500]
+    pending = collapse([r for r in open_needs if r.get("score") is None], "pre_score")[:150]
+    brands = sorted((r for r in db.values() if is_navigational(r)), key=lambda r: r["volume"], reverse=True)[:150]
+
+    # history: one point per lead group per day it was touched
+    hist = load_json(DATA / "history.json", {})
+    today = TODAY.isoformat()
+    for r in leads:
+        if r["last_seen"] != today and (r.get("supply") or {}).get("checked") != today:
+            continue
+        pts = hist.setdefault(r["group"], [])
+        pt = [today, r["score"], r["volume"], r["cpc"], r["supply"]["strong"], r["supply"]["results"]]
+        if pts and pts[-1][0] == today:
+            pts[-1] = pt
+        else:
+            pts.append(pt)
+    save_json(DATA / "history.json", hist)
+    save_json(DATA / "brands.json", [{"keyword": r["keyword"], "category": r["category"], "volume": r["volume"],
+                                      "cpc": r["cpc"], "growth": r.get("growth")} for r in brands])
     runs = state.setdefault("runs", [])
     runs.append({"date": TODAY.isoformat(), "category": category, "status": status,
                  "cost": round(client.run_cost, 4), "log": log})

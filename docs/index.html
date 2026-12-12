@@ -80,7 +80,9 @@
 
   <div class="tabs">
     <button class="tab on" data-tab="leads">Leads</button>
+    <button class="tab" data-tab="movers">Movers</button>
     <button class="tab" data-tab="pending">Pipeline (not yet supply-checked)</button>
+    <button class="tab" data-tab="brands">Named places</button>
     <button class="tab" data-tab="runs">Run log</button>
   </div>
 
@@ -97,17 +99,19 @@
       <tbody id="tbody"></tbody>
     </table>
   </div>
+  <div id="view-movers" hidden></div>
   <div id="view-runs" hidden>
     <table class="runs"><thead><tr><th>Date</th><th>Category</th><th>Status</th><th class="num">Cost</th><th>Log</th></tr></thead>
       <tbody id="runbody"></tbody></table>
   </div>
 
   <footer>
-    <p><b>How the score works (0–100).</b> Score = gap × (45% demand + 35% value + 20% growth).
+    <p><b>How the score works (0–100).</b> Score = gap × (35% demand + 45% value + 20% growth).
       <b>Demand</b>: monthly Google searches in São Paulo city (50 → 0, 20k+ → 1, log scale).
-      <b>Value</b>: what advertisers pay per click (US$0.35 → 0, US$8+ → 1). High CPC means each customer is worth a lot.
+      <b>Value</b>: what advertisers pay per click (US$0.60 → 0, US$8+ → 1; queries under US$0.60 are dropped). High CPC means each customer is worth a lot.
       <b>Growth</b>: last 3 months vs the same months a year ago (flat = 0.5, doubled = 1).
       <b>Gap</b>: from the top 20 Google Maps results: fewer than 5 results → 1; otherwise 1 ÷ (1 + strong/3), where strong = ★4.6+ with 100+ reviews (0 strong → 1, 3 → 0.5, 6 → 0.33).
+      Searches for one specific place or brand (Maps shows 3 or fewer results, or Google tags it as a brand) are moved to "Named places".
       Spelling variants of the same need ("lavanderia", "lavanderias perto de mim") are grouped into one row.</p>
     <p>A high score is a candidate, not a business: it can also mean nobody does it because it doesn't pay. Data: DataForSEO (Google Ads + Google Maps).</p>
   </footer>
@@ -118,12 +122,14 @@ const $ = s => document.querySelector(s);
 const fmt = n => n == null ? "–" : n >= 1000 ? (n/1000).toFixed(n >= 10000 ? 0 : 1) + "k" : String(n);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const catName = c => c.replace(/^\d+_/, "").replace(/_/g, " ");
-let META = {}, LEADS = [], PENDING = [], tab = "leads", sortKey = "score", sortDir = -1, open = null;
+let META = {}, LEADS = [], PENDING = [], BRANDS = [], HIST = {}, tab = "leads", sortKey = "score", sortDir = -1, open = null;
 
 const COLS = {
   leads: [
     ["score","Score",1],["keyword","Keyword",0],["category","Category",0],["volume","Searches/mo",1],
     ["cpc","CPC US$",1],["growth","YoY",1],["strong","Strong providers",1],["avg","Avg ★",1],["weeks_seen","Weeks seen",1],["first_seen","First seen",0]],
+  brands: [
+    ["volume","Searches/mo",1],["keyword","Place / brand people look for",0],["category","Category",0],["cpc","CPC US$",1],["growth","YoY",1]],
   pending: [
     ["pre_score","Pre-score",1],["keyword","Keyword",0],["category","Category",0],["volume","Searches/mo",1],
     ["cpc","CPC US$",1],["growth","YoY",1],["weeks_seen","Weeks seen",1],["first_seen","First seen",0]],
@@ -132,8 +138,8 @@ const val = (r, k) => k === "strong" ? r.supply?.strong : k === "avg" ? r.supply
 
 async function load() {
   const get = f => fetch("data/" + f + "?t=" + Date.now()).then(r => r.ok ? r.json() : null).catch(() => null);
-  [META, LEADS, PENDING] = await Promise.all([get("meta.json"), get("leads.json"), get("pending.json")]);
-  META ||= {}; LEADS ||= []; PENDING ||= [];
+  [META, LEADS, PENDING, BRANDS, HIST] = await Promise.all([get("meta.json"), get("leads.json"), get("pending.json"), get("brands.json"), get("history.json")]);
+  META ||= {}; LEADS ||= []; PENDING ||= []; BRANDS ||= []; HIST ||= {};
   if (META.mock) $("#banner").innerHTML = '<div class="banner">Showing <b>test data</b>. Real data appears after the first live run.</div>';
   else if (META.status && META.status !== "ok") $("#banner").innerHTML = `<div class="banner">Last run status: <b>${esc(META.status)}</b>. See the run log.</div>`;
   const spend = META.spend_month ?? 0, budget = META.budget_month ?? 0;
@@ -151,9 +157,9 @@ async function load() {
 function rows() {
   const q = $("#q").value.trim().toLowerCase(), cat = $("#cat").value, minv = +$("#minvol").value || 0;
   const weekAgo = new Date(Date.now() - 7*864e5).toISOString().slice(0,10);
-  let list = (tab === "leads" ? LEADS : PENDING).filter(r =>
+  let list = (tab === "leads" ? LEADS : tab === "brands" ? BRANDS : PENDING).filter(r =>
     (!q || r.keyword.includes(q)) && (!cat || r.category === cat) && r.volume >= minv &&
-    (!$("#onlynew").checked || r.first_seen >= weekAgo));
+    (!$("#onlynew").checked || (r.first_seen || "") >= weekAgo));
   return list.sort((a, b) => {
     const x = val(a, sortKey), y = val(b, sortKey);
     if (x == null) return 1; if (y == null) return -1;
@@ -165,8 +171,10 @@ function bar(v, max=100) { return `<span class="sbar"><i><b style="width:${Math.
 function yoy(g) { if (g == null) return "–"; const p = Math.round((g-1)*100); return `<span class="${p>=0?"up":"down"}">${p>=0?"+":""}${p}%</span>`; }
 
 function render() {
-  $("#view-list").hidden = tab === "runs"; $("#view-runs").hidden = tab !== "runs";
+  $("#view-list").hidden = tab === "runs" || tab === "movers";
+  $("#view-runs").hidden = tab !== "runs"; $("#view-movers").hidden = tab !== "movers";
   if (tab === "runs") return renderRuns();
+  if (tab === "movers") return renderMovers();
   const cols = COLS[tab];
   if (!cols.some(c => c[0] === sortKey)) { sortKey = cols[0][0]; sortDir = -1; }
   $("#thead").innerHTML = cols.map(([k, l, n]) =>
@@ -187,7 +195,7 @@ function render() {
       if (k === "avg") return `<td class="num">${r.supply.avg_rating ?? "–"}</td>`;
       return `<td class="${n?"num":""}">${esc(r[k])}</td>`;
     }).join("");
-    const detail = open === r.keyword ? `<tr class="detail"><td colspan="${cols.length}">${detailHTML(r)}</td></tr>` : "";
+    const detail = open === r.keyword && tab !== "brands" ? `<tr class="detail"><td colspan="${cols.length}">${detailHTML(r)}</td></tr>` : "";
     return `<tr class="row" data-kw="${esc(r.keyword)}">${cells}</tr>${detail}`;
   }).join("");
 }
@@ -213,13 +221,43 @@ function detailHTML(r) {
     : "<p>Not checked yet.</p>";
   const q = encodeURIComponent(r.keyword + " são paulo");
   return `<div class="dgrid">
-    <div><h4>Search volume</h4>${spark(r.monthly)}</div>
+    <div><h4>Search volume</h4>${spark(r.monthly)}${scoreHist(r)}</div>
     <div><h4>Score parts</h4>${comp}<div style="font-size:12px;color:var(--muted);margin-top:6px">Competition index (ads): ${r.competition_index ?? "–"}</div>
       ${r.variants?.length ? `<h4 style="margin-top:14px">Also searched as</h4><div style="font-size:13px">${r.variants.slice(0,12).map(esc).join(" · ")}${r.variants.length>12?" …":""}</div>` : ""}</div>
     <div><h4>Who shows up on Google Maps</h4>${places}
       <div class="links"><a href="https://www.google.com/search?q=${q}" target="_blank" rel="noopener">Google it</a>
       <a href="https://www.google.com/maps/search/${q}" target="_blank" rel="noopener">Open in Maps</a></div></div>
   </div>`;
+}
+
+function scoreHist(r) {
+  const pts = HIST[r.group] || [];
+  if (pts.length < 2) return `<div style="font-size:12px;color:var(--muted);margin-top:12px">Score history builds up as the radar re-checks this lead.</div>`;
+  return `<h4 style="margin-top:14px">Score over time</h4>` + pts.slice(-8).map(p =>
+    `<div style="font-size:12px">${esc(p[0])}: score ${p[1]} · ${fmt(p[2])}/mo · ${p[4]}/${p[5]} strong</div>`).join("");
+}
+
+function renderMovers() {
+  const byGroup = Object.fromEntries(LEADS.map(r => [r.group, r]));
+  const weekAgo = new Date(Date.now() - 6*864e5).toISOString().slice(0,10);
+  const moves = [];
+  for (const [g, pts] of Object.entries(HIST)) {
+    const r = byGroup[g]; if (!r || pts.length < 2) continue;
+    const first = pts.find(p => p[0] <= weekAgo) ? pts[0] : null; if (!first) continue;
+    const last = pts[pts.length-1];
+    moves.push({r, d: +(last[1]-first[1]).toFixed(1), ds: last[4]-first[4], since: first[0]});
+  }
+  const persistent = LEADS.filter(r => r.weeks_seen >= 4).slice(0, 15);
+  const list = (title, items, fmtRow) => `<h3 style="margin:22px 0 8px;font-size:15px">${title}</h3>` +
+    (items.length ? `<table><tbody>${items.map(fmtRow).join("")}</tbody></table>` : `<div class="empty" style="background:var(--card);border:1px solid var(--line);border-radius:10px">Not enough history yet. This fills in from the second week.</div>`);
+  const row = m => `<tr><td class="kw">${esc(m.r.keyword)}</td><td><span class="chip">${esc(catName(m.r.category))}</span></td>
+    <td class="num">score ${m.r.score}</td><td class="num ${m.d>=0?"up":"down"}">${m.d>=0?"+":""}${m.d} since ${esc(m.since)}</td>
+    <td class="num">strong providers ${m.ds>=0?"+":""}${m.ds}</td></tr>`;
+  $("#view-movers").innerHTML =
+    list("Rising scores", moves.filter(m => m.d > 0).sort((a,b) => b.d-a.d).slice(0,15), row) +
+    list("Gaps closing (new strong providers)", moves.filter(m => m.ds > 0).sort((a,b) => b.ds-a.ds).slice(0,15), row) +
+    list("Persistent: seen 4+ weeks", persistent, r => `<tr><td class="kw">${esc(r.keyword)}</td><td><span class="chip">${esc(catName(r.category))}</span></td>
+      <td class="num">score ${r.score}</td><td class="num">${r.weeks_seen} weeks</td><td class="num">${fmt(r.volume)}/mo</td></tr>`);
 }
 
 function renderRuns() {
