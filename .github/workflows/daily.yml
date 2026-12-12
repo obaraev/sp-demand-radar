@@ -20,7 +20,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
 
@@ -34,7 +34,7 @@ jobs:
           DATAFORSEO_PASSWORD: ${{ secrets.DATAFORSEO_PASSWORD }}
           DATAFORSEO: ${{ secrets.DATAFORSEO }}
           CATEGORY: ${{ github.event.inputs.category }}
-        run: python radar.py
+        run: python -u radar.py
 
       - name: Save results
         if: always()

@@ -20,7 +20,9 @@ import random
 import statistics
 import sys
 import time
+import threading
 import traceback
+from concurrent.futures import ThreadPoolExecutor
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -67,11 +69,16 @@ class Client:
             self.auth = combo
         self.missing = not MOCK and not self.auth
         self.run_cost = 0.0
+        self.lock = threading.Lock()
 
     def month_spend(self):
         return self.state.setdefault("spend", {}).get(TODAY.strftime("%Y-%m"), 0.0)
 
     def _add_cost(self, cost):
+        with self.lock:
+            self._add_cost_unlocked(cost)
+
+    def _add_cost_unlocked(self, cost):
         cost = float(cost or 0)
         self.run_cost += cost
         key = TODAY.strftime("%Y-%m")
@@ -167,6 +174,7 @@ def expand_demand(client, cfg, category, seeds, loc, log):
     kept.sort(key=lambda k: k["volume"] * k["cpc"], reverse=True)
     kept = kept[:cfg["max_keywords_kept_per_run"]]
     log.append(f"{category}: {len(res)} suggestions, {len(kept)} kept after filters")
+    print(log[-1], flush=True)
     return kept
 
 
@@ -269,6 +277,8 @@ def main():
         loc = resolve_location(client, cfg, state, log)
         for category in todo:
             run_category(client, cfg, category, loc, db, log)
+            save_json(DATA / "keywords.json", db)  # keep progress if the job is cut short
+            save_json(DATA / "state.json", state)
     except Budget as e:
         status = "budget"
         log.append(f"STOPPED: {e}")
@@ -309,16 +319,28 @@ def run_category(client, cfg, category, loc, db, log):
             if g not in best or score(components(r))[1] > score(components(best[g]))[1]:
                 best[g] = r
         cands = sorted(best.values(), key=lambda r: score(components(r))[1], reverse=True)
-        checked = 0
-        for rec in cands[:cfg["supply_checks_per_run"]]:
+        picks = cands[:cfg["supply_checks_per_run"]]
+
+        def one(rec):
             try:
-                rec["supply"] = check_supply(client, cfg, rec["keyword"])
-                checked += 1
-            except Budget:
-                raise
+                return rec, check_supply(client, cfg, rec["keyword"]), None
             except Exception as e:
-                log.append(f"supply check failed for '{rec['keyword']}': {e}")
+                return rec, None, e
+
+        checked, budget_hit = 0, None
+        with ThreadPoolExecutor(max_workers=6) as pool:
+            for rec, sup, err in pool.map(one, picks):
+                if sup:
+                    rec["supply"] = sup
+                    checked += 1
+                elif isinstance(err, Budget):
+                    budget_hit = err
+                else:
+                    log.append(f"supply check failed for '{rec['keyword']}': {err}")
         log.append(f"{category}: supply checks done: {checked}")
+        print(log[-1], flush=True)
+        if budget_hit:
+            raise budget_hit
 
 
 def finish(cfg, state, db, client, log, status, category, cats):
