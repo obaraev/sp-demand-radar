@@ -58,8 +58,14 @@ class Client:
         self.budget = budget
         login = os.environ.get("DATAFORSEO_LOGIN", "")
         pw = os.environ.get("DATAFORSEO_PASSWORD", "")
-        self.missing = not MOCK and not (login and pw)
-        self.auth = base64.b64encode(f"{login}:{pw}".encode()).decode()
+        combo = os.environ.get("DATAFORSEO", "").strip()  # one secret: "login:password" or its Base64
+        if login and pw:
+            self.auth = base64.b64encode(f"{login}:{pw}".encode()).decode()
+        elif ":" in combo:
+            self.auth = base64.b64encode(combo.encode()).decode()
+        else:
+            self.auth = combo
+        self.missing = not MOCK and not self.auth
         self.run_cost = 0.0
 
     def month_spend(self):
@@ -74,7 +80,7 @@ class Client:
 
     def call(self, method, path, body=None):
         if self.missing:
-            raise RuntimeError("secrets DATAFORSEO_LOGIN / DATAFORSEO_PASSWORD are not set in the repo")
+            raise RuntimeError("DataForSEO key not found: set secret DATAFORSEO (login:password or Base64), or DATAFORSEO_LOGIN + DATAFORSEO_PASSWORD")
         if self.month_spend() >= self.budget:
             raise Budget(f"monthly budget ${self.budget} reached")
         if MOCK:

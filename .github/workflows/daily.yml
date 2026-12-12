@@ -32,6 +32,7 @@ jobs:
         env:
           DATAFORSEO_LOGIN: ${{ secrets.DATAFORSEO_LOGIN }}
           DATAFORSEO_PASSWORD: ${{ secrets.DATAFORSEO_PASSWORD }}
+          DATAFORSEO: ${{ secrets.DATAFORSEO }}
           CATEGORY: ${{ github.event.inputs.category }}
         run: python radar.py
 
