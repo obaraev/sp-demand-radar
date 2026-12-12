@@ -81,6 +81,7 @@
   <div class="tabs">
     <button class="tab on" data-tab="leads">Leads</button>
     <button class="tab" data-tab="movers">Movers</button>
+    <button class="tab" data-tab="unadv">Unadvertised demand</button>
     <button class="tab" data-tab="pending">Pipeline (not yet supply-checked)</button>
     <button class="tab" data-tab="brands">Named places</button>
     <button class="tab" data-tab="runs">Run log</button>
@@ -110,6 +111,7 @@
       <b>Demand</b>: monthly Google searches in São Paulo city (50 → 0, 20k+ → 1, log scale).
       <b>Value</b>: what advertisers pay per click (US$0.60 → 0, US$8+ → 1; queries under US$0.60 are dropped). High CPC means each customer is worth a lot.
       <b>Ad competition</b> (0–100, not in the score): how crowded the Google ads are. High CPC with low ad competition means valuable customers few businesses are chasing online yet.
+      <b>Unadvertised demand</b> (separate tab, not scored): 500+ searches a month, CPC under US$0.25 and ad competition 20 or lower. Cheap or unexplored. Worth a look for markets nobody advertises in yet.
       <b>Growth</b>: last 3 months vs the same months a year ago (flat = 0.5, doubled = 1).
       <b>Gap</b>: from the top 20 Google Maps results: fewer than 5 results → 1; otherwise 1 ÷ (1 + strong/3), where strong = ★4.6+ with 100+ reviews (0 strong → 1, 3 → 0.5, 6 → 0.33).
       Searches for one specific place or brand (Maps shows 3 or fewer results, or Google tags it as a brand) are moved to "Named places".
@@ -123,12 +125,15 @@ const $ = s => document.querySelector(s);
 const fmt = n => n == null ? "–" : n >= 1000 ? (n/1000).toFixed(n >= 10000 ? 0 : 1) + "k" : String(n);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const catName = c => c.replace(/^\d+_/, "").replace(/_/g, " ");
-let META = {}, LEADS = [], PENDING = [], BRANDS = [], HIST = {}, tab = "leads", sortKey = "score", sortDir = -1, open = null;
+let META = {}, LEADS = [], PENDING = [], BRANDS = [], HIST = {}, UNADV = [], tab = "leads", sortKey = "score", sortDir = -1, open = null;
 
 const COLS = {
   leads: [
     ["score","Score",1],["keyword","Keyword",0],["category","Category",0],["volume","Searches/mo",1],
     ["cpc","CPC US$",1],["competition_index","Ad competition",1],["growth","YoY",1],["strong","Strong providers",1],["avg","Avg ★",1],["weeks_seen","Weeks seen",1],["first_seen","First seen",0]],
+  unadv: [
+    ["volume","Searches/mo",1],["keyword","Keyword",0],["category","Category",0],["cpc","CPC US$",1],
+    ["competition_index","Ad competition",1],["growth","YoY",1],["weeks_seen","Weeks seen",1],["first_seen","First seen",0]],
   brands: [
     ["volume","Searches/mo",1],["keyword","Place / brand people look for",0],["category","Category",0],["cpc","CPC US$",1],["growth","YoY",1]],
   pending: [
@@ -139,8 +144,8 @@ const val = (r, k) => k === "strong" ? r.supply?.strong : k === "avg" ? r.supply
 
 async function load() {
   const get = f => fetch("data/" + f + "?t=" + Date.now()).then(r => r.ok ? r.json() : null).catch(() => null);
-  [META, LEADS, PENDING, BRANDS, HIST] = await Promise.all([get("meta.json"), get("leads.json"), get("pending.json"), get("brands.json"), get("history.json")]);
-  META ||= {}; LEADS ||= []; PENDING ||= []; BRANDS ||= []; HIST ||= {};
+  [META, LEADS, PENDING, BRANDS, HIST, UNADV] = await Promise.all([get("meta.json"), get("leads.json"), get("pending.json"), get("brands.json"), get("history.json"), get("unadvertised.json")]);
+  META ||= {}; LEADS ||= []; PENDING ||= []; BRANDS ||= []; HIST ||= {}; UNADV ||= [];
   if (META.mock) $("#banner").innerHTML = '<div class="banner">Showing <b>test data</b>. Real data appears after the first live run.</div>';
   else if (META.status && META.status !== "ok") $("#banner").innerHTML = `<div class="banner">Last run status: <b>${esc(META.status)}</b>. See the run log.</div>`;
   const spend = META.spend_month ?? 0, budget = META.budget_month ?? 0;
@@ -158,7 +163,7 @@ async function load() {
 function rows() {
   const q = $("#q").value.trim().toLowerCase(), cat = $("#cat").value, minv = +$("#minvol").value || 0;
   const weekAgo = new Date(Date.now() - 7*864e5).toISOString().slice(0,10);
-  let list = (tab === "leads" ? LEADS : tab === "brands" ? BRANDS : PENDING).filter(r =>
+  let list = (tab === "leads" ? LEADS : tab === "brands" ? BRANDS : tab === "unadv" ? UNADV : PENDING).filter(r =>
     (!q || r.keyword.includes(q)) && (!cat || r.category === cat) && r.volume >= minv &&
     (!$("#onlynew").checked || (r.first_seen || "") >= weekAgo));
   return list.sort((a, b) => {
@@ -197,7 +202,7 @@ function render() {
       if (k === "avg") return `<td class="num">${r.supply.avg_rating ?? "–"}</td>`;
       return `<td class="${n?"num":""}">${esc(r[k])}</td>`;
     }).join("");
-    const detail = open === r.keyword && tab !== "brands" ? `<tr class="detail"><td colspan="${cols.length}">${detailHTML(r)}</td></tr>` : "";
+    const detail = open === r.keyword && tab !== "brands" ? (tab === "unadv" ? `<tr class="detail"><td colspan="${cols.length}">${unadvHTML(r)}</td></tr>` : `<tr class="detail"><td colspan="${cols.length}">${detailHTML(r)}</td></tr>`) : "";
     return `<tr class="row" data-kw="${esc(r.keyword)}">${cells}</tr>${detail}`;
   }).join("");
 }
@@ -230,6 +235,17 @@ function detailHTML(r) {
       <div class="links"><a href="https://www.google.com/search?q=${q}" target="_blank" rel="noopener">Google it</a>
       <a href="https://www.google.com/maps/search/${q}" target="_blank" rel="noopener">Open in Maps</a></div></div>
   </div>`;
+}
+
+function unadvHTML(r) {
+  const q = encodeURIComponent(r.keyword + " são paulo");
+  return `<div class="dgrid"><div><h4>Search volume</h4>${spark(r.monthly)}</div>
+    <div><h4>Why it's here</h4><div style="font-size:13px">${fmt(r.volume)} searches a month, but advertisers pay
+      ${r.cpc ? "only US$" + r.cpc.toFixed(2) : "nothing"} per click and ad competition is ${r.competition_index ?? "unknown"}/100.
+      Either the customer is worth little, or nobody has started advertising for it yet.</div>
+      ${r.variants?.length ? `<h4 style="margin-top:14px">Also searched as</h4><div style="font-size:13px">${r.variants.map(esc).join(" · ")}</div>` : ""}</div>
+    <div><h4>Check it yourself</h4><div class="links"><a href="https://www.google.com/search?q=${q}" target="_blank" rel="noopener">Google it</a>
+      <a href="https://www.google.com/maps/search/${q}" target="_blank" rel="noopener">Open in Maps</a></div></div></div>`;
 }
 
 function scoreHist(r) {

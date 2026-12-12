@@ -155,14 +155,23 @@ def expand_demand(client, cfg, category, seeds, loc, log):
         "keywords": seeds[:20], "location_code": loc, "language_code": cfg["language_code"],
         "date_from": date_from, "sort_by": "search_volume"}])
     excl = [t.lower() for t in cfg["exclude_terms"]]
-    kept = []
+    kept, unadv = [], []
     for it in res:
         kw = (it.get("keyword") or "").strip().lower()
         vol = it.get("search_volume") or 0
         cpc = it.get("cpc") or 0
-        if not kw or vol < cfg["min_volume"] or cpc < cfg["min_cpc_usd"]:
+        if not kw or any(t in kw for t in excl):
             continue
-        if any(t in kw for t in excl):
+        ci = it.get("competition_index")
+        concepts = ((it.get("keyword_annotations") or {}).get("concepts") or [])
+        if (vol >= cfg["unadvertised_min_volume"] and cpc < cfg["unadvertised_max_cpc_usd"]
+                and (ci is None or ci <= cfg["unadvertised_max_competition"])
+                and not any(((c.get("concept_group") or {}).get("type") or "").lower() == "brand" for c in concepts)):
+            monthly = sorted(it.get("monthly_searches") or [], key=lambda m: (m["year"], m["month"]))
+            unadv.append({"keyword": kw, "volume": vol, "cpc": round(cpc, 2), "competition_index": ci,
+                          "monthly": [m.get("search_volume") or 0 for m in monthly][-24:],
+                          "growth": growth_of(monthly)})
+        if vol < cfg["min_volume"] or cpc < cfg["min_cpc_usd"]:
             continue
         monthly = sorted(it.get("monthly_searches") or [], key=lambda m: (m["year"], m["month"]))
         concepts = ((it.get("keyword_annotations") or {}).get("concepts") or [])
@@ -175,9 +184,9 @@ def expand_demand(client, cfg, category, seeds, loc, log):
         })
     kept.sort(key=lambda k: k["volume"] * k["cpc"], reverse=True)
     kept = kept[:cfg["max_keywords_kept_per_run"]]
-    log.append(f"{category}: {len(res)} suggestions, {len(kept)} kept after filters")
+    log.append(f"{category}: {len(res)} suggestions, {len(kept)} kept after filters, {len(unadv)} unadvertised")
     print(log[-1], flush=True)
-    return kept
+    return kept, unadv
 
 
 def check_supply(client, cfg, keyword):
@@ -311,7 +320,17 @@ def main():
 
 def run_category(client, cfg, category, loc, db, log):
     if True:
-        kept = expand_demand(client, cfg, category, cfg["categories"][category], loc, log)
+        kept, unadv = expand_demand(client, cfg, category, cfg["categories"][category], loc, log)
+        udb = load_json(DATA / "unadv_db.json", {})
+        for u in unadv:
+            rec = udb.get(u["keyword"]) or {"keyword": u["keyword"], "category": category,
+                                            "first_seen": TODAY.isoformat(), "seen": []}
+            rec.update(u)
+            if TODAY.isoformat() not in rec["seen"]:
+                rec["seen"].append(TODAY.isoformat())
+            rec["last_seen"] = TODAY.isoformat()
+            udb[u["keyword"]] = rec
+        save_json(DATA / "unadv_db.json", udb)
         for k in kept:
             rec = db.get(k["keyword"]) or {"keyword": k["keyword"], "category": category,
                                             "first_seen": TODAY.isoformat(), "seen": []}
@@ -435,6 +454,23 @@ def finish(cfg, state, db, client, log, status, category, cats):
         else:
             pts.append(pt)
     save_json(DATA / "history.json", hist)
+
+    # unadvertised demand: one row per group, biggest volume first
+    udb = load_json(DATA / "unadv_db.json", {})
+    ugroups = {}
+    for r in udb.values():
+        g = cluster_key(r["keyword"])
+        if g not in ugroups or r["volume"] > ugroups[g]["volume"]:
+            ugroups[g] = r
+    unadvertised = []
+    for g, r in ugroups.items():
+        row = dict(r)
+        row["variants"] = sorted(x["keyword"] for x in udb.values()
+                                 if cluster_key(x["keyword"]) == g and x["keyword"] != r["keyword"])[:12]
+        row["weeks_seen"] = weeks_seen(r["seen"])
+        unadvertised.append(row)
+    unadvertised.sort(key=lambda r: r["volume"], reverse=True)
+    save_json(DATA / "unadvertised.json", unadvertised[:400])
     save_json(DATA / "brands.json", [{"keyword": r["keyword"], "category": r["category"], "volume": r["volume"],
                                       "cpc": r["cpc"], "growth": r.get("growth")} for r in brands])
     runs = state.setdefault("runs", [])
