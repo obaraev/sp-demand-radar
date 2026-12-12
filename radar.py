@@ -306,7 +306,7 @@ def main():
     client = Client(state, cfg["monthly_budget_usd"])
     status = "ok"
     cats = sorted(cfg["categories"])
-    category = os.environ.get("CATEGORY") or cats[TODAY.weekday() % len(cats)]
+    category = os.environ.get("CATEGORY") or cats[TODAY.toordinal() % len(cats)]
 
     todo = cats if category == "all" else [category]
     try:
