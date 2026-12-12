@@ -222,7 +222,7 @@ function detailHTML(r) {
     `<div class="comp"><span>${k}</span><i><b style="width:${(c[k]??0)*100}%"></b></i><span>${c[k] ?? "–"}</span></div>`).join("");
   const s = r.supply;
   const places = s ? `<ul class="places">${(s.top||[]).map(p =>
-      `<li><span>${p.url ? `<a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a>` : esc(p.title)}</span>
+      `<li><span>${/^https?:\/\//i.test(p.url || "") ? `<a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a>` : esc(p.title)}</span>
        <span>${p.rating ?? "–"}★ · ${fmt(p.votes)} reviews</span></li>`).join("")}</ul>
        <div style="font-size:12px;color:var(--muted);margin-top:6px">${s.results} results on Maps · median ${fmt(s.median_votes)} reviews · checked ${esc(s.checked)}</div>`
     : "<p>Not checked yet.</p>";
