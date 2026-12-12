@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       category:
-        description: "Force a category (optional, e.g. 4_pets)"
+        description: "Optional: a category (e.g. 4_pets) or all"
         required: false
         default: ""
 

@@ -195,6 +195,28 @@ def check_supply(client, cfg, keyword):
     }
 
 
+# ---------------------------------------------------------------- grouping
+
+import unicodedata
+
+FILLER = {"perto", "de", "mim", "proximo", "proxima", "a", "o", "da", "do", "das", "dos", "para", "em",
+          "sao", "paulo", "sp", "no", "na", "e", "com", "aqui", "regiao", "zona", "melhor", "melhores"}
+
+
+def cluster_key(kw):
+    """Same need, different spelling: strip accents, filler words, plurals, word order."""
+    t = unicodedata.normalize("NFKD", kw).encode("ascii", "ignore").decode().lower()
+    words = [w for w in "".join(c if c.isalnum() else " " for c in t).split() if w not in FILLER]
+    stems = []
+    for w in words:
+        if len(w) > 4 and w.endswith("oes"):
+            w = w[:-3] + "ao"
+        elif len(w) > 3 and w.endswith("s"):
+            w = w[:-1]
+        stems.append(w)
+    return " ".join(sorted(set(stems))) or t
+
+
 # ---------------------------------------------------------------- scoring
 
 def clip(x, lo=0.0, hi=1.0):
@@ -212,7 +234,7 @@ def components(rec):
     elif s["results"] < 5:
         gap = 1.0
     else:
-        gap = clip(1 - s["strong"] / 6)
+        gap = 1 / (1 + s["strong"] / 3)  # 0 strong -> 1.0, 3 -> 0.5, 6 -> 0.33, 12 -> 0.2
     return {"demand": round(demand, 2), "value": round(value, 2), "growth": round(growth, 2),
             "gap": None if gap is None else round(gap, 2)}
 
@@ -242,8 +264,25 @@ def main():
     cats = sorted(cfg["categories"])
     category = os.environ.get("CATEGORY") or cats[TODAY.weekday() % len(cats)]
 
+    todo = cats if category == "all" else [category]
     try:
         loc = resolve_location(client, cfg, state, log)
+        for category in todo:
+            run_category(client, cfg, category, loc, db, log)
+    except Budget as e:
+        status = "budget"
+        log.append(f"STOPPED: {e}")
+    except Exception as e:
+        status = "error"
+        log.append("ERROR: " + "".join(traceback.format_exception_only(type(e), e)).strip())
+        traceback.print_exc()
+    category = "all" if len(todo) > 1 else todo[0]
+    finish(cfg, state, db, client, log, status, category, cats)
+    return 0 if status in ("ok", "budget") else 1
+
+
+def run_category(client, cfg, category, loc, db, log):
+    if True:
         kept = expand_demand(client, cfg, category, cfg["categories"][category], loc, log)
         for k in kept:
             rec = db.get(k["keyword"]) or {"keyword": k["keyword"], "category": category,
@@ -254,11 +293,22 @@ def main():
             rec["last_seen"] = TODAY.isoformat()
             db[k["keyword"]] = rec
 
-        # pick supply checks: best pre-scores among today's keywords without fresh supply data
+        # pick supply checks: one per group of variants, best pre-score first, skipping fresh groups
         stale_before = (TODAY - dt.timedelta(days=cfg["supply_recheck_days"])).isoformat()
-        cands = [db[k["keyword"]] for k in kept
-                 if not db[k["keyword"]].get("supply") or db[k["keyword"]]["supply"]["checked"] < stale_before]
-        cands.sort(key=lambda r: score(components(r))[1], reverse=True)
+        groups = {}
+        for r in db.values():
+            groups.setdefault(cluster_key(r["keyword"]), []).append(r)
+        fresh = {g for g, rs in groups.items()
+                 if any(r.get("supply") and r["supply"]["checked"] >= stale_before for r in rs)}
+        best = {}
+        for k in kept:
+            r = db[k["keyword"]]
+            g = cluster_key(r["keyword"])
+            if g in fresh:
+                continue
+            if g not in best or score(components(r))[1] > score(components(best[g]))[1]:
+                best[g] = r
+        cands = sorted(best.values(), key=lambda r: score(components(r))[1], reverse=True)
         checked = 0
         for rec in cands[:cfg["supply_checks_per_run"]]:
             try:
@@ -268,14 +318,20 @@ def main():
                 raise
             except Exception as e:
                 log.append(f"supply check failed for '{rec['keyword']}': {e}")
-        log.append(f"supply checks done: {checked}")
-    except Budget as e:
-        status = "budget"
-        log.append(f"STOPPED: {e}")
-    except Exception as e:
-        status = "error"
-        log.append("ERROR: " + "".join(traceback.format_exception_only(type(e), e)).strip())
-        traceback.print_exc()
+        log.append(f"{category}: supply checks done: {checked}")
+
+
+def finish(cfg, state, db, client, log, status, category, cats):
+    # share the newest supply check across each group of variants
+    groups = {}
+    for r in db.values():
+        r["group"] = cluster_key(r["keyword"])
+        groups.setdefault(r["group"], []).append(r)
+    for rs in groups.values():
+        sup = max((r["supply"] for r in rs if r.get("supply")), key=lambda x: x["checked"], default=None)
+        if sup:
+            for r in rs:
+                r["supply"] = sup
 
     # rescore everything
     for rec in db.values():
@@ -284,10 +340,22 @@ def main():
         rec["score"], rec["pre_score"] = score(c)
         rec["weeks_seen"] = weeks_seen(rec["seen"])
 
-    leads = sorted((r for r in db.values() if r.get("score") is not None),
-                   key=lambda r: r["score"], reverse=True)[:500]
-    pending = sorted((r for r in db.values() if r.get("score") is None),
-                     key=lambda r: r["pre_score"], reverse=True)[:150]
+    def collapse(recs, key):
+        """One row per group: the best-scoring variant, listing the others."""
+        out = {}
+        for r in recs:
+            g = r["group"]
+            if g not in out or r[key] > out[g][key]:
+                out[g] = r
+        rows = []
+        for g, r in out.items():
+            row = dict(r)
+            row["variants"] = sorted(x["keyword"] for x in groups[g] if x["keyword"] != r["keyword"])
+            rows.append(row)
+        return sorted(rows, key=lambda r: r[key], reverse=True)
+
+    leads = collapse([r for r in db.values() if r.get("score") is not None], "score")[:500]
+    pending = collapse([r for r in db.values() if r.get("score") is None], "pre_score")[:150]
     runs = state.setdefault("runs", [])
     runs.append({"date": TODAY.isoformat(), "category": category, "status": status,
                  "cost": round(client.run_cost, 4), "log": log})
@@ -312,7 +380,6 @@ def main():
     save_json(DATA / "meta.json", meta)
     print("\n".join(log))
     print(f"status={status} cost=${client.run_cost:.4f} tracked={len(db)} leads={len(leads)}")
-    return 0 if status in ("ok", "budget") else 1
 
 
 # ---------------------------------------------------------------- mock

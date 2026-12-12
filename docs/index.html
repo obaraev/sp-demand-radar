@@ -107,7 +107,8 @@
       <b>Demand</b>: monthly Google searches in São Paulo city (50 → 0, 20k+ → 1, log scale).
       <b>Value</b>: what advertisers pay per click (US$0.35 → 0, US$8+ → 1). High CPC means each customer is worth a lot.
       <b>Growth</b>: last 3 months vs the same months a year ago (flat = 0.5, doubled = 1).
-      <b>Gap</b>: from the top 20 Google Maps results: fewer than 5 results → 1; otherwise falls by ⅙ for every strong provider (★4.6+ with 100+ reviews).</p>
+      <b>Gap</b>: from the top 20 Google Maps results: fewer than 5 results → 1; otherwise 1 ÷ (1 + strong/3), where strong = ★4.6+ with 100+ reviews (0 strong → 1, 3 → 0.5, 6 → 0.33).
+      Spelling variants of the same need ("lavanderia", "lavanderias perto de mim") are grouped into one row.</p>
     <p>A high score is a candidate, not a business: it can also mean nobody does it because it doesn't pay. Data: DataForSEO (Google Ads + Google Maps).</p>
   </footer>
 </div>
@@ -177,7 +178,7 @@ function render() {
   $("#tbody").innerHTML = list.slice(0, 300).map(r => {
     const cells = cols.map(([k,,n]) => {
       if (k === "score" || k === "pre_score") return `<td>${bar(r[k])}</td>`;
-      if (k === "keyword") return `<td class="kw">${esc(r.keyword)}${r.first_seen >= weekAgo ? '<span class="new">new</span>' : ""}</td>`;
+      if (k === "keyword") return `<td class="kw">${esc(r.keyword)}${r.first_seen >= weekAgo ? '<span class="new">new</span>' : ""}${r.variants?.length ? `<span style="color:var(--muted);font-size:12px;font-weight:400"> +${r.variants.length} variant${r.variants.length>1?"s":""}</span>` : ""}</td>`;
       if (k === "category") return `<td><span class="chip">${esc(catName(r.category))}</span></td>`;
       if (k === "volume") return `<td class="num">${fmt(r.volume)}</td>`;
       if (k === "cpc") return `<td class="num">${r.cpc?.toFixed(2)}</td>`;
@@ -213,7 +214,8 @@ function detailHTML(r) {
   const q = encodeURIComponent(r.keyword + " são paulo");
   return `<div class="dgrid">
     <div><h4>Search volume</h4>${spark(r.monthly)}</div>
-    <div><h4>Score parts</h4>${comp}<div style="font-size:12px;color:var(--muted);margin-top:6px">Competition index (ads): ${r.competition_index ?? "–"}</div></div>
+    <div><h4>Score parts</h4>${comp}<div style="font-size:12px;color:var(--muted);margin-top:6px">Competition index (ads): ${r.competition_index ?? "–"}</div>
+      ${r.variants?.length ? `<h4 style="margin-top:14px">Also searched as</h4><div style="font-size:13px">${r.variants.slice(0,12).map(esc).join(" · ")}${r.variants.length>12?" …":""}</div>` : ""}</div>
     <div><h4>Who shows up on Google Maps</h4>${places}
       <div class="links"><a href="https://www.google.com/search?q=${q}" target="_blank" rel="noopener">Google it</a>
       <a href="https://www.google.com/maps/search/${q}" target="_blank" rel="noopener">Open in Maps</a></div></div>

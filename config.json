@@ -7,7 +7,7 @@
   "maps_depth": 20,
   "min_volume": 50,
   "min_cpc_usd": 0.35,
-  "supply_checks_per_run": 15,
+  "supply_checks_per_run": 30,
   "supply_recheck_days": 28,
   "monthly_budget_usd": 15,
   "max_keywords_kept_per_run": 400,
