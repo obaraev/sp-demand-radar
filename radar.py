@@ -58,8 +58,7 @@ class Client:
         self.budget = budget
         login = os.environ.get("DATAFORSEO_LOGIN", "")
         pw = os.environ.get("DATAFORSEO_PASSWORD", "")
-        if not MOCK and not (login and pw):
-            raise SystemExit("DATAFORSEO_LOGIN / DATAFORSEO_PASSWORD not set")
+        self.missing = not MOCK and not (login and pw)
         self.auth = base64.b64encode(f"{login}:{pw}".encode()).decode()
         self.run_cost = 0.0
 
@@ -74,6 +73,8 @@ class Client:
         spend[key] = round(spend.get(key, 0.0) + cost, 4)
 
     def call(self, method, path, body=None):
+        if self.missing:
+            raise RuntimeError("secrets DATAFORSEO_LOGIN / DATAFORSEO_PASSWORD are not set in the repo")
         if self.month_spend() >= self.budget:
             raise Budget(f"monthly budget ${self.budget} reached")
         if MOCK:
