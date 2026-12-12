@@ -1,84 +1,15 @@
 {
- "spend": {},
- "location_code": 1001773,
  "runs": [
   {
    "date": "2026-12-12",
-   "category": "1_casa_reforma",
-   "status": "ok",
-   "cost": 0.0,
-   "log": [
-    "run 2026-12-12T15:07:40Z (MOCK)",
-    "location resolved: Sao Paulo,State of Sao Paulo,Brazil = 1001773",
-    "1_casa_reforma: 160 suggestions, 157 kept after filters",
-    "supply checks done: 15"
-   ]
-  },
-  {
-   "date": "2026-12-12",
-   "category": "2_saude_beleza",
-   "status": "ok",
-   "cost": 0.0,
-   "log": [
-    "run 2026-12-12T15:07:40Z (MOCK)",
-    "2_saude_beleza: 160 suggestions, 156 kept after filters",
-    "supply checks done: 15"
-   ]
-  },
-  {
-   "date": "2026-12-12",
-   "category": "3_educacao_criancas",
-   "status": "ok",
-   "cost": 0.0,
-   "log": [
-    "run 2026-12-12T15:07:40Z (MOCK)",
-    "3_educacao_criancas: 160 suggestions, 151 kept after filters",
-    "supply checks done: 15"
-   ]
-  },
-  {
-   "date": "2026-12-12",
-   "category": "4_pets",
-   "status": "ok",
-   "cost": 0.0,
-   "log": [
-    "run 2026-12-12T15:07:40Z (MOCK)",
-    "4_pets: 160 suggestions, 153 kept after filters",
-    "supply checks done: 15"
-   ]
-  },
-  {
-   "date": "2026-12-12",
-   "category": "5_comida_eventos",
-   "status": "ok",
-   "cost": 0.0,
-   "log": [
-    "run 2026-12-12T15:07:40Z (MOCK)",
-    "5_comida_eventos: 160 suggestions, 152 kept after filters",
-    "supply checks done: 15"
-   ]
-  },
-  {
-   "date": "2026-12-12",
    "category": "6_bens_reparos",
-   "status": "ok",
+   "status": "error",
    "cost": 0.0,
    "log": [
-    "run 2026-12-12T15:07:40Z (MOCK)",
-    "6_bens_reparos: 160 suggestions, 157 kept after filters",
-    "supply checks done: 15"
-   ]
-  },
-  {
-   "date": "2026-12-12",
-   "category": "7_auto_servicos",
-   "status": "ok",
-   "cost": 0.0,
-   "log": [
-    "run 2026-12-12T15:07:40Z (MOCK)",
-    "7_auto_servicos: 160 suggestions, 152 kept after filters",
-    "supply checks done: 15"
+    "run 2026-12-12T15:23:52Z",
+    "ERROR: RuntimeError: secrets DATAFORSEO_LOGIN / DATAFORSEO_PASSWORD are not set in the repo"
    ]
   }
- ]
+ ],
+ "spend": {}
 }
