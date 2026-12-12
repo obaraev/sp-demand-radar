@@ -9,7 +9,22 @@
     "run 2026-12-12T15:23:52Z",
     "ERROR: RuntimeError: secrets DATAFORSEO_LOGIN / DATAFORSEO_PASSWORD are not set in the repo"
    ]
+  },
+  {
+   "date": "2026-12-12",
+   "category": "6_bens_reparos",
+   "status": "ok",
+   "cost": 0.12,
+   "log": [
+    "run 2026-12-12T15:27:34Z",
+    "location resolved: Sao Paulo,State of Sao Paulo,Brazil = 1001773",
+    "6_bens_reparos: 15176 suggestions, 400 kept after filters",
+    "supply checks done: 15"
+   ]
   }
  ],
- "spend": {}
+ "spend": {
+  "2026-12": 0.12
+ },
+ "location_code": 1001773
 }

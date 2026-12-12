@@ -1,1 +1,1487 @@
-[]
+[
+ {
+  "keyword": "lavanderia próximo a mim",
+  "category": "6_bens_reparos",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12"
+  ],
+  "volume": 2400,
+  "cpc": 0.62,
+  "competition_index": 96,
+  "monthly": [
+   1600,
+   1600,
+   1300,
+   1600,
+   1900,
+   1900,
+   2400,
+   2400,
+   1900,
+   1600,
+   1600,
+   1600,
+   1600,
+   1900,
+   1600,
+   1900,
+   1600,
+   2900,
+   2400,
+   1900,
+   1900,
+   5400,
+   1900,
+   1900
+  ],
+  "growth": 1.92,
+  "last_seen": "2026-12-12",
+  "supply": {
+   "checked": "2026-12-12",
+   "results": 20,
+   "strong": 2,
+   "avg_rating": 4.38,
+   "median_votes": 37,
+   "top": [
+    {
+     "title": "Lavanderia Wash Jardins - Especializada em Roupas Finas e Vestidos de Festas",
+     "category": "Lavanderia",
+     "rating": 4.6,
+     "votes": 122,
+     "url": "https://wash.com.br/"
+    },
+    {
+     "title": "BHaus Jardins On Augusta - Studio Premium com Varanda - Piscina - Academia - Lavanderia - Coworking - Ao lado da Oscar Freire - ag52",
+     "category": "Hospedagem",
+     "rating": null,
+     "votes": 0,
+     "url": "https://www.booking.com/hotel/br/ag52-novo-bhaus-augusta-jardins-oscar-freire.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-13568692&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-13568692_grp-0_gendate-20261208"
+    },
+    {
+     "title": "LavSec Jardins Lavanderia Compartilhada",
+     "category": "Lavanderia",
+     "rating": 3.2,
+     "votes": 69,
+     "url": null
+    },
+    {
+     "title": "Lavanderia 60 Minutos - Pinheiros",
+     "category": "Lavanderia",
+     "rating": 4.2,
+     "votes": 282,
+     "url": null
+    },
+    {
+     "title": "Lavanderia 5àsec Jardim Pamplona Shopping",
+     "category": "Lavanderia",
+     "rating": 4.8,
+     "votes": 48,
+     "url": "https://wa.me/5511942299545?text=Ol%C3%A1%205%C3%A0sec%20Jardim%20Pamplona,%20eu%20gostaria%20de%20tirar%20uma%20d%C3%BAvida!"
+    },
+    {
+     "title": "Lavanderia 5àsec São Gabriel",
+     "category": "Lavanderia a seco",
+     "rating": 5,
+     "votes": 244,
+     "url": "https://wa.me/5511942299545?text=Ol%C3%A1%205%C3%A0sec%20S%C3%A3o%20Gabriel%2C%20eu%20gostaria%20de%20tirar%20uma%20d%C3%BAvida!"
+    }
+   ]
+  },
+  "components": {
+   "demand": 0.65,
+   "value": 0.18,
+   "growth": 0.97,
+   "gap": 0.67
+  },
+  "score": 36.8,
+  "pre_score": 55.0,
+  "weeks_seen": 1
+ },
+ {
+  "keyword": "lavanderia perto de mim",
+  "category": "6_bens_reparos",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12"
+  ],
+  "volume": 27100,
+  "cpc": 0.53,
+  "competition_index": 89,
+  "monthly": [
+   18100,
+   18100,
+   18100,
+   18100,
+   22200,
+   18100,
+   27100,
+   27100,
+   22200,
+   22200,
+   22200,
+   22200,
+   22200,
+   22200,
+   18100,
+   27100,
+   18100,
+   40500,
+   33100,
+   27100,
+   27100,
+   60500,
+   27100,
+   27100
+  ],
+  "growth": 1.72,
+  "last_seen": "2026-12-12",
+  "supply": {
+   "checked": "2026-12-12",
+   "results": 20,
+   "strong": 3,
+   "avg_rating": 4.38,
+   "median_votes": 44,
+   "top": [
+    {
+     "title": "BHaus Jardins On Augusta - Studio Premium com Varanda - Piscina - Academia - Lavanderia - Coworking - Ao lado da Oscar Freire - ag52",
+     "category": "Hospedagem",
+     "rating": null,
+     "votes": 0,
+     "url": "https://www.booking.com/hotel/br/ag52-novo-bhaus-augusta-jardins-oscar-freire.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-13568692&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-13568692_grp-0_gendate-20261208"
+    },
+    {
+     "title": "Lavanderia 60 Minutos - Pinheiros",
+     "category": "Lavanderia",
+     "rating": 4.2,
+     "votes": 282,
+     "url": null
+    },
+    {
+     "title": "Lavanderia Wash Jardins - Especializada em Roupas Finas e Vestidos de Festas",
+     "category": "Lavanderia",
+     "rating": 4.6,
+     "votes": 122,
+     "url": "https://wash.com.br/"
+    },
+    {
+     "title": "LavSec Jardins Lavanderia Compartilhada",
+     "category": "Lavanderia",
+     "rating": 3.2,
+     "votes": 69,
+     "url": null
+    },
+    {
+     "title": "Lavanderia 5àsec Jardim Pamplona Shopping",
+     "category": "Lavanderia",
+     "rating": 4.8,
+     "votes": 48,
+     "url": "https://wa.me/5511942299545?text=Ol%C3%A1%205%C3%A0sec%20Jardim%20Pamplona,%20eu%20gostaria%20de%20tirar%20uma%20d%C3%BAvida!"
+    },
+    {
+     "title": "PURE STEP ( Lavanderia Especializada em Calçados, Bolsas e Bonés )",
+     "category": "Serviço de lavanderia",
+     "rating": 4.7,
+     "votes": 52,
+     "url": null
+    }
+   ]
+  },
+  "components": {
+   "demand": 1.0,
+   "value": 0.13,
+   "growth": 0.89,
+   "gap": 0.5
+  },
+  "score": 33.7,
+  "pre_score": 67.3,
+  "weeks_seen": 1
+ },
+ {
+  "keyword": "lavanderia",
+  "category": "6_bens_reparos",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12"
+  ],
+  "volume": 49500,
+  "cpc": 0.41,
+  "competition_index": 59,
+  "monthly": [
+   49500,
+   49500,
+   40500,
+   49500,
+   49500,
+   49500,
+   49500,
+   60500,
+   49500,
+   40500,
+   49500,
+   40500,
+   40500,
+   40500,
+   40500,
+   49500,
+   40500,
+   60500,
+   60500,
+   49500,
+   40500,
+   74000,
+   40500,
+   49500
+  ],
+  "growth": 1.26,
+  "last_seen": "2026-12-12",
+  "supply": {
+   "checked": "2026-12-12",
+   "results": 20,
+   "strong": 3,
+   "avg_rating": 4.44,
+   "median_votes": 35,
+   "top": [
+    {
+     "title": "BHaus Jardins On Augusta - Studio Premium com Varanda - Piscina - Academia - Lavanderia - Coworking - Ao lado da Oscar Freire - ag52",
+     "category": "Hospedagem",
+     "rating": null,
+     "votes": 0,
+     "url": "https://www.booking.com/hotel/br/ag52-novo-bhaus-augusta-jardins-oscar-freire.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-13568692&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-13568692_grp-0_gendate-20261208"
+    },
+    {
+     "title": "Lavanderia Wash Jardins - Especializada em Roupas Finas e Vestidos de Festas",
+     "category": "Lavanderia",
+     "rating": 4.6,
+     "votes": 122,
+     "url": "https://wash.com.br/"
+    },
+    {
+     "title": "Lavanderia 60 Minutos - Pinheiros",
+     "category": "Lavanderia",
+     "rating": 4.2,
+     "votes": 282,
+     "url": null
+    },
+    {
+     "title": "BHaus On Augusta na melhor região dos Jardins - Silencioso - 3o andar - Academia - Lavanderia - Coworking - AG32",
+     "category": "Hospedagem",
+     "rating": null,
+     "votes": 0,
+     "url": "https://www.booking.com/hotel/br/ag32-novo-bhaus-on-augusta-oscar-freire.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-14853940&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-14853940_grp-0_gendate-20261208"
+    },
+    {
+     "title": "Lavanderia 5àsec Jardim Pamplona Shopping",
+     "category": "Lavanderia",
+     "rating": 4.8,
+     "votes": 48,
+     "url": "https://wa.me/5511942299545?text=Ol%C3%A1%205%C3%A0sec%20Jardim%20Pamplona,%20eu%20gostaria%20de%20tirar%20uma%20d%C3%BAvida!"
+    },
+    {
+     "title": "LavSec Jardins Lavanderia Compartilhada",
+     "category": "Lavanderia",
+     "rating": 3.2,
+     "votes": 69,
+     "url": null
+    }
+   ]
+  },
+  "components": {
+   "demand": 1.0,
+   "value": 0.05,
+   "growth": 0.67,
+   "gap": 0.5
+  },
+  "score": 30.1,
+  "pre_score": 60.2,
+  "weeks_seen": 1
+ },
+ {
+  "keyword": "jóias",
+  "category": "6_bens_reparos",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12"
+  ],
+  "volume": 6600,
+  "cpc": 0.98,
+  "competition_index": 100,
+  "monthly": [
+   12100,
+   8100,
+   8100,
+   9900,
+   8100,
+   9900,
+   8100,
+   6600,
+   8100,
+   8100,
+   8100,
+   8100,
+   8100,
+   6600,
+   5400,
+   8100,
+   6600,
+   8100,
+   6600,
+   5400,
+   6600,
+   8100,
+   5400,
+   6600
+  ],
+  "growth": 0.83,
+  "last_seen": "2026-12-12",
+  "supply": {
+   "checked": "2026-12-12",
+   "results": 20,
+   "strong": 4,
+   "avg_rating": 4.81,
+   "median_votes": 50,
+   "top": [
+    {
+     "title": "COHN JOIAS",
+     "category": "Joalheiro",
+     "rating": 4.6,
+     "votes": 69,
+     "url": "http://www.cohnjoias.com.br/"
+    },
+    {
+     "title": "Ouro Fino Joias",
+     "category": "Joalheiro",
+     "rating": 5,
+     "votes": 11,
+     "url": "https://ourofinojoiasoficial.com.br/"
+    },
+    {
+     "title": "Antônio Macedo Jóias",
+     "category": "Joalheria",
+     "rating": 5,
+     "votes": 33,
+     "url": null
+    },
+    {
+     "title": "Cap Joias Jardins",
+     "category": "Avaliador de joias",
+     "rating": 5,
+     "votes": 2,
+     "url": "https://www.capjoias.com.br/"
+    },
+    {
+     "title": "Anna Prata - Joias e Semijoias de Design Autoral",
+     "category": "Joalheria",
+     "rating": 5,
+     "votes": 3,
+     "url": "https://annaprata.com.br/"
+    },
+    {
+     "title": "ALOHA jóias & folheados",
+     "category": "Joalheria",
+     "rating": 4.7,
+     "votes": 81,
+     "url": "https://www.instagram.com/alohajoiasefolheados/"
+    }
+   ]
+  },
+  "components": {
+   "demand": 0.81,
+   "value": 0.33,
+   "growth": 0.37,
+   "gap": 0.33
+  },
+  "score": 18.3,
+  "pre_score": 55.4,
+  "weeks_seen": 1
+ },
+ {
+  "keyword": "lavanderias perto de mim",
+  "category": "6_bens_reparos",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12"
+  ],
+  "volume": 27100,
+  "cpc": 0.53,
+  "competition_index": 89,
+  "monthly": [
+   18100,
+   18100,
+   18100,
+   18100,
+   22200,
+   18100,
+   27100,
+   27100,
+   22200,
+   22200,
+   22200,
+   22200,
+   22200,
+   22200,
+   18100,
+   27100,
+   18100,
+   40500,
+   33100,
+   27100,
+   27100,
+   60500,
+   27100,
+   27100
+  ],
+  "growth": 1.72,
+  "last_seen": "2026-12-12",
+  "supply": {
+   "checked": "2026-12-12",
+   "results": 20,
+   "strong": 5,
+   "avg_rating": 4.38,
+   "median_votes": 62,
+   "top": [
+    {
+     "title": "Lavanderia 60 Minutos - Pinheiros",
+     "category": "Lavanderia",
+     "rating": 4.2,
+     "votes": 282,
+     "url": null
+    },
+    {
+     "title": "Lavanderia Wash Jardins - Especializada em Roupas Finas e Vestidos de Festas",
+     "category": "Lavanderia",
+     "rating": 4.6,
+     "votes": 122,
+     "url": "https://wash.com.br/"
+    },
+    {
+     "title": "LavSec Jardins Lavanderia Compartilhada",
+     "category": "Lavanderia",
+     "rating": 3.2,
+     "votes": 69,
+     "url": null
+    },
+    {
+     "title": "Lavanderia 5àsec Jardim Pamplona Shopping",
+     "category": "Lavanderia",
+     "rating": 4.8,
+     "votes": 48,
+     "url": "https://wa.me/5511942299545?text=Ol%C3%A1%205%C3%A0sec%20Jardim%20Pamplona,%20eu%20gostaria%20de%20tirar%20uma%20d%C3%BAvida!"
+    },
+    {
+     "title": "PURE STEP ( Lavanderia Especializada em Calçados, Bolsas e Bonés )",
+     "category": "Serviço de lavanderia",
+     "rating": 4.7,
+     "votes": 52,
+     "url": null
+    },
+    {
+     "title": "Lavanderia Grande São Paulo",
+     "category": "Lavanderia",
+     "rating": 4.7,
+     "votes": 48,
+     "url": "https://pt-br.facebook.com/pages/category/Cleaning-Service/Lavanderia-Grande-S%C3%A3o-Paulo-207781700060040/"
+    }
+   ]
+  },
+  "components": {
+   "demand": 1.0,
+   "value": 0.13,
+   "growth": 0.89,
+   "gap": 0.17
+  },
+  "score": 11.4,
+  "pre_score": 67.3,
+  "weeks_seen": 1
+ },
+ {
+  "keyword": "móveis planejados perto de mim",
+  "category": "6_bens_reparos",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12"
+  ],
+  "volume": 590,
+  "cpc": 2.9,
+  "competition_index": 97,
+  "monthly": [
+   320,
+   590,
+   390,
+   720,
+   480,
+   480,
+   480,
+   390,
+   480,
+   480,
+   390,
+   390,
+   260,
+   590,
+   480,
+   480,
+   590,
+   480,
+   590,
+   720,
+   720,
+   590,
+   480,
+   480
+  ],
+  "growth": 1.23,
+  "last_seen": "2026-12-12",
+  "supply": {
+   "checked": "2026-12-12",
+   "results": 20,
+   "strong": 5,
+   "avg_rating": 4.57,
+   "median_votes": 59,
+   "top": [
+    {
+     "title": "Biblos Planejados",
+     "category": "Loja de móveis",
+     "rating": 4.6,
+     "votes": 44,
+     "url": "https://biblosplanejados.com.br/"
+    },
+    {
+     "title": "Hub Móveis",
+     "category": "Loja de móveis para escritório",
+     "rating": 5,
+     "votes": 2,
+     "url": "https://hubmoveis.com.br/"
+    },
+    {
+     "title": "Casual Móveis - B&B Italia",
+     "category": "Loja de móveis",
+     "rating": 4.7,
+     "votes": 38,
+     "url": "https://www.casualmoveis.com.br/"
+    },
+    {
+     "title": "Valcenter Planejados",
+     "category": "Loja de móveis",
+     "rating": 4.8,
+     "votes": 93,
+     "url": "https://valcenter.com.br/"
+    },
+    {
+     "title": "Marel Gabriel Monteiro",
+     "category": "Moveleiro",
+     "rating": 4.8,
+     "votes": 244,
+     "url": "http://www.marelgabriel.com.br/"
+    },
+    {
+     "title": "SEGATTO - Marcenaria de Alto Padrão e Luxo",
+     "category": "Loja de móveis",
+     "rating": 3.9,
+     "votes": 19,
+     "url": "http://www.segatto.com.br/"
+    }
+   ]
+  },
+  "components": {
+   "demand": 0.41,
+   "value": 0.68,
+   "growth": 0.65,
+   "gap": 0.17
+  },
+  "score": 9.4,
+  "pre_score": 55.2,
+  "weeks_seen": 1
+ },
+ {
+  "keyword": "moveis planejados",
+  "category": "6_bens_reparos",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12"
+  ],
+  "volume": 8100,
+  "cpc": 3.07,
+  "competition_index": 92,
+  "monthly": [
+   8100,
+   14800,
+   14800,
+   14800,
+   12100,
+   9900,
+   9900,
+   12100,
+   12100,
+   9900,
+   9900,
+   9900,
+   6600,
+   9900,
+   9900,
+   9900,
+   8100,
+   8100,
+   8100,
+   9900,
+   8100,
+   8100,
+   8100,
+   8100
+  ],
+  "growth": 0.82,
+  "last_seen": "2026-12-12",
+  "supply": {
+   "checked": "2026-12-12",
+   "results": 20,
+   "strong": 6,
+   "avg_rating": 4.5,
+   "median_votes": 79,
+   "top": [
+    {
+     "title": "Hub Móveis",
+     "category": "Loja de móveis para escritório",
+     "rating": 5,
+     "votes": 2,
+     "url": "https://hubmoveis.com.br/"
+    },
+    {
+     "title": "Biblos Planejados",
+     "category": "Loja de móveis",
+     "rating": 4.6,
+     "votes": 44,
+     "url": "https://biblosplanejados.com.br/"
+    },
+    {
+     "title": "Casual Móveis - B&B Italia",
+     "category": "Loja de móveis",
+     "rating": 4.7,
+     "votes": 38,
+     "url": "https://www.casualmoveis.com.br/"
+    },
+    {
+     "title": "Valcenter Planejados",
+     "category": "Loja de móveis",
+     "rating": 4.8,
+     "votes": 93,
+     "url": "https://valcenter.com.br/"
+    },
+    {
+     "title": "SEGATTO - Marcenaria de Alto Padrão e Luxo",
+     "category": "Loja de móveis",
+     "rating": 3.9,
+     "votes": 19,
+     "url": "http://www.segatto.com.br/"
+    },
+    {
+     "title": "Marel Gabriel Monteiro",
+     "category": "Moveleiro",
+     "rating": 4.8,
+     "votes": 244,
+     "url": "http://www.marelgabriel.com.br/"
+    }
+   ]
+  },
+  "components": {
+   "demand": 0.85,
+   "value": 0.69,
+   "growth": 0.36,
+   "gap": 0.0
+  },
+  "score": 0.0,
+  "pre_score": 69.6,
+  "weeks_seen": 1
+ },
+ {
+  "keyword": "colchao casal",
+  "category": "6_bens_reparos",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12"
+  ],
+  "volume": 27100,
+  "cpc": 0.56,
+  "competition_index": 100,
+  "monthly": [
+   33100,
+   40500,
+   33100,
+   33100,
+   27100,
+   27100,
+   27100,
+   27100,
+   27100,
+   22200,
+   27100,
+   27100,
+   22200,
+   27100,
+   22200,
+   27100,
+   22200,
+   22200,
+   22200,
+   27100,
+   27100,
+   22200,
+   22200,
+   33100
+  ],
+  "growth": 1.01,
+  "last_seen": "2026-12-12",
+  "supply": {
+   "checked": "2026-12-12",
+   "results": 20,
+   "strong": 13,
+   "avg_rating": 4.74,
+   "median_votes": 231,
+   "top": [
+    {
+     "title": "Colchões Sonhos Dourados",
+     "category": "Loja de colchões",
+     "rating": 4.7,
+     "votes": 206,
+     "url": "https://sonhosdouradoscolchoes.com.br/"
+    },
+    {
+     "title": "Luuna Colchões Jardim Europa",
+     "category": "Loja de colchões",
+     "rating": 4.8,
+     "votes": 649,
+     "url": "https://luuna.com.br/"
+    },
+    {
+     "title": "Zissou - Jardins",
+     "category": "Loja de colchões",
+     "rating": 4.7,
+     "votes": 133,
+     "url": "https://www.zissou.com.br/"
+    },
+    {
+     "title": "Mattress Store Loja de colchões",
+     "category": "Loja de colchões",
+     "rating": 4.9,
+     "votes": 266,
+     "url": "http://www.mattressstore.com.br/"
+    },
+    {
+     "title": "King Star Colchões - Pinheiros",
+     "category": "Loja de colchões",
+     "rating": 4.8,
+     "votes": 911,
+     "url": "https://www.kingstarcolchoes.com.br/pinheiros"
+    },
+    {
+     "title": "Copel Colchões 60 anos - Pinheiros II - Loja 63",
+     "category": "Loja de colchões",
+     "rating": 4.1,
+     "votes": 50,
+     "url": "http://www.copelcolchoes.com.br/"
+    }
+   ]
+  },
+  "components": {
+   "demand": 1.0,
+   "value": 0.15,
+   "growth": 0.51,
+   "gap": 0.0
+  },
+  "score": 0.0,
+  "pre_score": 60.5,
+  "weeks_seen": 1
+ },
+ {
+  "keyword": "colchões casal",
+  "category": "6_bens_reparos",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12"
+  ],
+  "volume": 27100,
+  "cpc": 0.56,
+  "competition_index": 100,
+  "monthly": [
+   33100,
+   40500,
+   33100,
+   33100,
+   27100,
+   27100,
+   27100,
+   27100,
+   27100,
+   22200,
+   27100,
+   27100,
+   22200,
+   27100,
+   22200,
+   27100,
+   22200,
+   22200,
+   22200,
+   27100,
+   27100,
+   22200,
+   22200,
+   33100
+  ],
+  "growth": 1.01,
+  "last_seen": "2026-12-12",
+  "supply": {
+   "checked": "2026-12-12",
+   "results": 20,
+   "strong": 14,
+   "avg_rating": 4.65,
+   "median_votes": 186,
+   "top": [
+    {
+     "title": "Colchões Sonhos Dourados",
+     "category": "Loja de colchões",
+     "rating": 4.7,
+     "votes": 206,
+     "url": "https://sonhosdouradoscolchoes.com.br/"
+    },
+    {
+     "title": "Luuna Colchões Jardim Europa",
+     "category": "Loja de colchões",
+     "rating": 4.8,
+     "votes": 649,
+     "url": "https://luuna.com.br/"
+    },
+    {
+     "title": "Zissou - Jardins",
+     "category": "Loja de colchões",
+     "rating": 4.7,
+     "votes": 133,
+     "url": "https://www.zissou.com.br/"
+    },
+    {
+     "title": "Mattress Store Loja de colchões",
+     "category": "Loja de colchões",
+     "rating": 4.9,
+     "votes": 266,
+     "url": "http://www.mattressstore.com.br/"
+    },
+    {
+     "title": "King Star Colchões - Brigadeiro",
+     "category": "Loja de colchões",
+     "rating": 4.8,
+     "votes": 954,
+     "url": "https://www.kingstarcolchoes.com.br/brigadeiro"
+    },
+    {
+     "title": "Príncipe dos Colchões - Pinheiros",
+     "category": "Loja de colchões",
+     "rating": 4.6,
+     "votes": 294,
+     "url": null
+    }
+   ]
+  },
+  "components": {
+   "demand": 1.0,
+   "value": 0.15,
+   "growth": 0.51,
+   "gap": 0.0
+  },
+  "score": 0.0,
+  "pre_score": 60.5,
+  "weeks_seen": 1
+ },
+ {
+  "keyword": "higienização de sofá",
+  "category": "6_bens_reparos",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12"
+  ],
+  "volume": 1900,
+  "cpc": 3.84,
+  "competition_index": 90,
+  "monthly": [
+   1900,
+   2400,
+   2400,
+   2900,
+   2400,
+   1900,
+   1300,
+   1600,
+   1600,
+   1600,
+   1600,
+   1900,
+   1600,
+   2400,
+   1900,
+   2900,
+   1900,
+   1600,
+   1300,
+   1600,
+   2400,
+   1600,
+   1600,
+   1900
+  ],
+  "growth": 1.0,
+  "last_seen": "2026-12-12",
+  "supply": {
+   "checked": "2026-12-12",
+   "results": 20,
+   "strong": 9,
+   "avg_rating": 4.93,
+   "median_votes": 92,
+   "top": [
+    {
+     "title": "WF Limpa Tudo Prime – Higienização e Impermeabilização de Estofados e Tapetes",
+     "category": "Serviço de limpeza de tapeçaria",
+     "rating": 5,
+     "votes": 316,
+     "url": "https://wfslimpatudo.com.br/"
+    },
+    {
+     "title": "São Paulo Limp Lavagem de Sofa, lavagem de Colchão, lavagem de Tapete Impermeabilização de sofás",
+     "category": "Serviço de limpeza de tapetes",
+     "rating": 4.9,
+     "votes": 251,
+     "url": "https://saopaulolavagemdesofa.com.br/"
+    },
+    {
+     "title": "Oficial Clean Higienização e Impermeabilização de Estofados",
+     "category": "Serviço de limpeza de tapetes",
+     "rating": 5,
+     "votes": 122,
+     "url": "https://www.oficialclean.com.br/"
+    },
+    {
+     "title": "MM Higienização e Limpeza - Estofados | Tapetes | Persianas",
+     "category": "Serviço de limpeza de tapeçaria",
+     "rating": 4.9,
+     "votes": 93,
+     "url": "https://mmlimpezaestofados.com.br/"
+    },
+    {
+     "title": "Tm Hiper Limp Lavagem de sofá, Lavagem de tapete",
+     "category": "Serviço de limpeza de tapeçaria",
+     "rating": 4.8,
+     "votes": 524,
+     "url": "https://lavagemdesofas.com.br/"
+    },
+    {
+     "title": "ALEX CLEAN higienização e impermeabilização",
+     "category": "Serviço de impermeabilização",
+     "rating": 5,
+     "votes": 139,
+     "url": "https://alexclean.com.br/"
+    }
+   ]
+  },
+  "components": {
+   "demand": 0.61,
+   "value": 0.77,
+   "growth": 0.5,
+   "gap": 0.0
+  },
+  "score": 0.0,
+  "pre_score": 64.4,
+  "weeks_seen": 1
+ },
+ {
+  "keyword": "higienização de sofás",
+  "category": "6_bens_reparos",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12"
+  ],
+  "volume": 1900,
+  "cpc": 3.84,
+  "competition_index": 90,
+  "monthly": [
+   1900,
+   2400,
+   2400,
+   2900,
+   2400,
+   1900,
+   1300,
+   1600,
+   1600,
+   1600,
+   1600,
+   1900,
+   1600,
+   2400,
+   1900,
+   2900,
+   1900,
+   1600,
+   1300,
+   1600,
+   2400,
+   1600,
+   1600,
+   1900
+  ],
+  "growth": 1.0,
+  "last_seen": "2026-12-12",
+  "supply": {
+   "checked": "2026-12-12",
+   "results": 20,
+   "strong": 11,
+   "avg_rating": 4.92,
+   "median_votes": 103,
+   "top": [
+    {
+     "title": "WF Limpa Tudo Prime – Higienização e Impermeabilização de Estofados e Tapetes",
+     "category": "Serviço de limpeza de tapeçaria",
+     "rating": 5,
+     "votes": 316,
+     "url": "https://wfslimpatudo.com.br/"
+    },
+    {
+     "title": "Oficial Clean Higienização e Impermeabilização de Estofados",
+     "category": "Serviço de limpeza de tapetes",
+     "rating": 5,
+     "votes": 122,
+     "url": "https://www.oficialclean.com.br/"
+    },
+    {
+     "title": "São Paulo Limp Lavagem de Sofa, lavagem de Colchão, lavagem de Tapete Impermeabilização de sofás",
+     "category": "Serviço de limpeza de tapetes",
+     "rating": 4.9,
+     "votes": 251,
+     "url": "https://saopaulolavagemdesofa.com.br/"
+    },
+    {
+     "title": "ALEX CLEAN higienização e impermeabilização",
+     "category": "Serviço de impermeabilização",
+     "rating": 5,
+     "votes": 139,
+     "url": "https://alexclean.com.br/"
+    },
+    {
+     "title": "Limpeza, Higienização e Impermeabilização de estofados - Pheroz Clean.",
+     "category": "Serviço de limpeza de tapeçaria",
+     "rating": 5,
+     "votes": 438,
+     "url": null
+    },
+    {
+     "title": "MM Higienização e Limpeza - Estofados | Tapetes | Persianas",
+     "category": "Serviço de limpeza de tapeçaria",
+     "rating": 4.9,
+     "votes": 93,
+     "url": "https://mmlimpezaestofados.com.br/"
+    }
+   ]
+  },
+  "components": {
+   "demand": 0.61,
+   "value": 0.77,
+   "growth": 0.5,
+   "gap": 0.0
+  },
+  "score": 0.0,
+  "pre_score": 64.4,
+  "weeks_seen": 1
+ },
+ {
+  "keyword": "assistencia tecnica iphone",
+  "category": "6_bens_reparos",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12"
+  ],
+  "volume": 1300,
+  "cpc": 1.99,
+  "competition_index": 72,
+  "monthly": [
+   1300,
+   1900,
+   1600,
+   2400,
+   1900,
+   1600,
+   1600,
+   1600,
+   1300,
+   1300,
+   1300,
+   1300,
+   1600,
+   1600,
+   1600,
+   1300,
+   1300,
+   1300,
+   1300,
+   1000,
+   1000,
+   1300,
+   1300,
+   1300
+  ],
+  "growth": 1.0,
+  "last_seen": "2026-12-12",
+  "supply": {
+   "checked": "2026-12-12",
+   "results": 20,
+   "strong": 9,
+   "avg_rating": 4.58,
+   "median_votes": 239,
+   "top": [
+    {
+     "title": "YouTec | Unidade Jardins - Assistência Técnica de Celular, Macbook , Notebook, IPad e Apple Watch.",
+     "category": "Serviço de reparos de aparelhos telefônicos",
+     "rating": 4.8,
+     "votes": 179,
+     "url": "http://wa.me/5511942472165"
+    },
+    {
+     "title": "Hard Center - Assistência Técnica Apple Cerqueira César",
+     "category": "Serviço de reparos de aparelhos telefônicos",
+     "rating": 4.5,
+     "votes": 57,
+     "url": "https://tinyurl.com/hard-center-apple"
+    },
+    {
+     "title": "Brasiphone Jardins",
+     "category": "Serviço de reparos de aparelhos telefônicos",
+     "rating": 4,
+     "votes": 1,
+     "url": "http://www.brasiphone.com.br/"
+    },
+    {
+     "title": "iCaiu Paulista: Assistência Apple, Conserto de iPhone, iPad, Apple Watch e Macbook",
+     "category": "Assistência Técnica de Informática",
+     "rating": 4.9,
+     "votes": 3373,
+     "url": "https://www.icaiu.com.br/"
+    },
+    {
+     "title": "Conserta Smart São Paulo Pinheiros",
+     "category": "Oficina de reparos de celulares",
+     "rating": 4.7,
+     "votes": 680,
+     "url": "https://cspinheiros.com.br/"
+    },
+    {
+     "title": "DM Assistência Técnica Especializada em Smartphone",
+     "category": "Loja de celulares",
+     "rating": 4,
+     "votes": 12,
+     "url": null
+    }
+   ]
+  },
+  "components": {
+   "demand": 0.54,
+   "value": 0.56,
+   "growth": 0.5,
+   "gap": 0.0
+  },
+  "score": 0.0,
+  "pre_score": 53.9,
+  "weeks_seen": 1
+ },
+ {
+  "keyword": "assistência técnica iphone",
+  "category": "6_bens_reparos",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12"
+  ],
+  "volume": 1300,
+  "cpc": 1.99,
+  "competition_index": 72,
+  "monthly": [
+   1300,
+   1900,
+   1600,
+   2400,
+   1900,
+   1600,
+   1600,
+   1600,
+   1300,
+   1300,
+   1300,
+   1300,
+   1600,
+   1600,
+   1600,
+   1300,
+   1300,
+   1300,
+   1300,
+   1000,
+   1000,
+   1300,
+   1300,
+   1300
+  ],
+  "growth": 1.0,
+  "last_seen": "2026-12-12",
+  "supply": {
+   "checked": "2026-12-12",
+   "results": 20,
+   "strong": 8,
+   "avg_rating": 4.57,
+   "median_votes": 120,
+   "top": [
+    {
+     "title": "Hard Center - Assistência Técnica Apple Cerqueira César",
+     "category": "Serviço de reparos de aparelhos telefônicos",
+     "rating": 4.5,
+     "votes": 57,
+     "url": "https://tinyurl.com/hard-center-apple"
+    },
+    {
+     "title": "YouTec | Unidade Jardins - Assistência Técnica de Celular, Macbook , Notebook, IPad e Apple Watch.",
+     "category": "Serviço de reparos de aparelhos telefônicos",
+     "rating": 4.8,
+     "votes": 179,
+     "url": "http://wa.me/5511942472165"
+    },
+    {
+     "title": "Brasiphone Jardins",
+     "category": "Serviço de reparos de aparelhos telefônicos",
+     "rating": 4,
+     "votes": 1,
+     "url": "http://www.brasiphone.com.br/"
+    },
+    {
+     "title": "iCaiu Paulista: Assistência Apple, Conserto de iPhone, iPad, Apple Watch e Macbook",
+     "category": "Assistência Técnica de Informática",
+     "rating": 4.9,
+     "votes": 3373,
+     "url": "https://www.icaiu.com.br/"
+    },
+    {
+     "title": "DM Assistência Técnica Especializada em Smartphone",
+     "category": "Loja de celulares",
+     "rating": 4,
+     "votes": 12,
+     "url": null
+    },
+    {
+     "title": "Lion Assistencia Técnica e acessorios LTDA",
+     "category": "Oficina de reparos de celulares",
+     "rating": 4.5,
+     "votes": 17,
+     "url": null
+    }
+   ]
+  },
+  "components": {
+   "demand": 0.54,
+   "value": 0.56,
+   "growth": 0.5,
+   "gap": 0.0
+  },
+  "score": 0.0,
+  "pre_score": 53.9,
+  "weeks_seen": 1
+ },
+ {
+  "keyword": "iphone assistencia tecnica",
+  "category": "6_bens_reparos",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12"
+  ],
+  "volume": 1300,
+  "cpc": 1.99,
+  "competition_index": 72,
+  "monthly": [
+   1300,
+   1900,
+   1600,
+   2400,
+   1900,
+   1600,
+   1600,
+   1600,
+   1300,
+   1300,
+   1300,
+   1300,
+   1600,
+   1600,
+   1600,
+   1300,
+   1300,
+   1300,
+   1300,
+   1000,
+   1000,
+   1300,
+   1300,
+   1300
+  ],
+  "growth": 1.0,
+  "last_seen": "2026-12-12",
+  "supply": {
+   "checked": "2026-12-12",
+   "results": 20,
+   "strong": 8,
+   "avg_rating": 4.59,
+   "median_votes": 132,
+   "top": [
+    {
+     "title": "Hard Center - Assistência Técnica Apple Cerqueira César",
+     "category": "Serviço de reparos de aparelhos telefônicos",
+     "rating": 4.5,
+     "votes": 57,
+     "url": "https://tinyurl.com/hard-center-apple"
+    },
+    {
+     "title": "YouTec | Unidade Jardins - Assistência Técnica de Celular, Macbook , Notebook, IPad e Apple Watch.",
+     "category": "Serviço de reparos de aparelhos telefônicos",
+     "rating": 4.8,
+     "votes": 179,
+     "url": "http://wa.me/5511942472165"
+    },
+    {
+     "title": "iCaiu Paulista: Assistência Apple, Conserto de iPhone, iPad, Apple Watch e Macbook",
+     "category": "Assistência Técnica de Informática",
+     "rating": 4.9,
+     "votes": 3373,
+     "url": "https://www.icaiu.com.br/"
+    },
+    {
+     "title": "Brasiphone Jardins",
+     "category": "Serviço de reparos de aparelhos telefônicos",
+     "rating": 4,
+     "votes": 1,
+     "url": "http://www.brasiphone.com.br/"
+    },
+    {
+     "title": "DM Assistência Técnica Especializada em Smartphone",
+     "category": "Loja de celulares",
+     "rating": 4,
+     "votes": 12,
+     "url": null
+    },
+    {
+     "title": "iPhone Apple | Assistência Técnica | Astec Eletrônicos",
+     "category": "Loja de celulares",
+     "rating": 4.9,
+     "votes": 60,
+     "url": "http://asteceletronicos.com.br/"
+    }
+   ]
+  },
+  "components": {
+   "demand": 0.54,
+   "value": 0.56,
+   "growth": 0.5,
+   "gap": 0.0
+  },
+  "score": 0.0,
+  "pre_score": 53.9,
+  "weeks_seen": 1
+ },
+ {
+  "keyword": "loja de colchões perto de mim",
+  "category": "6_bens_reparos",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12"
+  ],
+  "volume": 2400,
+  "cpc": 0.94,
+  "competition_index": 100,
+  "monthly": [
+   1900,
+   1900,
+   1600,
+   1900,
+   1900,
+   1900,
+   1600,
+   1900,
+   1900,
+   1600,
+   1900,
+   2400,
+   2400,
+   2400,
+   1900,
+   2400,
+   2400,
+   2400,
+   1900,
+   2400,
+   2400,
+   2400,
+   2400,
+   2900
+  ],
+  "growth": 1.31,
+  "last_seen": "2026-12-12",
+  "supply": {
+   "checked": "2026-12-12",
+   "results": 20,
+   "strong": 10,
+   "avg_rating": 4.77,
+   "median_votes": 105,
+   "top": [
+    {
+     "title": "Simmons Colchões Jardins",
+     "category": "Loja de colchões",
+     "rating": 4.9,
+     "votes": 186,
+     "url": "http://nightperfectcolchoes.com.br/"
+    },
+    {
+     "title": "Sleep House Colchões Jardins Flagship + Tempur",
+     "category": "Loja de colchões",
+     "rating": 4.8,
+     "votes": 185,
+     "url": "https://www.sleephouse.com.br/"
+    },
+    {
+     "title": "Probel Jardins",
+     "category": "Loja de colchões",
+     "rating": 5,
+     "votes": 19,
+     "url": "https://colchaoprobel.com.br/"
+    },
+    {
+     "title": "Simmons Loja Colchões | Estados Unidos",
+     "category": "Loja de colchões",
+     "rating": 4.9,
+     "votes": 44,
+     "url": "https://nightperfectcolchoes.com.br/estados-unidos/"
+    },
+    {
+     "title": "Bettoni Colchões",
+     "category": "Loja de colchões",
+     "rating": 4.6,
+     "votes": 19,
+     "url": "https://www.bettonicolchoes.com/"
+    },
+    {
+     "title": "Simmons Colchões Jardim Europa - Alameda Gabriel",
+     "category": "Loja de colchões",
+     "rating": 4.9,
+     "votes": 228,
+     "url": "https://imperatrizcolchoes.com.br/"
+    }
+   ]
+  },
+  "components": {
+   "demand": 0.65,
+   "value": 0.32,
+   "growth": 0.69,
+   "gap": 0.0
+  },
+  "score": 0.0,
+  "pre_score": 54.2,
+  "weeks_seen": 1
+ }
+]
