@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-12T15:55Z",
+ "updated": "2026-12-12T16:24Z",
  "mock": false,
- "category_today": "6_bens_reparos",
+ "category_today": "all",
  "status": "ok",
- "keywords_tracked": 2786,
- "supply_checked": 661,
- "spend_month": 1.17,
+ "keywords_tracked": 3295,
+ "supply_checked": 1084,
+ "spend_month": 2.22,
  "budget_month": 15,
  "spend_by_month": {
-  "2026-12": 1.17
+  "2026-12": 2.22
  },
  "categories": [
   "1_casa_reforma",
@@ -62,6 +62,32 @@
     "6_bens_reparos: 15185 suggestions, 400 kept after filters",
     "6_bens_reparos: supply checks done: 30",
     "7_auto_servicos: 9083 suggestions, 400 kept after filters",
+    "7_auto_servicos: supply checks done: 30"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "category": "all",
+   "status": "ok",
+   "cost": 1.05,
+   "log": [
+    "run 2026-12-12T16:18:33Z",
+    "1_casa_reforma: 12524 suggestions, 400 kept after filters, 0 unadvertised",
+    "1_casa_reforma: supply checks done: 30",
+    "2_saude_beleza: 12090 suggestions, 400 kept after filters, 8 unadvertised",
+    "supply check failed for 'depilacao mento': Task error 40102: No Search Results.",
+    "2_saude_beleza: supply checks done: 29",
+    "3_educacao_criancas: 7527 suggestions, 400 kept after filters, 0 unadvertised",
+    "supply check failed for 'recreação infantil para festas': Task error 40102: No Search Results.",
+    "3_educacao_criancas: supply checks done: 29",
+    "4_pets: 8744 suggestions, 264 kept after filters, 3 unadvertised",
+    "4_pets: supply checks done: 30",
+    "5_comida_eventos: 14154 suggestions, 400 kept after filters, 182 unadvertised",
+    "5_comida_eventos: supply checks done: 30",
+    "6_bens_reparos: 15185 suggestions, 400 kept after filters, 6 unadvertised",
+    "supply check failed for 'assistencia tecnica para mac': Task error 40102: No Search Results.",
+    "6_bens_reparos: supply checks done: 29",
+    "7_auto_servicos: 9082 suggestions, 400 kept after filters, 4 unadvertised",
     "7_auto_servicos: supply checks done: 30"
    ]
   }

@@ -98,6 +98,13 @@
   "growth": 1.0
  },
  {
+  "keyword": "urbã cozinha vegana",
+  "category": "5_comida_eventos",
+  "volume": 1900,
+  "cpc": 0.94,
+  "growth": 0.89
+ },
+ {
   "keyword": "joalheria paulista",
   "category": "6_bens_reparos",
   "volume": 1600,
@@ -147,6 +154,20 @@
   "growth": 1.37
  },
  {
+  "keyword": "crystal pet store",
+  "category": "4_pets",
+  "volume": 720,
+  "cpc": 0.73,
+  "growth": 1.14
+ },
+ {
+  "keyword": "espaco wood brooklin",
+  "category": "5_comida_eventos",
+  "volume": 720,
+  "cpc": 1.32,
+  "growth": 1.25
+ },
+ {
   "keyword": "bss blindado",
   "category": "7_auto_servicos",
   "volume": 720,
@@ -159,6 +180,13 @@
   "volume": 590,
   "cpc": 3.43,
   "growth": 1.0
+ },
+ {
+  "keyword": "feel king barbearia",
+  "category": "2_saude_beleza",
+  "volume": 590,
+  "cpc": 0.93,
+  "growth": 2.65
  },
  {
   "keyword": "pet shop bicharada",
@@ -175,11 +203,25 @@
   "growth": 0.94
  },
  {
+  "keyword": "keiko colchoes",
+  "category": "6_bens_reparos",
+  "volume": 480,
+  "cpc": 0.64,
+  "growth": 3.88
+ },
+ {
   "keyword": "detetizar",
   "category": "1_casa_reforma",
   "volume": 480,
   "cpc": 6.18,
   "growth": 1.23
+ },
+ {
+  "keyword": "amare clínica veterinária 24 horas",
+  "category": "4_pets",
+  "volume": 480,
+  "cpc": 0.97,
+  "growth": 1.25
  },
  {
   "keyword": "espaço th eventos",
@@ -210,6 +252,20 @@
   "growth": 4.54
  },
  {
+  "keyword": "marc blindagens",
+  "category": "7_auto_servicos",
+  "volume": 320,
+  "cpc": 2.01,
+  "growth": 1.14
+ },
+ {
+  "keyword": "rei dos moveis capão redondo",
+  "category": "6_bens_reparos",
+  "volume": 260,
+  "cpc": 1.32,
+  "growth": 1.53
+ },
+ {
   "keyword": "escola adoleta berçário e educação infantil",
   "category": "3_educacao_criancas",
   "volume": 260,
@@ -222,6 +278,13 @@
   "volume": 260,
   "cpc": 1.54,
   "growth": 1.14
+ },
+ {
+  "keyword": "ninos pet shop",
+  "category": "4_pets",
+  "volume": 260,
+  "cpc": 1.45,
+  "growth": 0.71
  },
  {
   "keyword": "pet shop bons amigos",
@@ -243,5 +306,215 @@
   "volume": 260,
   "cpc": 3.57,
   "growth": 1.08
+ },
+ {
+  "keyword": "jupiter dedetizadora",
+  "category": "1_casa_reforma",
+  "volume": 210,
+  "cpc": 5.43,
+  "growth": 1.02
+ },
+ {
+  "keyword": "dedetizadora jupiter",
+  "category": "1_casa_reforma",
+  "volume": 210,
+  "cpc": 5.43,
+  "growth": 1.02
+ },
+ {
+  "keyword": "cart blindagens",
+  "category": "7_auto_servicos",
+  "volume": 210,
+  "cpc": 4.79,
+  "growth": 0.4
+ },
+ {
+  "keyword": "w truffi blindados",
+  "category": "7_auto_servicos",
+  "volume": 210,
+  "cpc": 2.46,
+  "growth": 1.07
+ },
+ {
+  "keyword": "planeta criança escola bilíngue berçârio ed infantil",
+  "category": "3_educacao_criancas",
+  "volume": 170,
+  "cpc": 1.37,
+  "growth": 1.23
+ },
+ {
+  "keyword": "espaço apas",
+  "category": "5_comida_eventos",
+  "volume": 170,
+  "cpc": 1.6,
+  "growth": 1.38
+ },
+ {
+  "keyword": "jóias brasil",
+  "category": "6_bens_reparos",
+  "volume": 140,
+  "cpc": 2.42,
+  "growth": 0.92
+ },
+ {
+  "keyword": "arco iris funilaria",
+  "category": "7_auto_servicos",
+  "volume": 140,
+  "cpc": 3.2,
+  "growth": 1.0
+ },
+ {
+  "keyword": "funilaria arco iris",
+  "category": "7_auto_servicos",
+  "volume": 140,
+  "cpc": 3.2,
+  "growth": 1.0
+ },
+ {
+  "keyword": "colchões kenko",
+  "category": "6_bens_reparos",
+  "volume": 110,
+  "cpc": 2.28,
+  "growth": 1.07
+ },
+ {
+  "keyword": "kenko colchoes",
+  "category": "6_bens_reparos",
+  "volume": 110,
+  "cpc": 2.28,
+  "growth": 1.07
+ },
+ {
+  "keyword": "novissa joias shopping d",
+  "category": "6_bens_reparos",
+  "volume": 110,
+  "cpc": 1.32,
+  "growth": 3.55
+ },
+ {
+  "keyword": "dddrin dedetização",
+  "category": "1_casa_reforma",
+  "volume": 90,
+  "cpc": 4.51,
+  "growth": 1.93
+ },
+ {
+  "keyword": "dddrin dedetizadora",
+  "category": "1_casa_reforma",
+  "volume": 90,
+  "cpc": 4.51,
+  "growth": 1.93
+ },
+ {
+  "keyword": "dddrin são paulo",
+  "category": "1_casa_reforma",
+  "volume": 90,
+  "cpc": 3.53,
+  "growth": 3.0
+ },
+ {
+  "keyword": "pet shop ninos",
+  "category": "4_pets",
+  "volume": 90,
+  "cpc": 1.64,
+  "growth": 1.0
+ },
+ {
+  "keyword": "espaço buffet são paulo",
+  "category": "5_comida_eventos",
+  "volume": 90,
+  "cpc": 3.61,
+  "growth": 1.62
+ },
+ {
+  "keyword": "quick massage para empresas",
+  "category": "2_saude_beleza",
+  "volume": 70,
+  "cpc": 11.58,
+  "growth": 0.72
+ },
+ {
+  "keyword": "4 blindagem",
+  "category": "7_auto_servicos",
+  "volume": 70,
+  "cpc": 3.28,
+  "growth": 1.0
+ },
+ {
+  "keyword": "buffet espaco",
+  "category": "5_comida_eventos",
+  "volume": 70,
+  "cpc": 1,
+  "growth": 0.68
+ },
+ {
+  "keyword": "colchão nasa",
+  "category": "6_bens_reparos",
+  "volume": 70,
+  "cpc": 1.98,
+  "growth": 1.12
+ },
+ {
+  "keyword": "colchao da nasa",
+  "category": "6_bens_reparos",
+  "volume": 70,
+  "cpc": 1.98,
+  "growth": 1.12
+ },
+ {
+  "keyword": "lavanderia rosa branca",
+  "category": "6_bens_reparos",
+  "volume": 70,
+  "cpc": 1.58,
+  "growth": 1.56
+ },
+ {
+  "keyword": "guldi colchoes",
+  "category": "6_bens_reparos",
+  "volume": 70,
+  "cpc": 1.31,
+  "growth": 1.12
+ },
+ {
+  "keyword": "aubrick escola bilingue",
+  "category": "3_educacao_criancas",
+  "volume": 50,
+  "cpc": 4.82,
+  "growth": 1.07
+ },
+ {
+  "keyword": "truffi blindagem",
+  "category": "7_auto_servicos",
+  "volume": 50,
+  "cpc": 5.42,
+  "growth": 0.94
+ },
+ {
+  "keyword": "truffi blindagens",
+  "category": "7_auto_servicos",
+  "volume": 50,
+  "cpc": 5.42,
+  "growth": 0.94
+ },
+ {
+  "keyword": "blindadora bss",
+  "category": "7_auto_servicos",
+  "volume": 50,
+  "cpc": 5.19,
+  "growth": 1.21
+ },
+ {
+  "keyword": "vrz blindagem",
+  "category": "7_auto_servicos",
+  "volume": 50,
+  "cpc": 1.88,
+  "growth": 1.92
+ },
+ {
+  "keyword": "barbearia ramos",
+  "category": "2_saude_beleza",
+  "volume": 50,
+  "cpc": 3.37,
+  "growth": 0.93
  }
 ]
