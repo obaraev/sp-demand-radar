@@ -111,7 +111,7 @@
       <b>Demand</b>: monthly Google searches in São Paulo city (50 → 0, 20k+ → 1, log scale).
       <b>Value</b>: what advertisers pay per click (US$0.60 → 0, US$8+ → 1; queries under US$0.60 are dropped). High CPC means each customer is worth a lot.
       <b>Ad competition</b> (0–100, not in the score): how crowded the Google ads are. High CPC with low ad competition means valuable customers few businesses are chasing online yet.
-      <b>Unadvertised demand</b> (separate tab, not scored): 500+ searches a month, CPC under US$0.25 and ad competition 20 or lower. Cheap or unexplored. Worth a look for markets nobody advertises in yet.
+      <b>Unadvertised demand</b> (separate tab, not scored): 500+ searches a month, CPC under US$0.25 and ad competition 20 or lower. Cheap or unexplored. Worth a look for markets nobody advertises in yet. Each is checked on Google Maps, and searches for one named place are removed.
       <b>Growth</b>: last 3 months vs the same months a year ago (flat = 0.5, doubled = 1).
       <b>Gap</b>: from the top 20 Google Maps results: fewer than 5 results → 1; otherwise 1 ÷ (1 + strong/3), where strong = ★4.6+ with 100+ reviews (0 strong → 1, 3 → 0.5, 6 → 0.33).
       Searches for one specific place or brand (Maps shows 3 or fewer results, or Google tags it as a brand) are moved to "Named places".
@@ -133,7 +133,7 @@ const COLS = {
     ["cpc","CPC US$",1],["competition_index","Ad competition",1],["growth","YoY",1],["strong","Strong providers",1],["avg","Avg ★",1],["weeks_seen","Weeks seen",1],["first_seen","First seen",0]],
   unadv: [
     ["volume","Searches/mo",1],["keyword","Keyword",0],["category","Category",0],["cpc","CPC US$",1],
-    ["competition_index","Ad competition",1],["growth","YoY",1],["weeks_seen","Weeks seen",1],["first_seen","First seen",0]],
+    ["competition_index","Ad competition",1],["growth","YoY",1],["strong","Strong providers",1],["weeks_seen","Weeks seen",1],["first_seen","First seen",0]],
   brands: [
     ["volume","Searches/mo",1],["keyword","Place / brand people look for",0],["category","Category",0],["cpc","CPC US$",1],["growth","YoY",1]],
   pending: [
@@ -244,7 +244,8 @@ function unadvHTML(r) {
       ${r.cpc ? "only US$" + r.cpc.toFixed(2) : "nothing"} per click and ad competition is ${r.competition_index ?? "unknown"}/100.
       Either the customer is worth little, or nobody has started advertising for it yet.</div>
       ${r.variants?.length ? `<h4 style="margin-top:14px">Also searched as</h4><div style="font-size:13px">${r.variants.map(esc).join(" · ")}</div>` : ""}</div>
-    <div><h4>Check it yourself</h4><div class="links"><a href="https://www.google.com/search?q=${q}" target="_blank" rel="noopener">Google it</a>
+    <div><h4>Who shows up on Google Maps</h4>${r.supply ? `<ul class="places">${(r.supply.top||[]).map(p =>
+      `<li><span>${esc(p.title)}</span><span>${p.rating ?? "–"}★ · ${fmt(p.votes)} reviews</span></li>`).join("")}</ul>` : ""}<div class="links"><a href="https://www.google.com/search?q=${q}" target="_blank" rel="noopener">Google it</a>
       <a href="https://www.google.com/maps/search/${q}" target="_blank" rel="noopener">Open in Maps</a></div></div></div>`;
 }
 

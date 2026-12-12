@@ -10,6 +10,7 @@
   "unadvertised_min_volume": 500,
   "unadvertised_max_cpc_usd": 0.25,
   "unadvertised_max_competition": 20,
+  "unadvertised_checks_per_run": 20,
   "supply_checks_per_run": 30,
   "supply_recheck_days": 28,
   "monthly_budget_usd": 15,

@@ -189,6 +189,15 @@ def expand_demand(client, cfg, category, seeds, loc, log):
     return kept, unadv
 
 
+def _safe_supply(client, cfg, keyword):
+    try:
+        return check_supply(client, cfg, keyword)
+    except Budget:
+        return None
+    except Exception:
+        return None
+
+
 def check_supply(client, cfg, keyword):
     res = client.call("POST", "/serp/google/maps/live/advanced", [{
         "keyword": keyword, "location_coordinate": cfg["maps_coordinate"],
@@ -330,6 +339,24 @@ def run_category(client, cfg, category, loc, db, log):
                 rec["seen"].append(TODAY.isoformat())
             rec["last_seen"] = TODAY.isoformat()
             udb[u["keyword"]] = rec
+        # Maps check on the biggest unadvertised groups, to weed out searches for one named place
+        stale_before = (TODAY - dt.timedelta(days=cfg["supply_recheck_days"])).isoformat()
+        ugroups = {}
+        for r in udb.values():
+            if r["category"] == category:
+                ugroups.setdefault(cluster_key(r["keyword"]), []).append(r)
+        todo = []
+        for g, rs in ugroups.items():
+            if any(r.get("supply") and r["supply"]["checked"] >= stale_before for r in rs):
+                continue
+            todo.append(max(rs, key=lambda r: r["volume"]))
+        todo.sort(key=lambda r: r["volume"], reverse=True)
+        with ThreadPoolExecutor(max_workers=6) as pool:
+            for rec, sup in pool.map(lambda r: (r, _safe_supply(client, cfg, r["keyword"])),
+                                     todo[:cfg["unadvertised_checks_per_run"]]):
+                if sup:
+                    for r in ugroups[cluster_key(rec["keyword"])]:
+                        r["supply"] = sup
         save_json(DATA / "unadv_db.json", udb)
         for k in kept:
             rec = db.get(k["keyword"]) or {"keyword": k["keyword"], "category": category,
@@ -459,6 +486,8 @@ def finish(cfg, state, db, client, log, status, category, cats):
     udb = load_json(DATA / "unadv_db.json", {})
     ugroups = {}
     for r in udb.values():
+        if not r.get("supply") or is_navigational(r):
+            continue  # only show queries Maps confirmed as open needs, not one named place
         g = cluster_key(r["keyword"])
         if g not in ugroups or r["volume"] > ugroups[g]["volume"]:
             ugroups[g] = r
