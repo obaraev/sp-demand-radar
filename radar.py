@@ -113,12 +113,14 @@ def resolve_location(client, cfg, state, log):
                   and l.get("location_name", "").lower().startswith(target + ",")]
         if cities:
             code = cities[0]["location_code"]
+            state["location_code"] = code  # cache only a real match
             log.append(f"location resolved: {cities[0]['location_name']} = {code}")
         else:
             log.append("WARNING: São Paulo city not found, using Brazil-wide volumes")
     except Exception as e:
+        if getattr(client, "missing", False):
+            raise
         log.append(f"WARNING: location lookup failed ({e}); using fallback {code}")
-    state["location_code"] = code
     return code
 
 
