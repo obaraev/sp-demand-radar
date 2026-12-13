@@ -1,0 +1,36 @@
+name: spotcheck
+
+on:
+  workflow_dispatch:
+    inputs:
+      spec:
+        description: "Spot check file"
+        required: true
+        default: "spotchecks/banking_newcomers.json"
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run spot check
+        env:
+          DATAFORSEO: ${{ secrets.DATAFORSEO }}
+          SPEC: ${{ github.event.inputs.spec }}
+        run: python -u spotcheck.py
+      - name: Save results
+        if: always()
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git add spotchecks
+          git diff --cached --quiet || git commit -m "spotcheck: ${{ github.event.inputs.spec }}"
+          git pull --rebase --autostash origin main || true
+          git push

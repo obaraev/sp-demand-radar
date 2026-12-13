@@ -1,0 +1,43 @@
+{
+  "name": "banking_newcomers",
+  "note": "Interest in Brazil banking basics from foreigners in Brazil (by search language) and people moving to Brazil (by country).",
+  "blocks": [
+    {"id": "BR_en", "type": "volume", "location_code": 2076, "language_code": "en", "keywords": [
+      "open bank account in brazil", "bank account brazil foreigner", "brazilian bank account", "best bank in brazil for foreigners",
+      "cpf brazil", "how to get cpf in brazil", "cpf number brazil", "pix brazil", "how does pix work", "pix for foreigners",
+      "nubank foreigner", "boleto brazil", "send money from brazil", "credit card brazil foreigner", "serasa brazil",
+      "brazil taxes for foreigners", "income tax brazil foreigner", "rnm brazil bank account", "banking in brazil", "brazil credit score"]},
+    {"id": "BR_es", "type": "volume", "location_code": 2076, "language_code": "es", "keywords": [
+      "abrir cuenta bancaria en brasil", "cuenta bancaria en brasil para extranjeros", "banco en brasil para extranjeros",
+      "cpf brasil", "como sacar el cpf en brasil", "cpf para extranjeros", "pix brasil", "como funciona el pix", "nubank extranjero",
+      "boleto bancario brasil", "enviar dinero desde brasil", "enviar dinero de brasil a venezuela", "enviar dinero de brasil a colombia",
+      "tarjeta de credito en brasil", "serasa brasil", "impuestos en brasil extranjeros", "declaracion de renta brasil", "bancos en brasil"]},
+    {"id": "BR_fr", "type": "volume", "location_code": 2076, "language_code": "fr", "keywords": [
+      "ouvrir un compte bancaire au brésil", "compte bancaire brésil", "banque au brésil", "cpf brésil", "pix brésil",
+      "envoyer de l'argent du brésil", "envoyer de l'argent en haïti depuis le brésil", "carte de crédit brésil", "impôts brésil"]},
+    {"id": "BR_pt", "type": "volume", "location_code": 2076, "language_code": "pt", "keywords": [
+      "conta bancária para estrangeiro", "estrangeiro pode abrir conta no brasil", "como abrir conta sendo estrangeiro",
+      "banco para estrangeiros", "cpf para estrangeiro", "como tirar cpf estrangeiro", "crnm conta bancária", "rnm abrir conta",
+      "imigrante abrir conta", "venezuelano abrir conta", "estrangeiro cartão de crédito", "imposto de renda estrangeiro",
+      "estrangeiro declarar imposto de renda", "enviar dinheiro para o exterior", "o que é pix", "o que é boleto",
+      "como funciona o pix", "o que é serasa", "educação financeira", "como funciona banco no brasil"]},
+    {"id": "US_en", "type": "volume", "location_code": 2840, "language_code": "en", "keywords": [
+      "open bank account in brazil", "bank account brazil foreigner", "banking in brazil", "moving to brazil", "cpf brazil",
+      "pix brazil", "brazilian bank account", "best bank in brazil for foreigners", "living in brazil", "brazil digital nomad visa"]},
+    {"id": "VE_es", "type": "volume", "location_code": 2862, "language_code": "es", "keywords": [
+      "abrir cuenta bancaria en brasil", "trabajar en brasil", "emigrar a brasil", "cpf brasil", "pix brasil",
+      "bancos en brasil", "vivir en brasil", "como emigrar a brasil"]},
+    {"id": "CO_es", "type": "volume", "location_code": 2170, "language_code": "es", "keywords": [
+      "abrir cuenta bancaria en brasil", "trabajar en brasil", "emigrar a brasil", "cpf brasil", "pix brasil",
+      "bancos en brasil", "vivir en brasil", "como emigrar a brasil"]},
+    {"id": "AR_es", "type": "volume", "location_code": 2032, "language_code": "es", "keywords": [
+      "abrir cuenta bancaria en brasil", "trabajar en brasil", "emigrar a brasil", "cpf brasil", "pix brasil",
+      "bancos en brasil", "vivir en brasil", "como emigrar a brasil"]},
+    {"id": "BR_en_related", "type": "related", "location_code": 2076, "language_code": "en", "keywords": [
+      "bank account brazil foreigner", "cpf brazil", "pix brazil", "banking in brazil"]},
+    {"id": "BR_es_related", "type": "related", "location_code": 2076, "language_code": "es", "keywords": [
+      "cuenta bancaria en brasil", "cpf brasil", "pix brasil", "enviar dinero desde brasil"]},
+    {"id": "BR_pt_related", "type": "related", "location_code": 2076, "language_code": "pt", "keywords": [
+      "conta bancária para estrangeiro", "cpf para estrangeiro", "estrangeiro abrir conta"]}
+  ]
+}
