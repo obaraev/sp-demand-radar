@@ -316,7 +316,8 @@
   "category": "4_pets",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-13"
   ],
   "volume": 720,
   "cpc": 0.21,
@@ -348,14 +349,31 @@
    720
   ],
   "growth": 1.07,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-13",
+  "supply": {
+   "checked": "2026-12-13",
+   "results": 1,
+   "strong": 1,
+   "avg_rating": 4.7,
+   "median_votes": 1361,
+   "top": [
+    {
+     "title": "Pet Shop Tonicão",
+     "category": "Pet Shop",
+     "rating": 4.7,
+     "votes": 1361,
+     "url": "https://www.tonicaopetshop.com.br/"
+    }
+   ]
+  }
  },
  "hospital veterinário 24 horas covet diagnóstico veterinário": {
   "keyword": "hospital veterinário 24 horas covet diagnóstico veterinário",
   "category": "4_pets",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-13"
   ],
   "volume": 590,
   "cpc": 0,
@@ -387,14 +405,66 @@
    480
   ],
   "growth": 1.51,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-13",
+  "supply": {
+   "checked": "2026-12-13",
+   "results": 8,
+   "strong": 3,
+   "avg_rating": 4.49,
+   "median_votes": 497,
+   "top": [
+    {
+     "title": "Covet- Gastroenterologia e Especialidades em Diagnostico Veterinario",
+     "category": "Endoscopista",
+     "rating": 3.9,
+     "votes": 192,
+     "url": "http://covetsp.com.br/"
+    },
+    {
+     "title": "Veros Hospital Veterinário",
+     "category": "Hospital Veterinário",
+     "rating": 4.3,
+     "votes": 1264,
+     "url": "https://veros.vet/"
+    },
+    {
+     "title": "Nouvet Centro Veterinário 24h",
+     "category": "Hospital Veterinário",
+     "rating": 4.5,
+     "votes": 344,
+     "url": "http://www.nouvet.com.br/"
+    },
+    {
+     "title": "Vetnasa Brigadeiro 24 horas - Clínica Veterinária 24h",
+     "category": "Veterinário",
+     "rating": 4.6,
+     "votes": 854,
+     "url": "https://www.vetnasa.com.br/"
+    },
+    {
+     "title": "AmarVet's Hospital Veterinário",
+     "category": "Hospital Veterinário",
+     "rating": 4.7,
+     "votes": 206,
+     "url": "https://amarvets.com.br/?utm_source=gmn"
+    },
+    {
+     "title": "All Care Vet - UTI Veterinaria",
+     "category": "Veterinário",
+     "rating": 4.5,
+     "votes": 651,
+     "url": "https://allcarevet.com.br/"
+    }
+   ]
+  }
  },
  "vetnasa campo limpo 24 horas clínica veterinária 24h": {
   "keyword": "vetnasa campo limpo 24 horas clínica veterinária 24h",
   "category": "4_pets",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-13"
   ],
   "volume": 590,
   "cpc": 0,
@@ -426,7 +496,58 @@
    10
   ],
   "growth": 0.01,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-13",
+  "supply": {
+   "checked": "2026-12-13",
+   "results": 9,
+   "strong": 1,
+   "avg_rating": 4.38,
+   "median_votes": 854,
+   "top": [
+    {
+     "title": "Vetnasa Brigadeiro 24 horas - Clínica Veterinária 24h",
+     "category": "Veterinário",
+     "rating": 4.6,
+     "votes": 854,
+     "url": "https://www.vetnasa.com.br/"
+    },
+    {
+     "title": "Vetnasa Bandeirantes 24 horas - Clínica Veterinária 24h",
+     "category": "Veterinário",
+     "rating": 4.2,
+     "votes": 910,
+     "url": "https://www.vetnasa.com.br/"
+    },
+    {
+     "title": "Vetnasa Lapa | Clínica Veterinária 24 horas",
+     "category": "Veterinário",
+     "rating": 4.2,
+     "votes": 1739,
+     "url": "http://www.vetnasa.com.br/"
+    },
+    {
+     "title": "Vetnasa Butantã | Clínica Veterinária 24 horas",
+     "category": "Veterinário",
+     "rating": 4.3,
+     "votes": 817,
+     "url": "https://vetnasa.com.br/"
+    },
+    {
+     "title": "Vetnasa Mooca 24 horas - Clínica Veterinária 24h",
+     "category": "Veterinário",
+     "rating": 4.5,
+     "votes": 841,
+     "url": "http://vetnasa.com.br/"
+    },
+    {
+     "title": "Vetnasa Pacaembu 24 horas - Clínica Veterinária 24h",
+     "category": "Veterinário",
+     "rating": 4.5,
+     "votes": 643,
+     "url": "https://vetnasa.com.br/"
+    }
+   ]
+  }
  },
  "restaurante outback": {
   "keyword": "restaurante outback",

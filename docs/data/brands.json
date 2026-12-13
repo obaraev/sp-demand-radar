@@ -238,6 +238,13 @@
   "growth": 1.74
  },
  {
+  "keyword": "central pet panamby centro veterinário 24 horas",
+  "category": "4_pets",
+  "volume": 390,
+  "cpc": 0.87,
+  "growth": 1.12
+ },
+ {
   "keyword": "esfera berçário e educação infantil",
   "category": "3_educacao_criancas",
   "volume": 320,
@@ -250,6 +257,20 @@
   "volume": 320,
   "cpc": 0.68,
   "growth": 4.54
+ },
+ {
+  "keyword": "pet center tiquatira",
+  "category": "4_pets",
+  "volume": 320,
+  "cpc": 1.06,
+  "growth": 0.71
+ },
+ {
+  "keyword": "centro veterinario parada pet 24 horas",
+  "category": "4_pets",
+  "volume": 320,
+  "cpc": 0.73,
+  "growth": 1.07
  },
  {
   "keyword": "marc blindagens",
@@ -294,11 +315,25 @@
   "growth": 2.35
  },
  {
+  "keyword": "clínica veterinária horto 24 horas",
+  "category": "4_pets",
+  "volume": 260,
+  "cpc": 1.06,
+  "growth": 0.81
+ },
+ {
   "keyword": "club pet shop",
   "category": "4_pets",
   "volume": 260,
   "cpc": 0.98,
   "growth": 2.14
+ },
+ {
+  "keyword": "vamp pet shop",
+  "category": "4_pets",
+  "volume": 260,
+  "cpc": 0.8,
+  "growth": 1.08
  },
  {
   "keyword": "concierge bradesco",
@@ -355,6 +390,13 @@
   "volume": 140,
   "cpc": 2.42,
   "growth": 0.92
+ },
+ {
+  "keyword": "bicho mania pet shop",
+  "category": "4_pets",
+  "volume": 140,
+  "cpc": 0.76,
+  "growth": 2.4
  },
  {
   "keyword": "arco iris funilaria",
@@ -420,6 +462,13 @@
   "growth": 1.0
  },
  {
+  "keyword": "pet shop shopping morumbi",
+  "category": "4_pets",
+  "volume": 90,
+  "cpc": 1.34,
+  "growth": 0.92
+ },
+ {
   "keyword": "espaço buffet são paulo",
   "category": "5_comida_eventos",
   "volume": 90,
@@ -481,6 +530,13 @@
   "volume": 50,
   "cpc": 4.82,
   "growth": 1.07
+ },
+ {
+  "keyword": "veterinário av mutinga 24 horas",
+  "category": "4_pets",
+  "volume": 50,
+  "cpc": 1.87,
+  "growth": 0.79
  },
  {
   "keyword": "truffi blindagem",
