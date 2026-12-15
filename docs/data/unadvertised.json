@@ -1,5 +1,288 @@
 [
  {
+  "keyword": "sapateiro",
+  "category": "6_bens_reparos",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-15"
+  ],
+  "volume": 8100,
+  "cpc": 0.09,
+  "competition_index": 11,
+  "monthly": [
+   8100,
+   8100,
+   8100,
+   9900,
+   9900,
+   9900,
+   12100,
+   9900,
+   9900,
+   8100,
+   8100,
+   8100,
+   6600,
+   8100,
+   6600,
+   8100,
+   8100,
+   9900,
+   9900,
+   9900,
+   8100,
+   8100,
+   8100,
+   6600
+  ],
+  "growth": 0.94,
+  "last_seen": "2026-12-15",
+  "supply": {
+   "checked": "2026-12-15",
+   "results": 20,
+   "strong": 3,
+   "avg_rating": 4.43,
+   "median_votes": 40,
+   "top": [
+    {
+     "title": "Sapataria Poppy",
+     "category": "Sapateiro",
+     "rating": 5,
+     "votes": 6,
+     "url": null
+    },
+    {
+     "title": "sapataria poppy V",
+     "category": "Sapateiro",
+     "rating": 4.5,
+     "votes": 4,
+     "url": null
+    },
+    {
+     "title": "Sapataria Costura e Bordado",
+     "category": "Sapateiro",
+     "rating": 3.5,
+     "votes": 64,
+     "url": null
+    },
+    {
+     "title": "SAPATARIA NOVA JARDINS",
+     "category": "Sapateiro",
+     "rating": 4.8,
+     "votes": 101,
+     "url": "https://sapatarianovajardins.com.br/"
+    },
+    {
+     "title": "Sapataria San Telmo",
+     "category": "Sapateiro",
+     "rating": 4,
+     "votes": 12,
+     "url": null
+    },
+    {
+     "title": "SAPATARIA PAULISTA",
+     "category": "Sapateiro",
+     "rating": 4,
+     "votes": 84,
+     "url": "https://www.sapatariapaulista.com.br/"
+    }
+   ]
+  },
+  "variants": [
+   "sapateiro perto de mim",
+   "sapateiro sao paulo",
+   "sapateiro são paulo"
+  ],
+  "weeks_seen": 2
+ },
+ {
+  "keyword": "sapataria perto de mim",
+  "category": "6_bens_reparos",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-15"
+  ],
+  "volume": 8100,
+  "cpc": 0.12,
+  "competition_index": 16,
+  "monthly": [
+   5400,
+   6600,
+   6600,
+   8100,
+   8100,
+   8100,
+   9900,
+   9900,
+   8100,
+   6600,
+   6600,
+   6600,
+   6600,
+   6600,
+   6600,
+   8100,
+   8100,
+   9900,
+   9900,
+   9900,
+   8100,
+   8100,
+   6600,
+   8100
+  ],
+  "growth": 1.15,
+  "last_seen": "2026-12-15",
+  "supply": {
+   "checked": "2026-12-15",
+   "results": 20,
+   "strong": 3,
+   "avg_rating": 4.19,
+   "median_votes": 38,
+   "top": [
+    {
+     "title": "Sapataria Poppy",
+     "category": "Sapateiro",
+     "rating": 5,
+     "votes": 6,
+     "url": null
+    },
+    {
+     "title": "sapataria poppy V",
+     "category": "Sapateiro",
+     "rating": 4.5,
+     "votes": 4,
+     "url": null
+    },
+    {
+     "title": "Sapataria Costura e Bordado",
+     "category": "Sapateiro",
+     "rating": 3.5,
+     "votes": 64,
+     "url": null
+    },
+    {
+     "title": "Sapataria San Telmo",
+     "category": "Sapateiro",
+     "rating": 4,
+     "votes": 12,
+     "url": null
+    },
+    {
+     "title": "SAPATARIA NOVA JARDINS",
+     "category": "Sapateiro",
+     "rating": 4.8,
+     "votes": 101,
+     "url": "https://sapatarianovajardins.com.br/"
+    },
+    {
+     "title": "Sapataria Cometa",
+     "category": "Loja de calçado",
+     "rating": 4.7,
+     "votes": 80,
+     "url": "http://www.sapatariacometa.com.br/"
+    }
+   ]
+  },
+  "variants": [],
+  "weeks_seen": 2
+ },
+ {
+  "keyword": "costura da vila",
+  "category": "6_bens_reparos",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-15"
+  ],
+  "volume": 720,
+  "cpc": 0.06,
+  "competition_index": 7,
+  "monthly": [
+   320,
+   260,
+   480,
+   480,
+   590,
+   590,
+   720,
+   880,
+   720,
+   720,
+   720,
+   590,
+   720,
+   590,
+   590,
+   720,
+   720,
+   880,
+   880,
+   720,
+   720,
+   720,
+   720,
+   720
+  ],
+  "growth": 1.06,
+  "last_seen": "2026-12-15",
+  "supply": {
+   "checked": "2026-12-15",
+   "results": 20,
+   "strong": 5,
+   "avg_rating": 4.5,
+   "median_votes": 42,
+   "top": [
+    {
+     "title": "Costura da Vila",
+     "category": "Loja de costura",
+     "rating": 4.9,
+     "votes": 190,
+     "url": null
+    },
+    {
+     "title": "Ellegancy Costura | Ateliê de Costuras - Unidade Vila Olímpia",
+     "category": "Costureira",
+     "rating": 4.8,
+     "votes": 1164,
+     "url": "https://elcosturas.com.br/unidades/ellegancy-costuras-unidade-vila-olimpia/?utm_source=google&utm_medium=organic&utm_campaign=google_meu_negocio&utm_content=vila_olimpia"
+    },
+    {
+     "title": "Costura Tudo",
+     "category": "Costureira",
+     "rating": 4.8,
+     "votes": 197,
+     "url": "http://www.costuratudo.com/"
+    },
+    {
+     "title": "Dona Filó - Casa da Costura Vila Nova Conceição",
+     "category": "Serviço de ajuste de roupas",
+     "rating": 4.8,
+     "votes": 24,
+     "url": "http://www.donafilocostura.com.br/"
+    },
+    {
+     "title": "Bendito Ponto",
+     "category": "Serviço de ajuste de roupas",
+     "rating": 4.1,
+     "votes": 96,
+     "url": "https://benditoponto.com.br/"
+    },
+    {
+     "title": "Arranjos Express Pamplona",
+     "category": "Loja de costura",
+     "rating": 4.4,
+     "votes": 117,
+     "url": "http://www.arranjosexpress.com.br/"
+    }
+   ]
+  },
+  "variants": [],
+  "weeks_seen": 2
+ },
+ {
   "keyword": "hospital veterinário 24 horas covet diagnóstico veterinário",
   "category": "4_pets",
   "first_seen": "2026-12-12",

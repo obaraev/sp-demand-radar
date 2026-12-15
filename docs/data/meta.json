@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-13T10:45Z",
+ "updated": "2026-12-15T06:48Z",
  "mock": false,
- "category_today": "4_pets",
+ "category_today": "6_bens_reparos",
  "status": "ok",
  "keywords_tracked": 3295,
- "supply_checked": 1122,
- "spend_month": 2.38,
+ "supply_checked": 1186,
+ "spend_month": 2.53,
  "budget_month": 15,
  "spend_by_month": {
-  "2026-12": 2.376
+  "2026-12": 2.532
  },
  "categories": [
   "1_casa_reforma",
@@ -101,6 +101,18 @@
     "run 2026-12-13T10:44:44Z",
     "4_pets: 8744 suggestions, 264 kept after filters, 3 unadvertised",
     "4_pets: supply checks done: 30"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "category": "6_bens_reparos",
+   "status": "ok",
+   "cost": 0.156,
+   "log": [
+    "run 2026-12-15T06:47:42Z",
+    "6_bens_reparos: 15185 suggestions, 400 kept after filters, 6 unadvertised",
+    "supply check failed for 'ouro branco joia': Task error 40102: No Search Results.",
+    "6_bens_reparos: supply checks done: 29"
    ]
   }
  ]

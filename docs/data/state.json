@@ -81,10 +81,22 @@
     "4_pets: 8744 suggestions, 264 kept after filters, 3 unadvertised",
     "4_pets: supply checks done: 30"
    ]
+  },
+  {
+   "date": "2026-12-15",
+   "category": "6_bens_reparos",
+   "status": "ok",
+   "cost": 0.156,
+   "log": [
+    "run 2026-12-15T06:47:42Z",
+    "6_bens_reparos: 15185 suggestions, 400 kept after filters, 6 unadvertised",
+    "supply check failed for 'ouro branco joia': Task error 40102: No Search Results.",
+    "6_bens_reparos: supply checks done: 29"
+   ]
   }
  ],
  "spend": {
-  "2026-12": 2.376
+  "2026-12": 2.532
  },
  "location_code": 1001773
 }

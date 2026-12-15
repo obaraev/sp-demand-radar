@@ -343,6 +343,13 @@
   "growth": 1.08
  },
  {
+  "keyword": "dpot moveis",
+  "category": "6_bens_reparos",
+  "volume": 210,
+  "cpc": 1.58,
+  "growth": 0.75
+ },
+ {
   "keyword": "jupiter dedetizadora",
   "category": "1_casa_reforma",
   "volume": 210,
@@ -369,6 +376,20 @@
   "volume": 210,
   "cpc": 2.46,
   "growth": 1.07
+ },
+ {
+  "keyword": "preferida colchoes",
+  "category": "6_bens_reparos",
+  "volume": 170,
+  "cpc": 1.17,
+  "growth": 1.02
+ },
+ {
+  "keyword": "yas moveis planejados",
+  "category": "6_bens_reparos",
+  "volume": 170,
+  "cpc": 0.89,
+  "growth": 2.29
  },
  {
   "keyword": "planeta criança escola bilíngue berçârio ed infantil",
@@ -523,6 +544,13 @@
   "volume": 70,
   "cpc": 1.31,
   "growth": 1.12
+ },
+ {
+  "keyword": "ondo moveis",
+  "category": "6_bens_reparos",
+  "volume": 70,
+  "cpc": 1.18,
+  "growth": 2.45
  },
  {
   "keyword": "aubrick escola bilingue",
