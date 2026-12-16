@@ -343,6 +343,20 @@
   "growth": 1.08
  },
  {
+  "keyword": "arco íris funilaria e pintura",
+  "category": "7_auto_servicos",
+  "volume": 260,
+  "cpc": 1.43,
+  "growth": 0.94
+ },
+ {
+  "keyword": "bpr funilaria e pintura",
+  "category": "7_auto_servicos",
+  "volume": 260,
+  "cpc": 0.87,
+  "growth": 1.73
+ },
+ {
   "keyword": "dpot moveis",
   "category": "6_bens_reparos",
   "volume": 210,
@@ -378,6 +392,13 @@
   "growth": 1.07
  },
  {
+  "keyword": "chaveiro telles",
+  "category": "7_auto_servicos",
+  "volume": 210,
+  "cpc": 1.25,
+  "growth": 1.31
+ },
+ {
   "keyword": "preferida colchoes",
   "category": "6_bens_reparos",
   "volume": 170,
@@ -404,6 +425,13 @@
   "volume": 170,
   "cpc": 1.6,
   "growth": 1.38
+ },
+ {
+  "keyword": "concept blindados",
+  "category": "7_auto_servicos",
+  "volume": 170,
+  "cpc": 1.15,
+  "growth": 1.85
  },
  {
   "keyword": "jóias brasil",
@@ -453,6 +481,27 @@
   "volume": 110,
   "cpc": 1.32,
   "growth": 3.55
+ },
+ {
+  "keyword": "rb blindagem",
+  "category": "7_auto_servicos",
+  "volume": 110,
+  "cpc": 2.3,
+  "growth": 0.76
+ },
+ {
+  "keyword": "rb blindagens",
+  "category": "7_auto_servicos",
+  "volume": 110,
+  "cpc": 2.3,
+  "growth": 0.76
+ },
+ {
+  "keyword": "oficina desamassa barra funda",
+  "category": "7_auto_servicos",
+  "volume": 110,
+  "cpc": 1.19,
+  "growth": 2.82
  },
  {
   "keyword": "dddrin dedetização",
@@ -509,6 +558,20 @@
   "volume": 70,
   "cpc": 3.28,
   "growth": 1.0
+ },
+ {
+  "keyword": "marc blindados",
+  "category": "7_auto_servicos",
+  "volume": 70,
+  "cpc": 2.82,
+  "growth": 0.92
+ },
+ {
+  "keyword": "marc blindagem",
+  "category": "7_auto_servicos",
+  "volume": 70,
+  "cpc": 2.82,
+  "growth": 0.92
  },
  {
   "keyword": "buffet espaco",
@@ -593,6 +656,13 @@
   "volume": 50,
   "cpc": 1.88,
   "growth": 1.92
+ },
+ {
+  "keyword": "envelopamento de elevador",
+  "category": "7_auto_servicos",
+  "volume": 50,
+  "cpc": 1.73,
+  "growth": 1.7
  },
  {
   "keyword": "barbearia ramos",

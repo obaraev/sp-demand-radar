@@ -8198,7 +8198,8 @@
   "category": "7_auto_servicos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-16"
   ],
   "volume": 5400,
   "cpc": 0,
@@ -8230,14 +8231,66 @@
    4400
   ],
   "growth": 0.88,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-16",
+  "supply": {
+   "checked": "2026-12-16",
+   "results": 20,
+   "strong": 2,
+   "avg_rating": 4.58,
+   "median_votes": 2,
+   "top": [
+    {
+     "title": "Concierge - Bairro Jardins",
+     "category": null,
+     "rating": null,
+     "votes": 0,
+     "url": null
+    },
+    {
+     "title": "Senior Concierge",
+     "category": "Escritório da empresa",
+     "rating": 4.7,
+     "votes": 111,
+     "url": "http://www.seniorconcierge.com.br/"
+    },
+    {
+     "title": "Premier Concierge Brazil",
+     "category": "Agência de viagens",
+     "rating": 5,
+     "votes": 36,
+     "url": "https://premierconciergebrazil.com/"
+    },
+    {
+     "title": "Concierge de Viagem",
+     "category": "Agência de turismo",
+     "rating": null,
+     "votes": 0,
+     "url": "https://www.conciergedeviagem.com/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=15887098691954170587"
+    },
+    {
+     "title": "Saude Concierge",
+     "category": "Escritório da empresa",
+     "rating": 1.9,
+     "votes": 40,
+     "url": null
+    },
+    {
+     "title": "Doc Concierge",
+     "category": "Escritório de contabilidade",
+     "rating": 4.7,
+     "votes": 16,
+     "url": "http://www.docconcierge.com.br/"
+    }
+   ]
+  }
  },
  "oque e concierge": {
   "keyword": "oque e concierge",
   "category": "7_auto_servicos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-16"
   ],
   "volume": 1600,
   "cpc": 0,
@@ -8269,14 +8322,15 @@
    1900
   ],
   "growth": 1.64,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-16"
  },
  "bradesco concierge": {
   "keyword": "bradesco concierge",
   "category": "7_auto_servicos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-16"
   ],
   "volume": 880,
   "cpc": 0,
@@ -8308,14 +8362,66 @@
    720
   ],
   "growth": 0.94,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-16",
+  "supply": {
+   "checked": "2026-12-16",
+   "results": 19,
+   "strong": 1,
+   "avg_rating": 2.83,
+   "median_votes": 24,
+   "top": [
+    {
+     "title": "Concierge Bradesco",
+     "category": "Sala VIP",
+     "rating": null,
+     "votes": 0,
+     "url": null
+    },
+    {
+     "title": "PRIME JD.AMERICA-USP .",
+     "category": "Banco",
+     "rating": 2,
+     "votes": 24,
+     "url": "http://www.bradesco.com.br/"
+    },
+    {
+     "title": "JD.AMERICA-USP .",
+     "category": "Banco",
+     "rating": 2.5,
+     "votes": 35,
+     "url": "http://www.bradesco.com.br/"
+    },
+    {
+     "title": "Bradesco Seguros",
+     "category": "Banco",
+     "rating": 1,
+     "votes": 3,
+     "url": "http://www.bradescoseguros.com.br/"
+    },
+    {
+     "title": "PC.PORTUGAL-USP .",
+     "category": "Banco",
+     "rating": 4.3,
+     "votes": 19,
+     "url": "http://www.bradesco.com.br/"
+    },
+    {
+     "title": "Agência Corporate Bradesco - 1349 .",
+     "category": "Banco",
+     "rating": 2.2,
+     "votes": 9,
+     "url": "http://www.bradesco.com.br/"
+    }
+   ]
+  }
  },
  "oque é concierge": {
   "keyword": "oque é concierge",
   "category": "7_auto_servicos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-16"
   ],
   "volume": 720,
   "cpc": 0,
@@ -8347,6 +8453,6 @@
    720
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-16"
  }
 }
