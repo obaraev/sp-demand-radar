@@ -399,6 +399,13 @@
   "growth": 1.31
  },
  {
+  "keyword": "hitech blindagens",
+  "category": "7_auto_servicos",
+  "volume": 210,
+  "cpc": 0.78,
+  "growth": 1.74
+ },
+ {
   "keyword": "preferida colchoes",
   "category": "6_bens_reparos",
   "volume": 170,
@@ -425,6 +432,13 @@
   "volume": 170,
   "cpc": 1.6,
   "growth": 1.38
+ },
+ {
+  "keyword": "mastercard black concierge",
+  "category": "7_auto_servicos",
+  "volume": 170,
+  "cpc": 2.27,
+  "growth": 0.65
  },
  {
   "keyword": "concept blindados",
@@ -462,6 +476,34 @@
   "growth": 1.0
  },
  {
+  "keyword": "e11 blindagens",
+  "category": "7_auto_servicos",
+  "volume": 140,
+  "cpc": 1.74,
+  "growth": 0.75
+ },
+ {
+  "keyword": "concept blindagens",
+  "category": "7_auto_servicos",
+  "volume": 140,
+  "cpc": 1.32,
+  "growth": 1.09
+ },
+ {
+  "keyword": "blindagens concept",
+  "category": "7_auto_servicos",
+  "volume": 140,
+  "cpc": 1.32,
+  "growth": 1.09
+ },
+ {
+  "keyword": "universe estética automotiva",
+  "category": "7_auto_servicos",
+  "volume": 140,
+  "cpc": 1.07,
+  "growth": 1.33
+ },
+ {
   "keyword": "colchões kenko",
   "category": "6_bens_reparos",
   "volume": 110,
@@ -495,6 +537,20 @@
   "volume": 110,
   "cpc": 2.3,
   "growth": 0.76
+ },
+ {
+  "keyword": "blindagem target",
+  "category": "7_auto_servicos",
+  "volume": 110,
+  "cpc": 2.03,
+  "growth": 0.79
+ },
+ {
+  "keyword": "bélico blindagem",
+  "category": "7_auto_servicos",
+  "volume": 110,
+  "cpc": 1.81,
+  "growth": 0.84
  },
  {
   "keyword": "oficina desamassa barra funda",
@@ -544,6 +600,13 @@
   "volume": 90,
   "cpc": 3.61,
   "growth": 1.62
+ },
+ {
+  "keyword": "fenix funilaria e pintura",
+  "category": "7_auto_servicos",
+  "volume": 90,
+  "cpc": 1.57,
+  "growth": 1.17
  },
  {
   "keyword": "quick massage para empresas",

@@ -170960,12 +170960,63 @@
    "demand": 0.58,
    "value": 0.1,
    "growth": 0.26,
-   "gap": null
+   "gap": 0.25
   },
-  "score": null,
+  "score": 7.5,
   "pre_score": 30.0,
   "weeks_seen": 2,
-  "brand": false
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-16",
+   "results": 20,
+   "strong": 9,
+   "avg_rating": 4.49,
+   "median_votes": 102,
+   "top": [
+    {
+     "title": "Leandrini Full Service",
+     "category": "Loja de acessórios automotivos",
+     "rating": 4.3,
+     "votes": 55,
+     "url": "https://www.leandrini.com.br/"
+    },
+    {
+     "title": "NB FILM Som Estética Automotiva LTDA",
+     "category": "Loja de acessórios automotivos",
+     "rating": 4.7,
+     "votes": 101,
+     "url": "http://www.nbfilm.com.br/"
+    },
+    {
+     "title": "Envelopamento de móveis parede elevador automotivo",
+     "category": "Decorador de interiores",
+     "rating": null,
+     "votes": 0,
+     "url": "https://wa.link/gi6bhi"
+    },
+    {
+     "title": "The W | Itaim Bibi",
+     "category": "Loja de acessórios automotivos",
+     "rating": 4.8,
+     "votes": 608,
+     "url": "https://thew.com.br/"
+    },
+    {
+     "title": "Película Antivandalismo PS16, PS12, PS8 e PPF - Auto Seguro",
+     "category": "Serviço de aplicação de película automotiva",
+     "rating": 5,
+     "votes": 44,
+     "url": "https://api.whatsapp.com/send?phone=5511955704140"
+    },
+    {
+     "title": "POWER FILM PINHEIROS I VISION PROTECT",
+     "category": "Loja de som para carros",
+     "rating": 4.9,
+     "votes": 74,
+     "url": "https://www.instagram.com/visionprotectfilms?igsh=N3l2NWs2d3p5NjFy"
+    }
+   ]
+  }
  },
  "envelopamento": {
   "keyword": "envelopamento",
@@ -173236,12 +173287,63 @@
    "demand": 0.5,
    "value": 0.12,
    "growth": 0.37,
-   "gap": null
+   "gap": 0.3
   },
-  "score": null,
+  "score": 9.1,
   "pre_score": 30.3,
   "weeks_seen": 2,
-  "brand": false
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-16",
+   "results": 20,
+   "strong": 7,
+   "avg_rating": 4.98,
+   "median_votes": 44,
+   "top": [
+    {
+     "title": "3X Transporte Executivo/ Motorista Particular SP",
+     "category": "Serviço de transporte",
+     "rating": 5,
+     "votes": 53,
+     "url": "https://3xtransporteexecutivo.com.br/"
+    },
+    {
+     "title": "DM Motorista Particular",
+     "category": "Serviço de motorista",
+     "rating": 5,
+     "votes": 1,
+     "url": null
+    },
+    {
+     "title": "Driver Premium",
+     "category": "Serviço de motorista",
+     "rating": 5,
+     "votes": 145,
+     "url": "http://www.driverpremium.com.br/"
+    },
+    {
+     "title": "Adriver Transporte Executivo",
+     "category": "Serviço de motorista",
+     "rating": 4.9,
+     "votes": 447,
+     "url": "https://www.adriver.com.br/"
+    },
+    {
+     "title": "AM DRIVER PREMIUM",
+     "category": "Serviço de transporte",
+     "rating": 5,
+     "votes": 12,
+     "url": "http://www.amdriverpremium.com.br/"
+    },
+    {
+     "title": "Impact Transfer Executive",
+     "category": "Serviço de transporte",
+     "rating": 5,
+     "votes": 26,
+     "url": "https://impacttransfer.com.br/"
+    }
+   ]
+  }
  },
  "mudanças residenciais": {
   "keyword": "mudanças residenciais",
@@ -174252,12 +174354,63 @@
    "demand": 0.34,
    "value": 0.39,
    "growth": 0.21,
-   "gap": null
+   "gap": 0.33
   },
-  "score": null,
+  "score": 11.1,
   "pre_score": 33.6,
   "weeks_seen": 2,
-  "brand": false
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-16",
+   "results": 20,
+   "strong": 6,
+   "avg_rating": 4.71,
+   "median_votes": 63,
+   "top": [
+    {
+     "title": "EXPRESS AUTOMOTIVE FUNILARIA E PINTURA",
+     "category": "Funilaria",
+     "rating": 4.7,
+     "votes": 42,
+     "url": "http://www.expressfunilariaepintura.com.br/"
+    },
+    {
+     "title": "GD Funilaria Express",
+     "category": "Funilaria",
+     "rating": 4.2,
+     "votes": 15,
+     "url": "http://www.gdmotors.com.br/"
+    },
+    {
+     "title": "Imperatriz Funilaria Express",
+     "category": "Funilaria",
+     "rating": 5,
+     "votes": 391,
+     "url": "http://www.instagram.com/imperatrizfunilaria"
+    },
+    {
+     "title": "Funilaria Paulista Express",
+     "category": "Oficina de carroceria",
+     "rating": 3.7,
+     "votes": 98,
+     "url": null
+    },
+    {
+     "title": "Arthur Express - Martelinho de Ouro",
+     "category": "Martelinho de ouro",
+     "rating": 4.9,
+     "votes": 177,
+     "url": "https://wa.me/5511948758251?text=Ol%C3%A1%2C+vim+do+Google+e+gostaria+de+mais+informa%C3%A7%C3%B5es"
+    },
+    {
+     "title": "GP Funilaria Express",
+     "category": "Funilaria",
+     "rating": 5,
+     "votes": 6,
+     "url": null
+    }
+   ]
+  }
  },
  "marc blindagens": {
   "keyword": "marc blindagens",
@@ -174727,12 +174880,63 @@
    "demand": 0.38,
    "value": 0.28,
    "growth": 0.35,
-   "gap": null
+   "gap": 0.37
   },
-  "score": null,
+  "score": 12.2,
   "pre_score": 32.9,
   "weeks_seen": 2,
-  "brand": false
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-16",
+   "results": 11,
+   "strong": 5,
+   "avg_rating": 4.75,
+   "median_votes": 84,
+   "top": [
+    {
+     "title": "Chaveiro e Carimbos Vila Prudente (Sonda)",
+     "category": "Chaveiro(a)",
+     "rating": 4.8,
+     "votes": 175,
+     "url": null
+    },
+    {
+     "title": "Chaveiro Vila Prudente Sp",
+     "category": "Chaveiro(a)",
+     "rating": 4.9,
+     "votes": 321,
+     "url": "http://linktr.ee/chaveiroazevedo"
+    },
+    {
+     "title": "Chaveiro 24h Socorro",
+     "category": "Chaveiro(a)",
+     "rating": 4.4,
+     "votes": 7,
+     "url": null
+    },
+    {
+     "title": "Chaveiro Canaã Ibitirama",
+     "category": "Serviço de cópia de chaves",
+     "rating": 4.8,
+     "votes": 116,
+     "url": null
+    },
+    {
+     "title": "Chaveiro Pichu",
+     "category": "Chaveiro(a)",
+     "rating": 4.7,
+     "votes": 84,
+     "url": null
+    },
+    {
+     "title": "Artur Chaveiro",
+     "category": "Chaveiro(a)",
+     "rating": 4.6,
+     "votes": 79,
+     "url": null
+    }
+   ]
+  }
  },
  "chaveiro mais próximo de mim": {
   "keyword": "chaveiro mais próximo de mim",
@@ -175449,12 +175653,63 @@
    "demand": 0.31,
    "value": 0.38,
    "growth": 0.04,
-   "gap": null
+   "gap": 0.43
   },
-  "score": null,
+  "score": 12.4,
   "pre_score": 28.8,
   "weeks_seen": 2,
-  "brand": false
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-16",
+   "results": 20,
+   "strong": 4,
+   "avg_rating": 4.62,
+   "median_votes": 57,
+   "top": [
+    {
+     "title": "Chaveiro 24 Horas a Domicílio",
+     "category": "Serviço de chaveiro emergencial",
+     "rating": 4.7,
+     "votes": 53,
+     "url": "https://chaveirocayres24h.com.br/"
+    },
+    {
+     "title": "Chaveiro 24 Horas LAR FORTE",
+     "category": "Chaveiro(a)",
+     "rating": 4.9,
+     "votes": 150,
+     "url": "http://www.chaveirolarforte.com.br/"
+    },
+    {
+     "title": "Chaveiro 24 horas centro e zona norte SP - Atendimento a domicílio",
+     "category": "Serviço de chaveiro emergencial",
+     "rating": 4.8,
+     "votes": 111,
+     "url": "https://chaveiromaissp24h.online/"
+    },
+    {
+     "title": "Chaveiro 24 horas",
+     "category": "Chaveiro(a)",
+     "rating": 4.9,
+     "votes": 94,
+     "url": null
+    },
+    {
+     "title": "Chaveiro 24 Horas",
+     "category": "Chaveiro(a)",
+     "rating": 5,
+     "votes": 516,
+     "url": null
+    },
+    {
+     "title": "Chaveiro Carro e Casa - Zona Norte de São Paulo",
+     "category": "Chaveiro(a)",
+     "rating": 4.5,
+     "votes": 8,
+     "url": "https://chaveirocarroecasa.com.br/"
+    }
+   ]
+  }
  },
  "chaveiro na zona norte": {
   "keyword": "chaveiro na zona norte",
@@ -175500,12 +175755,63 @@
    "demand": 0.31,
    "value": 0.38,
    "growth": 0.04,
-   "gap": null
+   "gap": 0.43
   },
-  "score": null,
+  "score": 12.4,
   "pre_score": 28.8,
   "weeks_seen": 2,
-  "brand": false
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-16",
+   "results": 20,
+   "strong": 4,
+   "avg_rating": 4.62,
+   "median_votes": 57,
+   "top": [
+    {
+     "title": "Chaveiro 24 Horas a Domicílio",
+     "category": "Serviço de chaveiro emergencial",
+     "rating": 4.7,
+     "votes": 53,
+     "url": "https://chaveirocayres24h.com.br/"
+    },
+    {
+     "title": "Chaveiro 24 Horas LAR FORTE",
+     "category": "Chaveiro(a)",
+     "rating": 4.9,
+     "votes": 150,
+     "url": "http://www.chaveirolarforte.com.br/"
+    },
+    {
+     "title": "Chaveiro 24 horas centro e zona norte SP - Atendimento a domicílio",
+     "category": "Serviço de chaveiro emergencial",
+     "rating": 4.8,
+     "votes": 111,
+     "url": "https://chaveiromaissp24h.online/"
+    },
+    {
+     "title": "Chaveiro 24 horas",
+     "category": "Chaveiro(a)",
+     "rating": 4.9,
+     "votes": 94,
+     "url": null
+    },
+    {
+     "title": "Chaveiro 24 Horas",
+     "category": "Chaveiro(a)",
+     "rating": 5,
+     "votes": 516,
+     "url": null
+    },
+    {
+     "title": "Chaveiro Carro e Casa - Zona Norte de São Paulo",
+     "category": "Chaveiro(a)",
+     "rating": 4.5,
+     "votes": 8,
+     "url": "https://chaveirocarroecasa.com.br/"
+    }
+   ]
+  }
  },
  "mastercard concierge": {
   "keyword": "mastercard concierge",
@@ -175704,12 +176010,63 @@
    "demand": 0.31,
    "value": 0.34,
    "growth": 0.36,
-   "gap": null
+   "gap": 0.6
   },
-  "score": null,
+  "score": 20.0,
   "pre_score": 33.4,
   "weeks_seen": 2,
-  "brand": false
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-16",
+   "results": 20,
+   "strong": 2,
+   "avg_rating": 4.42,
+   "median_votes": 31,
+   "top": [
+    {
+     "title": "Chaveiro 24 horas centro e zona norte SP - Atendimento a domicílio",
+     "category": "Serviço de chaveiro emergencial",
+     "rating": 4.8,
+     "votes": 111,
+     "url": "https://chaveiromaissp24h.online/"
+    },
+    {
+     "title": "Victor Chaveiro 24 horas serviço emergencial, aberturas residenciais e socorro automotivo",
+     "category": "Chaveiro(a)",
+     "rating": 5,
+     "votes": 509,
+     "url": "https://portalcomerciolocal.com.br/victor-chaveiro-24-horas/"
+    },
+    {
+     "title": "Chaveiro ajato",
+     "category": "Chaveiro(a)",
+     "rating": 4.5,
+     "votes": 210,
+     "url": "http://chaveiro24horasboss.com.br/"
+    },
+    {
+     "title": "Help chaveiro",
+     "category": "Chaveiro(a)",
+     "rating": 5,
+     "votes": 51,
+     "url": "http://www.sampaiochaveiro.com.br/"
+    },
+    {
+     "title": "Chaveiro & Carimbos Kadu",
+     "category": "Chaveiro(a)",
+     "rating": 4.7,
+     "votes": 37,
+     "url": "https://kaduchaveiro.ativasite.com.br/a"
+    },
+    {
+     "title": "Chaveiro Sênior & Carimbos",
+     "category": "Chaveiro(a)",
+     "rating": 4.7,
+     "votes": 59,
+     "url": null
+    }
+   ]
+  }
  },
  "blindagem de veiculos": {
   "keyword": "blindagem de veiculos",
@@ -177419,12 +177776,28 @@
    "demand": 0.2,
    "value": 0.51,
    "growth": 0.19,
-   "gap": null
+   "gap": 1.0
   },
-  "score": null,
+  "score": 33.8,
   "pre_score": 33.8,
   "weeks_seen": 2,
-  "brand": false
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-16",
+   "results": 1,
+   "strong": 0,
+   "avg_rating": 4,
+   "median_votes": 54,
+   "top": [
+    {
+     "title": "Mastercard Brasil Soluções de Pagamento",
+     "category": "Escritório da empresa",
+     "rating": 4,
+     "votes": 54,
+     "url": "http://mastercard.com.br/"
+    }
+   ]
+  }
  },
  "arco íris funilaria e pintura": {
   "keyword": "arco íris funilaria e pintura",
@@ -177537,12 +177910,63 @@
    "demand": 0.38,
    "value": 0.1,
    "growth": 0.74,
-   "gap": null
+   "gap": 0.5
   },
-  "score": null,
+  "score": 16.3,
   "pre_score": 32.6,
   "weeks_seen": 2,
-  "brand": false
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-16",
+   "results": 20,
+   "strong": 3,
+   "avg_rating": 4.82,
+   "median_votes": 57,
+   "top": [
+    {
+     "title": "Chaveiro Assumpção",
+     "category": "Chaveiro(a)",
+     "rating": 4.9,
+     "votes": 48,
+     "url": null
+    },
+    {
+     "title": "Chaveiro Peixoto",
+     "category": "Chaveiro(a)",
+     "rating": 4.9,
+     "votes": 48,
+     "url": "https://www.instagram.com/chaveiropeixoto"
+    },
+    {
+     "title": "Souza chaveiro",
+     "category": "Chaveiro(a)",
+     "rating": 5,
+     "votes": 9,
+     "url": "https://w.app/souzachaveiro"
+    },
+    {
+     "title": "Paulista",
+     "category": "Chaveiro(a)",
+     "rating": 4.9,
+     "votes": 160,
+     "url": "https://www.chaveiropaulistaaugusta.com.br/"
+    },
+    {
+     "title": "CHAVEIRO FAROL DA BARRA 24h. & MATERIAIS ELÉTRICO E HIDRÁULICO .",
+     "category": "Chaveiro(a)",
+     "rating": 4.8,
+     "votes": 64,
+     "url": "https://wa.me/5511975774969?text=Ol%C3%A1%20eu%20vim%20atrav%C3%A9s%20do%20google%2C%20gostarias%20de%20mais%20informa%C3%A7%C3%B5es%20"
+    },
+    {
+     "title": "Chaveiro Jardins",
+     "category": "Serviço de cópia de chaves",
+     "rating": 4.7,
+     "votes": 51,
+     "url": "https://www.instagram.com/mackbrill/"
+    }
+   ]
+  }
  },
  "copia de chave perto de mim": {
   "keyword": "copia de chave perto de mim",
@@ -177588,12 +178012,63 @@
    "demand": 0.38,
    "value": 0.1,
    "growth": 0.74,
-   "gap": null
+   "gap": 0.5
   },
-  "score": null,
+  "score": 16.3,
   "pre_score": 32.6,
   "weeks_seen": 2,
-  "brand": false
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-16",
+   "results": 20,
+   "strong": 3,
+   "avg_rating": 4.82,
+   "median_votes": 57,
+   "top": [
+    {
+     "title": "Chaveiro Assumpção",
+     "category": "Chaveiro(a)",
+     "rating": 4.9,
+     "votes": 48,
+     "url": null
+    },
+    {
+     "title": "Chaveiro Peixoto",
+     "category": "Chaveiro(a)",
+     "rating": 4.9,
+     "votes": 48,
+     "url": "https://www.instagram.com/chaveiropeixoto"
+    },
+    {
+     "title": "Souza chaveiro",
+     "category": "Chaveiro(a)",
+     "rating": 5,
+     "votes": 9,
+     "url": "https://w.app/souzachaveiro"
+    },
+    {
+     "title": "Paulista",
+     "category": "Chaveiro(a)",
+     "rating": 4.9,
+     "votes": 160,
+     "url": "https://www.chaveiropaulistaaugusta.com.br/"
+    },
+    {
+     "title": "CHAVEIRO FAROL DA BARRA 24h. & MATERIAIS ELÉTRICO E HIDRÁULICO .",
+     "category": "Chaveiro(a)",
+     "rating": 4.8,
+     "votes": 64,
+     "url": "https://wa.me/5511975774969?text=Ol%C3%A1%20eu%20vim%20atrav%C3%A9s%20do%20google%2C%20gostarias%20de%20mais%20informa%C3%A7%C3%B5es%20"
+    },
+    {
+     "title": "Chaveiro Jardins",
+     "category": "Serviço de cópia de chaves",
+     "rating": 4.7,
+     "votes": 51,
+     "url": "https://www.instagram.com/mackbrill/"
+    }
+   ]
+  }
  },
  "funilaria zona norte": {
   "keyword": "funilaria zona norte",
@@ -179169,12 +179644,63 @@
    "demand": 0.24,
    "value": 0.33,
    "growth": 0.3,
-   "gap": null
+   "gap": 0.5
   },
-  "score": null,
+  "score": 14.6,
   "pre_score": 29.2,
   "weeks_seen": 2,
-  "brand": false
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-16",
+   "results": 20,
+   "strong": 3,
+   "avg_rating": 4.83,
+   "median_votes": 28,
+   "top": [
+    {
+     "title": "Chaveiro 24 horas",
+     "category": "Chaveiro(a)",
+     "rating": 4.9,
+     "votes": 94,
+     "url": null
+    },
+    {
+     "title": "Chaveiro Paulistano 24 Horas",
+     "category": "Chaveiro(a)",
+     "rating": 4.7,
+     "votes": 12,
+     "url": "https://paulistano-chaveiro-24-horas.lovable.app/"
+    },
+    {
+     "title": "Chaveiro Duas Avenidas",
+     "category": "Chaveiro(a)",
+     "rating": 4.7,
+     "votes": 29,
+     "url": "https://chaveiroduasavenidas.com.br/"
+    },
+    {
+     "title": "Chaveiro Geral SP- Chaveiro 24 Horas em São Paulo",
+     "category": "Serviço de chaveiro emergencial",
+     "rating": 5,
+     "votes": 156,
+     "url": "https://chaveirogeral24hsp.com.br/"
+    },
+    {
+     "title": "Chaveiro Denis",
+     "category": "Chaveiro(a)",
+     "rating": 4.9,
+     "votes": 247,
+     "url": "http://chaveiro24hsjardins.com.br/"
+    },
+    {
+     "title": "J.R. Chaveiro",
+     "category": "Chaveiro(a)",
+     "rating": 5,
+     "votes": 24,
+     "url": null
+    }
+   ]
+  }
  },
  "chaveiro vila formosa": {
   "keyword": "chaveiro vila formosa",
@@ -179671,12 +180197,63 @@
    "demand": 0.24,
    "value": 0.3,
    "growth": 0.46,
-   "gap": null
+   "gap": 0.5
   },
-  "score": null,
+  "score": 15.6,
   "pre_score": 31.1,
   "weeks_seen": 2,
-  "brand": false
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-16",
+   "results": 16,
+   "strong": 3,
+   "avg_rating": 4.68,
+   "median_votes": 27,
+   "top": [
+    {
+     "title": "Carandai Chaveiro",
+     "category": "Chaveiro(a)",
+     "rating": 4.8,
+     "votes": 58,
+     "url": null
+    },
+    {
+     "title": "Chaveiro Carro e Casa - Zona Norte de São Paulo",
+     "category": "Chaveiro(a)",
+     "rating": 4.5,
+     "votes": 8,
+     "url": "https://chaveirocarroecasa.com.br/"
+    },
+    {
+     "title": "Chaveiro Automotivo Porto Serviço - RTG",
+     "category": "Chaveiro(a)",
+     "rating": 4.9,
+     "votes": 38,
+     "url": "https://www.portoseguro.com.br/centro-automotivo/oficinas/661?utm_source=google&utm_medium=maps&utm_campaign=lbm_661"
+    },
+    {
+     "title": "Chaveiro e Carimbos 2002 - APENAS HORÁRIO COMERCIAL",
+     "category": "Chaveiro(a)",
+     "rating": 5,
+     "votes": 364,
+     "url": null
+    },
+    {
+     "title": "Chaveiro Cardoso",
+     "category": "Chaveiro(a)",
+     "rating": 4.9,
+     "votes": 10,
+     "url": null
+    },
+    {
+     "title": "Chaveiro 3 E",
+     "category": "Chaveiro(a)",
+     "rating": 4.2,
+     "votes": 23,
+     "url": null
+    }
+   ]
+  }
  },
  "truffi blindagem": {
   "keyword": "truffi blindagem",
@@ -181356,12 +181933,63 @@
    "demand": 0.24,
    "value": 0.26,
    "growth": 0.61,
-   "gap": null
+   "gap": 0.25
   },
-  "score": null,
+  "score": 8.1,
   "pre_score": 32.3,
   "weeks_seen": 2,
-  "brand": false
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-16",
+   "results": 20,
+   "strong": 9,
+   "avg_rating": 4.49,
+   "median_votes": 102,
+   "top": [
+    {
+     "title": "Leandrini Full Service",
+     "category": "Loja de acessórios automotivos",
+     "rating": 4.3,
+     "votes": 55,
+     "url": "https://www.leandrini.com.br/"
+    },
+    {
+     "title": "NB FILM Som Estética Automotiva LTDA",
+     "category": "Loja de acessórios automotivos",
+     "rating": 4.7,
+     "votes": 101,
+     "url": "http://www.nbfilm.com.br/"
+    },
+    {
+     "title": "Envelopamento de móveis parede elevador automotivo",
+     "category": "Decorador de interiores",
+     "rating": null,
+     "votes": 0,
+     "url": "https://wa.link/gi6bhi"
+    },
+    {
+     "title": "The W | Itaim Bibi",
+     "category": "Loja de acessórios automotivos",
+     "rating": 4.8,
+     "votes": 608,
+     "url": "https://thew.com.br/"
+    },
+    {
+     "title": "Película Antivandalismo PS16, PS12, PS8 e PPF - Auto Seguro",
+     "category": "Serviço de aplicação de película automotiva",
+     "rating": 5,
+     "votes": 44,
+     "url": "https://api.whatsapp.com/send?phone=5511955704140"
+    },
+    {
+     "title": "POWER FILM PINHEIROS I VISION PROTECT",
+     "category": "Loja de som para carros",
+     "rating": 4.9,
+     "votes": 74,
+     "url": "https://www.instagram.com/visionprotectfilms?igsh=N3l2NWs2d3p5NjFy"
+    }
+   ]
+  }
  },
  "e11 blindagens": {
   "keyword": "e11 blindagens",
@@ -181407,12 +182035,42 @@
    "demand": 0.17,
    "value": 0.41,
    "growth": 0.29,
-   "gap": null
+   "gap": 1.0
   },
-  "score": null,
+  "score": 30.2,
   "pre_score": 30.2,
   "weeks_seen": 2,
-  "brand": false
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-16",
+   "results": 3,
+   "strong": 0,
+   "avg_rating": 4.67,
+   "median_votes": 11,
+   "top": [
+    {
+     "title": "Eleven 0km & Blindados",
+     "category": "Revendedora de carros usados",
+     "rating": 4.4,
+     "votes": 409,
+     "url": "http://www.eleven0km.com.br/"
+    },
+    {
+     "title": "EB Blindados",
+     "category": "Oficina mecânica",
+     "rating": 4.6,
+     "votes": 11,
+     "url": "http://ebblindados.com.br/"
+    },
+    {
+     "title": "EGS Blindagens - Veículos Blindados",
+     "category": "Oficina mecânica",
+     "rating": 5,
+     "votes": 5,
+     "url": null
+    }
+   ]
+  }
  },
  "contratar diarista": {
   "keyword": "contratar diarista",
@@ -182019,12 +182677,63 @@
    "demand": 0.24,
    "value": 0.24,
    "growth": 0.64,
-   "gap": null
+   "gap": 0.6
   },
-  "score": null,
+  "score": 19.2,
   "pre_score": 32.0,
   "weeks_seen": 2,
-  "brand": false
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-16",
+   "results": 14,
+   "strong": 2,
+   "avg_rating": 4.63,
+   "median_votes": 22,
+   "top": [
+    {
+     "title": "CHAVEIRO NO BOM RETIRO",
+     "category": "Chaveiro(a)",
+     "rating": 4.9,
+     "votes": 72,
+     "url": null
+    },
+    {
+     "title": "Chaveiro Lima 24 horas",
+     "category": "Chaveiro(a)",
+     "rating": 4.4,
+     "votes": 35,
+     "url": "https://chaveirolima24h.com/"
+    },
+    {
+     "title": "Chaveiro 2D 24h",
+     "category": "Chaveiro(a)",
+     "rating": 5,
+     "votes": 16,
+     "url": null
+    },
+    {
+     "title": "LS Chaveiro 24h",
+     "category": "Serviço de chaveiro emergencial",
+     "rating": 4.9,
+     "votes": 186,
+     "url": "http://wa.me/5511916192469"
+    },
+    {
+     "title": "Chaveiro 24 Horas",
+     "category": "Chaveiro(a)",
+     "rating": 5,
+     "votes": 516,
+     "url": null
+    },
+    {
+     "title": "Chaveiro da Graça",
+     "category": "Chaveiro(a)",
+     "rating": 4.6,
+     "votes": 14,
+     "url": null
+    }
+   ]
+  }
  },
  "sp blindados": {
   "keyword": "sp blindados",
@@ -182408,12 +183117,28 @@
    "demand": 0.13,
    "value": 0.47,
    "growth": 0.33,
-   "gap": null
+   "gap": 1.0
   },
-  "score": null,
+  "score": 32.3,
   "pre_score": 32.3,
   "weeks_seen": 2,
-  "brand": false
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-16",
+   "results": 1,
+   "strong": 0,
+   "avg_rating": 5,
+   "median_votes": 1,
+   "top": [
+    {
+     "title": "Target Blindagens - Selections",
+     "category": "Revendedora de carros usados",
+     "rating": 5,
+     "votes": 1,
+     "url": "https://www.targetselections.com.br/"
+    }
+   ]
+  }
  },
  "segurança particular": {
   "keyword": "segurança particular",
@@ -182459,12 +183184,63 @@
    "demand": 0.17,
    "value": 0.37,
    "growth": 0.46,
-   "gap": null
+   "gap": 0.5
   },
-  "score": null,
+  "score": 15.9,
   "pre_score": 31.8,
   "weeks_seen": 2,
-  "brand": false
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-16",
+   "results": 20,
+   "strong": 3,
+   "avg_rating": 4.58,
+   "median_votes": 87,
+   "top": [
+    {
+     "title": "Grupo GP - Patrimonial",
+     "category": "Empresa de segurança",
+     "rating": 3.4,
+     "votes": 231,
+     "url": "http://www.grupogp.com/"
+    },
+    {
+     "title": "DPJ SOLUÇÕES Segurança",
+     "category": "Empresa de segurança",
+     "rating": 5,
+     "votes": 101,
+     "url": "https://dpj-solucoes-seguranca.siteaudit.com.br/?v=1784213263"
+    },
+    {
+     "title": "SUHAI Segurança Pessoal",
+     "category": "Empresa de segurança",
+     "rating": 4.6,
+     "votes": 349,
+     "url": "http://www.suhaiseguranca.com.br/"
+    },
+    {
+     "title": "Grupo Vigilante Free",
+     "category": "Empresa de segurança",
+     "rating": 5,
+     "votes": 249,
+     "url": "http://www.vigilantefree.com.br/"
+    },
+    {
+     "title": "A2 Segurança e Vigilância",
+     "category": "Empresa de segurança",
+     "rating": 4.2,
+     "votes": 126,
+     "url": "https://a2seguranca.com.br/"
+    },
+    {
+     "title": "SECURITY JVS | Portaria e Facilities",
+     "category": "Empresa de segurança",
+     "rating": 5,
+     "votes": 42,
+     "url": "https://securityjvs.com.br/"
+    }
+   ]
+  }
  },
  "chaveiro lima": {
   "keyword": "chaveiro lima",
@@ -182918,12 +183694,63 @@
    "demand": 0.1,
    "value": 0.51,
    "growth": 0.16,
-   "gap": null
+   "gap": 0.37
   },
-  "score": null,
+  "score": 11.0,
   "pre_score": 29.6,
   "weeks_seen": 2,
-  "brand": false
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-16",
+   "results": 20,
+   "strong": 5,
+   "avg_rating": 4.58,
+   "median_votes": 24,
+   "top": [
+    {
+     "title": "Transfer Vip Executive - chauffer service",
+     "category": "Traslado do aeroporto",
+     "rating": 4.9,
+     "votes": 636,
+     "url": "https://transfervipcs.com.br/"
+    },
+    {
+     "title": "Impact Transfer Executive",
+     "category": "Serviço de transporte",
+     "rating": 5,
+     "votes": 26,
+     "url": "https://impacttransfer.com.br/"
+    },
+    {
+     "title": "TRANSFER SP",
+     "category": "Serviço de transporte",
+     "rating": 5,
+     "votes": 16,
+     "url": "http://transfersp.com.br/"
+    },
+    {
+     "title": "Seu Transfer",
+     "category": "Serviço de transporte",
+     "rating": 5,
+     "votes": 307,
+     "url": "https://seutransfer.com.br/"
+    },
+    {
+     "title": "Uesllei Transfer Executivo⚡️Aeroporto e Corporativo SP",
+     "category": "Traslado do aeroporto",
+     "rating": 5,
+     "votes": 173,
+     "url": "https://ueslleitransfer.com.br/"
+    },
+    {
+     "title": "Cs Transfer Transporte Executivo",
+     "category": "Traslado do aeroporto",
+     "rating": 5,
+     "votes": 122,
+     "url": "http://www.cstransfer.com.br/"
+    }
+   ]
+  }
  },
  "transfer para aeroporto": {
   "keyword": "transfer para aeroporto",
@@ -182969,12 +183796,63 @@
    "demand": 0.1,
    "value": 0.51,
    "growth": 0.16,
-   "gap": null
+   "gap": 0.37
   },
-  "score": null,
+  "score": 11.0,
   "pre_score": 29.6,
   "weeks_seen": 2,
-  "brand": false
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-16",
+   "results": 20,
+   "strong": 5,
+   "avg_rating": 4.58,
+   "median_votes": 24,
+   "top": [
+    {
+     "title": "Transfer Vip Executive - chauffer service",
+     "category": "Traslado do aeroporto",
+     "rating": 4.9,
+     "votes": 636,
+     "url": "https://transfervipcs.com.br/"
+    },
+    {
+     "title": "Impact Transfer Executive",
+     "category": "Serviço de transporte",
+     "rating": 5,
+     "votes": 26,
+     "url": "https://impacttransfer.com.br/"
+    },
+    {
+     "title": "TRANSFER SP",
+     "category": "Serviço de transporte",
+     "rating": 5,
+     "votes": 16,
+     "url": "http://transfersp.com.br/"
+    },
+    {
+     "title": "Seu Transfer",
+     "category": "Serviço de transporte",
+     "rating": 5,
+     "votes": 307,
+     "url": "https://seutransfer.com.br/"
+    },
+    {
+     "title": "Uesllei Transfer Executivo⚡️Aeroporto e Corporativo SP",
+     "category": "Traslado do aeroporto",
+     "rating": 5,
+     "votes": 173,
+     "url": "https://ueslleitransfer.com.br/"
+    },
+    {
+     "title": "Cs Transfer Transporte Executivo",
+     "category": "Traslado do aeroporto",
+     "rating": 5,
+     "votes": 122,
+     "url": "http://www.cstransfer.com.br/"
+    }
+   ]
+  }
  },
  "chaveiro fechadura eletronica": {
   "keyword": "chaveiro fechadura eletronica",
@@ -183122,12 +184000,63 @@
    "demand": 0.13,
    "value": 0.43,
    "growth": 0.22,
-   "gap": null
+   "gap": 0.3
   },
-  "score": null,
+  "score": 8.5,
   "pre_score": 28.3,
   "weeks_seen": 2,
-  "brand": false
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-16",
+   "results": 20,
+   "strong": 7,
+   "avg_rating": 4.67,
+   "median_votes": 72,
+   "top": [
+    {
+     "title": "Tritec Centro Automotivo",
+     "category": "Oficina mecânica",
+     "rating": 4,
+     "votes": 7,
+     "url": null
+    },
+    {
+     "title": "DryWash Club Athletico Paulistano",
+     "category": "Lava-rápido",
+     "rating": 4.9,
+     "votes": 96,
+     "url": "https://www.drywash.com.br/"
+    },
+    {
+     "title": "Multimarcas Oficina",
+     "category": "Mecânico",
+     "rating": 3.9,
+     "votes": 14,
+     "url": null
+    },
+    {
+     "title": "Flacht - Oficina Mecânica, Funilaria, Pintura e Estética Automotiva Especializada | Veículos Multimarcas Premium em São Paulo",
+     "category": "Oficina mecânica",
+     "rating": 4.9,
+     "votes": 153,
+     "url": "https://www.instagram.com/flachtbrasil"
+    },
+    {
+     "title": "Automax Automóveis - Funilaria Pintura Martelinho Polimento Higienizaçã",
+     "category": "Serviços de usinagem automotiva",
+     "rating": 4.9,
+     "votes": 184,
+     "url": null
+    },
+    {
+     "title": "Leandrini Full Service",
+     "category": "Loja de acessórios automotivos",
+     "rating": 4.3,
+     "votes": 55,
+     "url": "https://www.leandrini.com.br/"
+    }
+   ]
+  }
  },
  "oficina de pintura e funilaria": {
   "keyword": "oficina de pintura e funilaria",
@@ -183173,12 +184102,63 @@
    "demand": 0.13,
    "value": 0.43,
    "growth": 0.22,
-   "gap": null
+   "gap": 0.3
   },
-  "score": null,
+  "score": 8.5,
   "pre_score": 28.3,
   "weeks_seen": 2,
-  "brand": false
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-16",
+   "results": 20,
+   "strong": 7,
+   "avg_rating": 4.67,
+   "median_votes": 72,
+   "top": [
+    {
+     "title": "Tritec Centro Automotivo",
+     "category": "Oficina mecânica",
+     "rating": 4,
+     "votes": 7,
+     "url": null
+    },
+    {
+     "title": "DryWash Club Athletico Paulistano",
+     "category": "Lava-rápido",
+     "rating": 4.9,
+     "votes": 96,
+     "url": "https://www.drywash.com.br/"
+    },
+    {
+     "title": "Multimarcas Oficina",
+     "category": "Mecânico",
+     "rating": 3.9,
+     "votes": 14,
+     "url": null
+    },
+    {
+     "title": "Flacht - Oficina Mecânica, Funilaria, Pintura e Estética Automotiva Especializada | Veículos Multimarcas Premium em São Paulo",
+     "category": "Oficina mecânica",
+     "rating": 4.9,
+     "votes": 153,
+     "url": "https://www.instagram.com/flachtbrasil"
+    },
+    {
+     "title": "Automax Automóveis - Funilaria Pintura Martelinho Polimento Higienizaçã",
+     "category": "Serviços de usinagem automotiva",
+     "rating": 4.9,
+     "votes": 184,
+     "url": null
+    },
+    {
+     "title": "Leandrini Full Service",
+     "category": "Loja de acessórios automotivos",
+     "rating": 4.3,
+     "votes": 55,
+     "url": "https://www.leandrini.com.br/"
+    }
+   ]
+  }
  },
  "bélico blindagem": {
   "keyword": "bélico blindagem",
@@ -183224,12 +184204,28 @@
    "demand": 0.13,
    "value": 0.43,
    "growth": 0.37,
-   "gap": null
+   "gap": 1.0
   },
-  "score": null,
+  "score": 31.3,
   "pre_score": 31.3,
   "weeks_seen": 2,
-  "brand": false
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-16",
+   "results": 1,
+   "strong": 1,
+   "avg_rating": 5,
+   "median_votes": 193,
+   "top": [
+    {
+     "title": "BLC Blindados. Concessionária, Carros Blindados em São Paulo",
+     "category": "Concessionária",
+     "rating": 5,
+     "votes": 193,
+     "url": "https://blcblindados.com.br/"
+    }
+   ]
+  }
  },
  "chaveiro jaguare": {
   "keyword": "chaveiro jaguare",
@@ -183891,12 +184887,63 @@
    "demand": 0.1,
    "value": 0.49,
    "growth": 0.26,
-   "gap": null
+   "gap": 0.2
   },
-  "score": null,
+  "score": 6.2,
   "pre_score": 30.8,
   "weeks_seen": 2,
-  "brand": false
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-16",
+   "results": 20,
+   "strong": 12,
+   "avg_rating": 4.8,
+   "median_votes": 117,
+   "top": [
+    {
+     "title": "Second Skin Envelopamento Premium",
+     "category": "Loja de acessórios automotivos",
+     "rating": 4.7,
+     "votes": 157,
+     "url": "https://www.secondskin.com.br/"
+    },
+    {
+     "title": "Thiago Envelopamentos de Móveis",
+     "category": "Designer Gráfico",
+     "rating": 5,
+     "votes": 63,
+     "url": "https://wa.me/5511961738557"
+    },
+    {
+     "title": "The W | Itaim Bibi",
+     "category": "Loja de acessórios automotivos",
+     "rating": 4.8,
+     "votes": 608,
+     "url": "https://thew.com.br/"
+    },
+    {
+     "title": "Hipervision Envelopamento",
+     "category": "Serviço de envelopamento de veículos",
+     "rating": 4.8,
+     "votes": 263,
+     "url": "http://hipervision.com.br/"
+    },
+    {
+     "title": "NB FILM Som Estética Automotiva LTDA",
+     "category": "Loja de acessórios automotivos",
+     "rating": 4.7,
+     "votes": 101,
+     "url": "http://www.nbfilm.com.br/"
+    },
+    {
+     "title": "CIDY ENVELOPAMENTOS | Insulfilm • PPF",
+     "category": "Loja de acessórios automotivos",
+     "rating": 4.9,
+     "votes": 74,
+     "url": "http://www.cidyenvelopamento.com.br/"
+    }
+   ]
+  }
  },
  "envelopar teto do carro": {
   "keyword": "envelopar teto do carro",
@@ -183942,12 +184989,63 @@
    "demand": 0.1,
    "value": 0.49,
    "growth": 0.26,
-   "gap": null
+   "gap": 0.2
   },
-  "score": null,
+  "score": 6.2,
   "pre_score": 30.8,
   "weeks_seen": 2,
-  "brand": false
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-16",
+   "results": 20,
+   "strong": 12,
+   "avg_rating": 4.8,
+   "median_votes": 117,
+   "top": [
+    {
+     "title": "Second Skin Envelopamento Premium",
+     "category": "Loja de acessórios automotivos",
+     "rating": 4.7,
+     "votes": 157,
+     "url": "https://www.secondskin.com.br/"
+    },
+    {
+     "title": "Thiago Envelopamentos de Móveis",
+     "category": "Designer Gráfico",
+     "rating": 5,
+     "votes": 63,
+     "url": "https://wa.me/5511961738557"
+    },
+    {
+     "title": "The W | Itaim Bibi",
+     "category": "Loja de acessórios automotivos",
+     "rating": 4.8,
+     "votes": 608,
+     "url": "https://thew.com.br/"
+    },
+    {
+     "title": "Hipervision Envelopamento",
+     "category": "Serviço de envelopamento de veículos",
+     "rating": 4.8,
+     "votes": 263,
+     "url": "http://hipervision.com.br/"
+    },
+    {
+     "title": "NB FILM Som Estética Automotiva LTDA",
+     "category": "Loja de acessórios automotivos",
+     "rating": 4.7,
+     "votes": 101,
+     "url": "http://www.nbfilm.com.br/"
+    },
+    {
+     "title": "CIDY ENVELOPAMENTOS | Insulfilm • PPF",
+     "category": "Loja de acessórios automotivos",
+     "rating": 4.9,
+     "votes": 74,
+     "url": "http://www.cidyenvelopamento.com.br/"
+    }
+   ]
+  }
  },
  "envelopamento de moto": {
   "keyword": "envelopamento de moto",
@@ -184350,12 +185448,35 @@
    "demand": 0.17,
    "value": 0.3,
    "growth": 0.56,
-   "gap": null
+   "gap": 1.0
   },
-  "score": null,
+  "score": 30.6,
   "pre_score": 30.6,
   "weeks_seen": 2,
-  "brand": false
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-16",
+   "results": 2,
+   "strong": 0,
+   "avg_rating": 4.3,
+   "median_votes": 44,
+   "top": [
+    {
+     "title": "Centro Automotivo Concept",
+     "category": "Oficina mecânica",
+     "rating": 4.3,
+     "votes": 88,
+     "url": "https://www.conceptbesafe.com.br/sao-paulo-sp/concept-garage-servicos"
+    },
+    {
+     "title": "CARBLIN",
+     "category": "Mecânica para carros",
+     "rating": null,
+     "votes": 0,
+     "url": "http://carblin.com.br/"
+    }
+   ]
+  }
  },
  "blindagens concept": {
   "keyword": "blindagens concept",
@@ -184401,12 +185522,35 @@
    "demand": 0.17,
    "value": 0.3,
    "growth": 0.56,
-   "gap": null
+   "gap": 1.0
   },
-  "score": null,
+  "score": 30.6,
   "pre_score": 30.6,
   "weeks_seen": 2,
-  "brand": false
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-16",
+   "results": 2,
+   "strong": 0,
+   "avg_rating": 4.3,
+   "median_votes": 44,
+   "top": [
+    {
+     "title": "Centro Automotivo Concept",
+     "category": "Oficina mecânica",
+     "rating": 4.3,
+     "votes": 88,
+     "url": "https://www.conceptbesafe.com.br/sao-paulo-sp/concept-garage-servicos"
+    },
+    {
+     "title": "CARBLIN",
+     "category": "Mecânica para carros",
+     "rating": null,
+     "votes": 0,
+     "url": "http://carblin.com.br/"
+    }
+   ]
+  }
  },
  "chaveiro são paulo sp": {
   "keyword": "chaveiro são paulo sp",
@@ -184554,12 +185698,63 @@
    "demand": 0.13,
    "value": 0.4,
    "growth": 0.35,
-   "gap": null
+   "gap": 0.27
   },
-  "score": null,
+  "score": 8.0,
   "pre_score": 29.6,
   "weeks_seen": 2,
-  "brand": false
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-16",
+   "results": 20,
+   "strong": 8,
+   "avg_rating": 4.76,
+   "median_votes": 75,
+   "top": [
+    {
+     "title": "Thiago Envelopamentos de Móveis",
+     "category": "Designer Gráfico",
+     "rating": 5,
+     "votes": 63,
+     "url": "https://wa.me/5511961738557"
+    },
+    {
+     "title": "Publisign - Envelopamento Automotivo",
+     "category": "Impressão digital",
+     "rating": 5,
+     "votes": 131,
+     "url": "http://www.publisign.com.br/"
+    },
+    {
+     "title": "CIDY ENVELOPAMENTOS | Insulfilm • PPF",
+     "category": "Loja de acessórios automotivos",
+     "rating": 4.9,
+     "votes": 74,
+     "url": "http://www.cidyenvelopamento.com.br/"
+    },
+    {
+     "title": "Second Skin Envelopamento Premium",
+     "category": "Loja de acessórios automotivos",
+     "rating": 4.7,
+     "votes": 157,
+     "url": "https://www.secondskin.com.br/"
+    },
+    {
+     "title": "Hipervision Envelopamento",
+     "category": "Serviço de envelopamento de veículos",
+     "rating": 4.8,
+     "votes": 263,
+     "url": "http://hipervision.com.br/"
+    },
+    {
+     "title": "CF Wrap Envelopamento",
+     "category": "Serviço de aplicação de película automotiva",
+     "rating": 4.9,
+     "votes": 39,
+     "url": "http://www.cfwrapenvelopamentos.com.br/"
+    }
+   ]
+  }
  },
  "envelopar carro": {
   "keyword": "envelopar carro",
@@ -184911,12 +186106,63 @@
    "demand": 0.1,
    "value": 0.47,
    "growth": 0.35,
-   "gap": null
+   "gap": 0.21
   },
-  "score": null,
+  "score": 6.6,
   "pre_score": 31.6,
   "weeks_seen": 2,
-  "brand": false
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-16",
+   "results": 20,
+   "strong": 11,
+   "avg_rating": 4.77,
+   "median_votes": 138,
+   "top": [
+    {
+     "title": "Chaveiro 24 Horas a Domicílio",
+     "category": "Serviço de chaveiro emergencial",
+     "rating": 4.7,
+     "votes": 53,
+     "url": "https://chaveirocayres24h.com.br/"
+    },
+    {
+     "title": "Próximo",
+     "category": "Chaveiro(a)",
+     "rating": 5,
+     "votes": 398,
+     "url": "http://www.chaveiroproximo24h.com.br/"
+    },
+    {
+     "title": "Chaveiro Denis",
+     "category": "Chaveiro(a)",
+     "rating": 4.9,
+     "votes": 247,
+     "url": "http://chaveiro24hsjardins.com.br/"
+    },
+    {
+     "title": "Chaveiro 24 Horas RB",
+     "category": "Chaveiro(a)",
+     "rating": 4.6,
+     "votes": 59,
+     "url": null
+    },
+    {
+     "title": "CHAVEIRO PARAÍSO - EMERGÊNCIA 24 HORAS - SP",
+     "category": "Chaveiro(a)",
+     "rating": 4.7,
+     "votes": 126,
+     "url": null
+    },
+    {
+     "title": "Chaveiro 24 horas",
+     "category": "Chaveiro(a)",
+     "rating": 4.9,
+     "votes": 94,
+     "url": null
+    }
+   ]
+  }
  },
  "chaveiro a domicílio": {
   "keyword": "chaveiro a domicílio",
@@ -184962,12 +186208,63 @@
    "demand": 0.1,
    "value": 0.47,
    "growth": 0.35,
-   "gap": null
+   "gap": 0.21
   },
-  "score": null,
+  "score": 6.6,
   "pre_score": 31.6,
   "weeks_seen": 2,
-  "brand": false
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-16",
+   "results": 20,
+   "strong": 11,
+   "avg_rating": 4.77,
+   "median_votes": 138,
+   "top": [
+    {
+     "title": "Chaveiro 24 Horas a Domicílio",
+     "category": "Serviço de chaveiro emergencial",
+     "rating": 4.7,
+     "votes": 53,
+     "url": "https://chaveirocayres24h.com.br/"
+    },
+    {
+     "title": "Próximo",
+     "category": "Chaveiro(a)",
+     "rating": 5,
+     "votes": 398,
+     "url": "http://www.chaveiroproximo24h.com.br/"
+    },
+    {
+     "title": "Chaveiro Denis",
+     "category": "Chaveiro(a)",
+     "rating": 4.9,
+     "votes": 247,
+     "url": "http://chaveiro24hsjardins.com.br/"
+    },
+    {
+     "title": "Chaveiro 24 Horas RB",
+     "category": "Chaveiro(a)",
+     "rating": 4.6,
+     "votes": 59,
+     "url": null
+    },
+    {
+     "title": "CHAVEIRO PARAÍSO - EMERGÊNCIA 24 HORAS - SP",
+     "category": "Chaveiro(a)",
+     "rating": 4.7,
+     "votes": 126,
+     "url": null
+    },
+    {
+     "title": "Chaveiro 24 horas",
+     "category": "Chaveiro(a)",
+     "rating": 4.9,
+     "votes": 94,
+     "url": null
+    }
+   ]
+  }
  },
  "oficina funilaria e pintura": {
   "keyword": "oficina funilaria e pintura",
@@ -185013,12 +186310,63 @@
    "demand": 0.2,
    "value": 0.22,
    "growth": 0.04,
-   "gap": null
+   "gap": 0.3
   },
-  "score": null,
+  "score": 5.3,
   "pre_score": 17.7,
   "weeks_seen": 2,
-  "brand": false
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-16",
+   "results": 20,
+   "strong": 7,
+   "avg_rating": 4.67,
+   "median_votes": 72,
+   "top": [
+    {
+     "title": "Tritec Centro Automotivo",
+     "category": "Oficina mecânica",
+     "rating": 4,
+     "votes": 7,
+     "url": null
+    },
+    {
+     "title": "DryWash Club Athletico Paulistano",
+     "category": "Lava-rápido",
+     "rating": 4.9,
+     "votes": 96,
+     "url": "https://www.drywash.com.br/"
+    },
+    {
+     "title": "Multimarcas Oficina",
+     "category": "Mecânico",
+     "rating": 3.9,
+     "votes": 14,
+     "url": null
+    },
+    {
+     "title": "Flacht - Oficina Mecânica, Funilaria, Pintura e Estética Automotiva Especializada | Veículos Multimarcas Premium em São Paulo",
+     "category": "Oficina mecânica",
+     "rating": 4.9,
+     "votes": 153,
+     "url": "https://www.instagram.com/flachtbrasil"
+    },
+    {
+     "title": "Automax Automóveis - Funilaria Pintura Martelinho Polimento Higienizaçã",
+     "category": "Serviços de usinagem automotiva",
+     "rating": 4.9,
+     "votes": 184,
+     "url": null
+    },
+    {
+     "title": "Leandrini Full Service",
+     "category": "Loja de acessórios automotivos",
+     "rating": 4.3,
+     "votes": 55,
+     "url": "https://www.leandrini.com.br/"
+    }
+   ]
+  }
  },
  "chaveiro paulista": {
   "keyword": "chaveiro paulista",
@@ -185217,12 +186565,63 @@
    "demand": 0.13,
    "value": 0.38,
    "growth": 0.22,
-   "gap": null
+   "gap": 0.21
   },
-  "score": null,
+  "score": 5.5,
   "pre_score": 26.1,
   "weeks_seen": 2,
-  "brand": false
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-16",
+   "results": 20,
+   "strong": 11,
+   "avg_rating": 4.77,
+   "median_votes": 138,
+   "top": [
+    {
+     "title": "Chaveiro 24 Horas a Domicílio",
+     "category": "Serviço de chaveiro emergencial",
+     "rating": 4.7,
+     "votes": 53,
+     "url": "https://chaveirocayres24h.com.br/"
+    },
+    {
+     "title": "Próximo",
+     "category": "Chaveiro(a)",
+     "rating": 5,
+     "votes": 398,
+     "url": "http://www.chaveiroproximo24h.com.br/"
+    },
+    {
+     "title": "Chaveiro Denis",
+     "category": "Chaveiro(a)",
+     "rating": 4.9,
+     "votes": 247,
+     "url": "http://chaveiro24hsjardins.com.br/"
+    },
+    {
+     "title": "Chaveiro 24 Horas RB",
+     "category": "Chaveiro(a)",
+     "rating": 4.6,
+     "votes": 59,
+     "url": null
+    },
+    {
+     "title": "CHAVEIRO PARAÍSO - EMERGÊNCIA 24 HORAS - SP",
+     "category": "Chaveiro(a)",
+     "rating": 4.7,
+     "votes": 126,
+     "url": null
+    },
+    {
+     "title": "Chaveiro 24 horas",
+     "category": "Chaveiro(a)",
+     "rating": 4.9,
+     "votes": 94,
+     "url": null
+    }
+   ]
+  }
  },
  "chaveiro parapua": {
   "keyword": "chaveiro parapua",
@@ -185366,12 +186765,63 @@
    "demand": 0.17,
    "value": 0.27,
    "growth": 0.74,
-   "gap": null
+   "gap": 0.3
   },
-  "score": null,
+  "score": 9.9,
   "pre_score": 32.9,
   "weeks_seen": 2,
-  "brand": false
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-16",
+   "results": 20,
+   "strong": 7,
+   "avg_rating": 4.67,
+   "median_votes": 72,
+   "top": [
+    {
+     "title": "Tritec Centro Automotivo",
+     "category": "Oficina mecânica",
+     "rating": 4,
+     "votes": 7,
+     "url": null
+    },
+    {
+     "title": "DryWash Club Athletico Paulistano",
+     "category": "Lava-rápido",
+     "rating": 4.9,
+     "votes": 96,
+     "url": "https://www.drywash.com.br/"
+    },
+    {
+     "title": "Multimarcas Oficina",
+     "category": "Mecânico",
+     "rating": 3.9,
+     "votes": 14,
+     "url": null
+    },
+    {
+     "title": "Flacht - Oficina Mecânica, Funilaria, Pintura e Estética Automotiva Especializada | Veículos Multimarcas Premium em São Paulo",
+     "category": "Oficina mecânica",
+     "rating": 4.9,
+     "votes": 153,
+     "url": "https://www.instagram.com/flachtbrasil"
+    },
+    {
+     "title": "Automax Automóveis - Funilaria Pintura Martelinho Polimento Higienizaçã",
+     "category": "Serviços de usinagem automotiva",
+     "rating": 4.9,
+     "votes": 184,
+     "url": null
+    },
+    {
+     "title": "Leandrini Full Service",
+     "category": "Loja de acessórios automotivos",
+     "rating": 4.3,
+     "votes": 55,
+     "url": "https://www.leandrini.com.br/"
+    }
+   ]
+  }
  },
  "serviço de diarista": {
   "keyword": "serviço de diarista",
@@ -186029,12 +187479,35 @@
    "demand": 0.24,
    "value": 0.1,
    "growth": 0.9,
-   "gap": null
+   "gap": 1.0
   },
-  "score": null,
+  "score": 30.9,
   "pre_score": 30.9,
   "weeks_seen": 2,
-  "brand": false
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-16",
+   "results": 2,
+   "strong": 2,
+   "avg_rating": 4.7,
+   "median_votes": 135,
+   "top": [
+    {
+     "title": "Hi-Tech Blindagens • Mooca • Produção e Pós Venda",
+     "category": "Concessionária de veículos motorizados",
+     "rating": 4.7,
+     "votes": 118,
+     "url": "http://www.hitechblindados.com.br/"
+    },
+    {
+     "title": "Showroom Hi-Tech Blindados • Aeroporto",
+     "category": "Concessionária",
+     "rating": 4.7,
+     "votes": 152,
+     "url": "http://www.hitechblindados.com.br/"
+    }
+   ]
+  }
  },
  "chaveiro pompeia": {
   "keyword": "chaveiro pompeia",
@@ -186488,12 +187961,63 @@
    "demand": 0.1,
    "value": 0.4,
    "growth": 0.57,
-   "gap": null
+   "gap": 0.25
   },
-  "score": null,
+  "score": 8.2,
   "pre_score": 32.9,
   "weeks_seen": 2,
-  "brand": false
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-16",
+   "results": 20,
+   "strong": 9,
+   "avg_rating": 4.83,
+   "median_votes": 86,
+   "top": [
+    {
+     "title": "Chaveiro 24 horas Jardins",
+     "category": "Chaveiro(a)",
+     "rating": 4.4,
+     "votes": 79,
+     "url": null
+    },
+    {
+     "title": "CHAVEIRO FAROL DA BARRA 24h. & MATERIAIS ELÉTRICO E HIDRÁULICO .",
+     "category": "Chaveiro(a)",
+     "rating": 4.8,
+     "votes": 64,
+     "url": "https://wa.me/5511975774969?text=Ol%C3%A1%20eu%20vim%20atrav%C3%A9s%20do%20google%2C%20gostarias%20de%20mais%20informa%C3%A7%C3%B5es%20"
+    },
+    {
+     "title": "Paulista",
+     "category": "Chaveiro(a)",
+     "rating": 4.9,
+     "votes": 160,
+     "url": "https://www.chaveiropaulistaaugusta.com.br/"
+    },
+    {
+     "title": "JR CHAVEIRO 24 HORAS",
+     "category": "Chaveiro(a)",
+     "rating": 4.8,
+     "votes": 72,
+     "url": null
+    },
+    {
+     "title": "Próximo",
+     "category": "Chaveiro(a)",
+     "rating": 5,
+     "votes": 398,
+     "url": "http://www.chaveiroproximo24h.com.br/"
+    },
+    {
+     "title": "Chaveiro 24 Horas Consolação e Centro de SP",
+     "category": "Serviço de chaveiro emergencial",
+     "rating": 5,
+     "votes": 40,
+     "url": "https://chaveirocity.com.br/"
+    }
+   ]
+  }
  },
  "chaveiro 24 horas automotivo": {
   "keyword": "chaveiro 24 horas automotivo",
@@ -186539,12 +188063,63 @@
    "demand": 0.1,
    "value": 0.4,
    "growth": 0.57,
-   "gap": null
+   "gap": 0.25
   },
-  "score": null,
+  "score": 8.2,
   "pre_score": 32.9,
   "weeks_seen": 2,
-  "brand": false
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-16",
+   "results": 20,
+   "strong": 9,
+   "avg_rating": 4.83,
+   "median_votes": 86,
+   "top": [
+    {
+     "title": "Chaveiro 24 horas Jardins",
+     "category": "Chaveiro(a)",
+     "rating": 4.4,
+     "votes": 79,
+     "url": null
+    },
+    {
+     "title": "CHAVEIRO FAROL DA BARRA 24h. & MATERIAIS ELÉTRICO E HIDRÁULICO .",
+     "category": "Chaveiro(a)",
+     "rating": 4.8,
+     "votes": 64,
+     "url": "https://wa.me/5511975774969?text=Ol%C3%A1%20eu%20vim%20atrav%C3%A9s%20do%20google%2C%20gostarias%20de%20mais%20informa%C3%A7%C3%B5es%20"
+    },
+    {
+     "title": "Paulista",
+     "category": "Chaveiro(a)",
+     "rating": 4.9,
+     "votes": 160,
+     "url": "https://www.chaveiropaulistaaugusta.com.br/"
+    },
+    {
+     "title": "JR CHAVEIRO 24 HORAS",
+     "category": "Chaveiro(a)",
+     "rating": 4.8,
+     "votes": 72,
+     "url": null
+    },
+    {
+     "title": "Próximo",
+     "category": "Chaveiro(a)",
+     "rating": 5,
+     "votes": 398,
+     "url": "http://www.chaveiroproximo24h.com.br/"
+    },
+    {
+     "title": "Chaveiro 24 Horas Consolação e Centro de SP",
+     "category": "Serviço de chaveiro emergencial",
+     "rating": 5,
+     "votes": 40,
+     "url": "https://chaveirocity.com.br/"
+    }
+   ]
+  }
  },
  "oficina funilaria": {
   "keyword": "oficina funilaria",
@@ -186590,12 +188165,63 @@
    "demand": 0.06,
    "value": 0.5,
    "growth": 0.31,
-   "gap": null
+   "gap": 0.23
   },
-  "score": null,
+  "score": 7.1,
   "pre_score": 30.8,
   "weeks_seen": 2,
-  "brand": false
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-16",
+   "results": 20,
+   "strong": 10,
+   "avg_rating": 4.74,
+   "median_votes": 107,
+   "top": [
+    {
+     "title": "Leandrini Full Service",
+     "category": "Loja de acessórios automotivos",
+     "rating": 4.3,
+     "votes": 55,
+     "url": "https://www.leandrini.com.br/"
+    },
+    {
+     "title": "Tritec Centro Automotivo",
+     "category": "Oficina mecânica",
+     "rating": 4,
+     "votes": 7,
+     "url": null
+    },
+    {
+     "title": "Automax Automóveis - Funilaria Pintura Martelinho Polimento Higienizaçã",
+     "category": "Serviços de usinagem automotiva",
+     "rating": 4.9,
+     "votes": 184,
+     "url": null
+    },
+    {
+     "title": "Centro automotivo Meridional",
+     "category": "Oficina mecânica",
+     "rating": 4.9,
+     "votes": 252,
+     "url": "http://oficinameridional.com.br/"
+    },
+    {
+     "title": "DryWash Club Athletico Paulistano",
+     "category": "Lava-rápido",
+     "rating": 4.9,
+     "votes": 96,
+     "url": "https://www.drywash.com.br/"
+    },
+    {
+     "title": "Fast Auto Car Funilaria Premium",
+     "category": "Funilaria",
+     "rating": 5,
+     "votes": 70,
+     "url": null
+    }
+   ]
+  }
  },
  "chaveiro mirai": {
   "keyword": "chaveiro mirai",
@@ -186741,12 +188367,28 @@
    "demand": 0.17,
    "value": 0.22,
    "growth": 0.71,
-   "gap": null
+   "gap": 1.0
   },
-  "score": null,
+  "score": 30.0,
   "pre_score": 30.0,
   "weeks_seen": 2,
-  "brand": false
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-16",
+   "results": 1,
+   "strong": 1,
+   "avg_rating": 5,
+   "median_votes": 107,
+   "top": [
+    {
+     "title": "Universe Estética Automotiva",
+     "category": "Serviço de limpeza completa de automóveis",
+     "rating": 5,
+     "votes": 107,
+     "url": "https://universeesteticaautomotiva.com.br/"
+    }
+   ]
+  }
  },
  "funilaria carro": {
   "keyword": "funilaria carro",
@@ -188422,12 +190064,42 @@
    "demand": 0.1,
    "value": 0.37,
    "growth": 0.61,
-   "gap": null
+   "gap": 1.0
   },
-  "score": null,
+  "score": 32.4,
   "pre_score": 32.4,
   "weeks_seen": 2,
-  "brand": false
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-16",
+   "results": 3,
+   "strong": 0,
+   "avg_rating": 4.67,
+   "median_votes": 1,
+   "top": [
+    {
+     "title": "Fenix Funilaria e Pintura",
+     "category": "Oficina de carroceria",
+     "rating": 5,
+     "votes": 1,
+     "url": null
+    },
+    {
+     "title": "Fênix Funilaria Pintura e Borracharia",
+     "category": "Oficina mecânica",
+     "rating": 5,
+     "votes": 1,
+     "url": null
+    },
+    {
+     "title": "Fenix Funilaria",
+     "category": "Oficina mecânica",
+     "rating": 4,
+     "votes": 4,
+     "url": null
+    }
+   ]
+  }
  },
  "funilaria santo andre": {
   "keyword": "funilaria santo andre",
@@ -189083,12 +190755,63 @@
    "demand": 0.06,
    "value": 0.45,
    "growth": 0.46,
-   "gap": null
+   "gap": 0.33
   },
-  "score": null,
+  "score": 10.4,
   "pre_score": 31.6,
   "weeks_seen": 2,
-  "brand": false
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-16",
+   "results": 20,
+   "strong": 6,
+   "avg_rating": 4.69,
+   "median_votes": 57,
+   "top": [
+    {
+     "title": "Lady Clean - Mais de 10 anos entregando excelência em matéria de limpeza",
+     "category": "Limpeza",
+     "rating": 4.9,
+     "votes": 65,
+     "url": "http://www.ladyclean.com.br/"
+    },
+    {
+     "title": "Justa Limpeza - Diaristas",
+     "category": "Serviços de faxina",
+     "rating": 5,
+     "votes": 50,
+     "url": "https://justalimpeza.com.br/"
+    },
+    {
+     "title": "Seu Lar Em Boas Mãos",
+     "category": "Serviços de faxina",
+     "rating": 4.6,
+     "votes": 167,
+     "url": "https://www.seularemboasmaoss.com/"
+    },
+    {
+     "title": "APÊLIMPO Limpeza e Higienizacao Pós Obras",
+     "category": "Limpeza",
+     "rating": 5,
+     "votes": 119,
+     "url": "http://www.apelimpo.com.br/"
+    },
+    {
+     "title": "Mary Help Vila Nova Conceição",
+     "category": "Serviços de faxina",
+     "rating": 4.9,
+     "votes": 295,
+     "url": "https://www.maryhelp.com.br/unidade/sao-paulo-vila-nova-conceicao?utm_source=google&utm_medium=organic&utm_campaign=gmn-sao-paulo-vila-nova-conceicao"
+    },
+    {
+     "title": "Mary Help - Itaim Bibi - SP - Diaristas e Sanitização de Ambientes",
+     "category": "Serviços de faxina",
+     "rating": 4.4,
+     "votes": 14,
+     "url": "https://www.maryhelp.com.br/unidade/sao-paulo-itaim-bibi"
+    }
+   ]
+  }
  },
  "chaveiro santa cecilia": {
   "keyword": "chaveiro santa cecilia",
@@ -195279,12 +197002,63 @@
    "demand": 0.06,
    "value": 0.25,
    "growth": 0.58,
-   "gap": null
+   "gap": 0.2
   },
-  "score": null,
+  "score": 5.0,
   "pre_score": 24.9,
   "weeks_seen": 2,
-  "brand": false
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-16",
+   "results": 20,
+   "strong": 12,
+   "avg_rating": 4.8,
+   "median_votes": 117,
+   "top": [
+    {
+     "title": "Second Skin Envelopamento Premium",
+     "category": "Loja de acessórios automotivos",
+     "rating": 4.7,
+     "votes": 157,
+     "url": "https://www.secondskin.com.br/"
+    },
+    {
+     "title": "Thiago Envelopamentos de Móveis",
+     "category": "Designer Gráfico",
+     "rating": 5,
+     "votes": 63,
+     "url": "https://wa.me/5511961738557"
+    },
+    {
+     "title": "The W | Itaim Bibi",
+     "category": "Loja de acessórios automotivos",
+     "rating": 4.8,
+     "votes": 608,
+     "url": "https://thew.com.br/"
+    },
+    {
+     "title": "Hipervision Envelopamento",
+     "category": "Serviço de envelopamento de veículos",
+     "rating": 4.8,
+     "votes": 263,
+     "url": "http://hipervision.com.br/"
+    },
+    {
+     "title": "NB FILM Som Estética Automotiva LTDA",
+     "category": "Loja de acessórios automotivos",
+     "rating": 4.7,
+     "votes": 101,
+     "url": "http://www.nbfilm.com.br/"
+    },
+    {
+     "title": "CIDY ENVELOPAMENTOS | Insulfilm • PPF",
+     "category": "Loja de acessórios automotivos",
+     "rating": 4.9,
+     "votes": 74,
+     "url": "http://www.cidyenvelopamento.com.br/"
+    }
+   ]
+  }
  },
  "martelinho de ouro zona leste": {
   "keyword": "martelinho de ouro zona leste",
@@ -222723,11 +224497,62 @@
    "demand": 0.1,
    "value": 0.12,
    "growth": 1.0,
-   "gap": null
+   "gap": 0.27
   },
-  "score": null,
+  "score": 7.8,
   "pre_score": 28.9,
-  "weeks_seen": 2
+  "weeks_seen": 2,
+  "supply": {
+   "checked": "2026-12-16",
+   "results": 20,
+   "strong": 8,
+   "avg_rating": 4.82,
+   "median_votes": 66,
+   "top": [
+    {
+     "title": "DryWash Club Athletico Paulistano",
+     "category": "Lava-rápido",
+     "rating": 4.9,
+     "votes": 96,
+     "url": "https://www.drywash.com.br/"
+    },
+    {
+     "title": "HigiWash Estética Automotiva SP",
+     "category": "Lava-rápido",
+     "rating": 4.7,
+     "votes": 58,
+     "url": null
+    },
+    {
+     "title": "FEA Estética Automotiva",
+     "category": "Loja",
+     "rating": 5,
+     "votes": 345,
+     "url": "https://www.esteticafea.com.br/"
+    },
+    {
+     "title": "Universe Estética Automotiva",
+     "category": "Serviço de limpeza completa de automóveis",
+     "rating": 5,
+     "votes": 107,
+     "url": "https://universeesteticaautomotiva.com.br/"
+    },
+    {
+     "title": "Dry Dream Estética Automotiva Especialista",
+     "category": "Lava-rápido",
+     "rating": 4.8,
+     "votes": 138,
+     "url": "http://www.drydream.com.br/"
+    },
+    {
+     "title": "NB FILM Som Estética Automotiva LTDA",
+     "category": "Serviço de aplicação de película automotiva",
+     "rating": 4.7,
+     "votes": 101,
+     "url": "http://www.nbfilm.com.br/"
+    }
+   ]
+  }
  },
  "cristalizacao em carro": {
   "keyword": "cristalizacao em carro",

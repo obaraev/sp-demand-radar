@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-16T04:25Z",
+ "updated": "2026-12-16T19:30Z",
  "mock": false,
  "category_today": "7_auto_servicos",
  "status": "ok",
  "keywords_tracked": 3295,
- "supply_checked": 1230,
- "spend_month": 2.69,
+ "supply_checked": 1271,
+ "spend_month": 2.84,
  "budget_month": 15,
  "spend_by_month": {
-  "2026-12": 2.688
+  "2026-12": 2.84
  },
  "categories": [
   "1_casa_reforma",
@@ -122,6 +122,18 @@
    "cost": 0.156,
    "log": [
     "run 2026-12-16T04:24:14Z",
+    "7_auto_servicos: 9083 suggestions, 400 kept after filters, 4 unadvertised",
+    "supply check failed for 'blindagem nivel 3a': Task error 40102: No Search Results.",
+    "7_auto_servicos: supply checks done: 29"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "category": "7_auto_servicos",
+   "status": "ok",
+   "cost": 0.152,
+   "log": [
+    "run 2026-12-16T19:30:11Z",
     "7_auto_servicos: 9083 suggestions, 400 kept after filters, 4 unadvertised",
     "supply check failed for 'blindagem nivel 3a': Task error 40102: No Search Results.",
     "7_auto_servicos: supply checks done: 29"
