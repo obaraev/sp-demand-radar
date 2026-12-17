@@ -84,6 +84,13 @@
   "growth": 1.23
  },
  {
+  "keyword": "contabilidade facilitada",
+  "category": "8_b2b_empresas",
+  "volume": 3600,
+  "cpc": 3,
+  "growth": 1.06
+ },
+ {
   "keyword": "santo sofa",
   "category": "6_bens_reparos",
   "volume": 2400,
@@ -243,6 +250,13 @@
   "volume": 390,
   "cpc": 0.87,
   "growth": 1.12
+ },
+ {
+  "keyword": "sistema omie",
+  "category": "8_b2b_empresas",
+  "volume": 390,
+  "cpc": 7.59,
+  "growth": 0.83
  },
  {
   "keyword": "esfera berçário e educação infantil",
@@ -502,6 +516,13 @@
   "volume": 140,
   "cpc": 1.07,
   "growth": 1.33
+ },
+ {
+  "keyword": "mz lume brindes corporativos",
+  "category": "8_b2b_empresas",
+  "volume": 140,
+  "cpc": 5.96,
+  "growth": 2.29
  },
  {
   "keyword": "colchões kenko",

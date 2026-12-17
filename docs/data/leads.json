@@ -1,5 +1,215 @@
 [
  {
+  "keyword": "erp's",
+  "category": "8_b2b_empresas",
+  "first_seen": "2026-12-17",
+  "seen": [
+   "2026-12-17"
+  ],
+  "volume": 6600,
+  "cpc": 4.63,
+  "brand": false,
+  "competition_index": 56,
+  "monthly": [
+   5400,
+   8100,
+   8100,
+   9900,
+   8100,
+   8100,
+   8100,
+   6600,
+   8100,
+   8100,
+   8100,
+   6600,
+   5400,
+   6600,
+   6600,
+   9900,
+   8100,
+   8100,
+   6600,
+   6600,
+   8100,
+   6600,
+   6600,
+   5400
+  ],
+  "growth": 0.82,
+  "last_seen": "2026-12-17",
+  "supply": {
+   "checked": "2026-12-17",
+   "results": 9,
+   "strong": 0,
+   "avg_rating": 4.57,
+   "median_votes": 0,
+   "top": [
+    {
+     "title": "ERPServ Consultoria",
+     "category": "Consultoria de informática",
+     "rating": 5,
+     "votes": 18,
+     "url": "https://www.erpserv.com.br/"
+    },
+    {
+     "title": "Eris Sistemas Informática",
+     "category": "Empresa de Software",
+     "rating": 4.7,
+     "votes": 14,
+     "url": "http://www.eris.net.br/"
+    },
+    {
+     "title": "ADV Tecnologia - Sistema ERP para Indústria, Distribuidor, Atacadista e Importador",
+     "category": "Empresa de Software",
+     "rating": 4,
+     "votes": 77,
+     "url": "https://www.advtecnologia.com.br/"
+    },
+    {
+     "title": "ESSENCE ERP",
+     "category": "Empresa de Software",
+     "rating": null,
+     "votes": 0,
+     "url": "https://essence.app.br/site"
+    },
+    {
+     "title": "Erpovos",
+     "category": "Empresa de Software",
+     "rating": null,
+     "votes": 0,
+     "url": "https://erpovos.com/"
+    },
+    {
+     "title": "ERP Innovation",
+     "category": "Consultoria",
+     "rating": null,
+     "votes": 0,
+     "url": "http://erpi.com.br/"
+    }
+   ]
+  },
+  "group": "erp s",
+  "components": {
+   "demand": 0.81,
+   "value": 0.79,
+   "growth": 0.36,
+   "gap": 1.0
+  },
+  "score": 71.1,
+  "pre_score": 71.1,
+  "weeks_seen": 1,
+  "variants": [
+   "erp s"
+  ]
+ },
+ {
+  "keyword": "sistema erp",
+  "category": "8_b2b_empresas",
+  "first_seen": "2026-12-17",
+  "seen": [
+   "2026-12-17"
+  ],
+  "volume": 2400,
+  "cpc": 6.35,
+  "brand": false,
+  "competition_index": 59,
+  "monthly": [
+   1600,
+   2900,
+   2900,
+   2900,
+   2900,
+   2900,
+   2900,
+   2900,
+   2900,
+   2900,
+   2900,
+   2400,
+   1300,
+   2900,
+   2900,
+   3600,
+   2900,
+   2900,
+   2400,
+   2400,
+   2900,
+   2400,
+   1900,
+   1600
+  ],
+  "growth": 0.72,
+  "last_seen": "2026-12-17",
+  "supply": {
+   "checked": "2026-12-17",
+   "results": 20,
+   "strong": 0,
+   "avg_rating": 4.58,
+   "median_votes": 19,
+   "top": [
+    {
+     "title": "Logmap - Sistema ERP",
+     "category": "Empresa de Software",
+     "rating": 5,
+     "votes": 14,
+     "url": "https://logmap.com.br/"
+    },
+    {
+     "title": "Everest Sistemas LTDA",
+     "category": "Empresa de Software",
+     "rating": 5,
+     "votes": 23,
+     "url": "https://everestsistemas.com/"
+    },
+    {
+     "title": "Eris Sistemas Informática",
+     "category": "Empresa de Software",
+     "rating": 4.7,
+     "votes": 14,
+     "url": "http://www.eris.net.br/"
+    },
+    {
+     "title": "ERPFlex Software de Gestão Empresarial",
+     "category": "Empresa de Software",
+     "rating": 3.7,
+     "votes": 179,
+     "url": "http://www.erpflex.com.br/"
+    },
+    {
+     "title": "Software.com.br Tecnologia e Consultoria Ltda",
+     "category": "Empresa de Software",
+     "rating": 4.6,
+     "votes": 20,
+     "url": "https://www.software.com.br/"
+    },
+    {
+     "title": "Nexus Sistema ERP",
+     "category": "Empresa de Software",
+     "rating": 4.5,
+     "votes": 8,
+     "url": "https://nexuserp.com.br/"
+    }
+   ]
+  },
+  "group": "erp sistema",
+  "components": {
+   "demand": 0.65,
+   "value": 0.91,
+   "growth": 0.26,
+   "gap": 1.0
+  },
+  "score": 68.9,
+  "pre_score": 68.9,
+  "weeks_seen": 1,
+  "variants": [
+   "erp sistema",
+   "sistema de erp",
+   "sistema em erp"
+  ]
+ },
+ {
   "keyword": "dedetizadora praia grande",
   "category": "1_casa_reforma",
   "first_seen": "2026-12-12",
@@ -90,6 +300,113 @@
    "dedetizadora na praia grande",
    "dedetização em praia grande",
    "dedetização na praia grande"
+  ]
+ },
+ {
+  "keyword": "folha de pagamento terceirizada",
+  "category": "8_b2b_empresas",
+  "first_seen": "2026-12-17",
+  "seen": [
+   "2026-12-17"
+  ],
+  "volume": 260,
+  "cpc": 21.24,
+  "brand": false,
+  "competition_index": 31,
+  "monthly": [
+   20,
+   50,
+   30,
+   30,
+   50,
+   30,
+   30,
+   30,
+   30,
+   20,
+   20,
+   20,
+   10,
+   10,
+   10,
+   20,
+   10,
+   40,
+   390,
+   480,
+   90,
+   260,
+   1300,
+   480
+  ],
+  "growth": 34.0,
+  "last_seen": "2026-12-17",
+  "supply": {
+   "checked": "2026-12-17",
+   "results": 20,
+   "strong": 1,
+   "avg_rating": 4.5,
+   "median_votes": 19,
+   "top": [
+    {
+     "title": "Silvestrin Terceirização de Folha de Pagamento",
+     "category": "Serviço de folha de pagamento",
+     "rating": 5,
+     "votes": 29,
+     "url": "https://www.silvestrin.com.br/"
+    },
+    {
+     "title": "+RH - Terceirização de Folha de Pagamento",
+     "category": "Serviço de empresa para empresa",
+     "rating": 5,
+     "votes": 1,
+     "url": null
+    },
+    {
+     "title": "RH System - Terceirização da Folha de Pagamento",
+     "category": "Assessoria de recursos humanos",
+     "rating": 5,
+     "votes": 1,
+     "url": "https://www.rhsystem.com.br/"
+    },
+    {
+     "title": "LEAFPAY - Terceirização de Folha de Pagamento",
+     "category": "Assessoria de recursos humanos",
+     "rating": 4.9,
+     "votes": 35,
+     "url": "http://leafpayrh.com.br/"
+    },
+    {
+     "title": "DP Excellence - Terceirização sobre Folha de pagamento Consultoria em RH",
+     "category": "Empresa de relações empresariais",
+     "rating": 5,
+     "votes": 13,
+     "url": "https://dpexcellence.com.br/"
+    },
+    {
+     "title": "Master RH - Terceirização de Folha de Pagamento",
+     "category": "Assessoria de recursos humanos",
+     "rating": null,
+     "votes": 0,
+     "url": "https://masterrh.com.br/"
+    }
+   ]
+  },
+  "group": "folha pagamento terceirizacao",
+  "components": {
+   "demand": 0.28,
+   "value": 1.0,
+   "growth": 1.0,
+   "gap": 0.75
+  },
+  "score": 56.1,
+  "pre_score": 74.8,
+  "weeks_seen": 1,
+  "variants": [
+   "folha de pagamento terceirização",
+   "terceirização da folha de pagamento",
+   "terceirização de folha de pagamento",
+   "terceirização folha de pagamento"
   ]
  },
  {
@@ -199,6 +516,108 @@
    "berçário perto de mim",
    "berçários próximo a mim"
   ]
+ },
+ {
+  "keyword": "endereço fiscal",
+  "category": "8_b2b_empresas",
+  "first_seen": "2026-12-17",
+  "seen": [
+   "2026-12-17"
+  ],
+  "volume": 480,
+  "cpc": 12.54,
+  "brand": false,
+  "competition_index": 85,
+  "monthly": [
+   390,
+   720,
+   590,
+   480,
+   590,
+   590,
+   480,
+   590,
+   480,
+   590,
+   590,
+   480,
+   390,
+   590,
+   480,
+   590,
+   480,
+   590,
+   480,
+   480,
+   590,
+   390,
+   480,
+   390
+  ],
+  "growth": 0.76,
+  "last_seen": "2026-12-17",
+  "supply": {
+   "checked": "2026-12-17",
+   "results": 20,
+   "strong": 1,
+   "avg_rating": 3.97,
+   "median_votes": 44,
+   "top": [
+    {
+     "title": "Endereço Fiscal SP",
+     "category": "Espaço de coworking",
+     "rating": 5,
+     "votes": 67,
+     "url": "http://enderecofiscalsp.com/"
+    },
+    {
+     "title": "Endereço Fiscal BR",
+     "category": "Locação de escritório virtual",
+     "rating": 5,
+     "votes": 2,
+     "url": "https://enderecofiscalbr.com.br/"
+    },
+    {
+     "title": "Unafisco Nacional - Associação Nacional dos Auditores Fiscais da Receita Federal do Brasil",
+     "category": "Associação / organização",
+     "rating": 4.3,
+     "votes": 48,
+     "url": "http://www.unafisconacional.org.br/"
+    },
+    {
+     "title": "Secretaria da Fazenda de São Paulo - Posto Fiscal do Butantã",
+     "category": "Escritório do Governo do Estado",
+     "rating": 2.4,
+     "votes": 170,
+     "url": "http://pfe.fazenda.sp.gov.br/"
+    },
+    {
+     "title": "Procuradoria Fiscal do Estado",
+     "category": "Repartição pública",
+     "rating": 3.7,
+     "votes": 25,
+     "url": "http://www.portal.pge.sp.gov.br/areas-de-atuacao/tributario-fiscal/especializadas/"
+    },
+    {
+     "title": "Receita Federal | Delegacia de Fiscalização (Defis)",
+     "category": "Repartição pública federal",
+     "rating": 3.4,
+     "votes": 48,
+     "url": "https://www.gov.br/receitafederal/pt-br"
+    }
+   ]
+  },
+  "group": "endereco fiscal",
+  "components": {
+   "demand": 0.38,
+   "value": 1.0,
+   "growth": 0.3,
+   "gap": 0.75
+  },
+  "score": 48.2,
+  "pre_score": 64.3,
+  "weeks_seen": 1,
+  "variants": []
  },
  {
   "keyword": "cuidador de idosos",
@@ -414,6 +833,215 @@
   },
   "variants": [
    "empresa de impermeabilização"
+  ]
+ },
+ {
+  "keyword": "real contabilidade",
+  "category": "8_b2b_empresas",
+  "first_seen": "2026-12-17",
+  "seen": [
+   "2026-12-17"
+  ],
+  "volume": 210,
+  "cpc": 12.52,
+  "brand": false,
+  "competition_index": 15,
+  "monthly": [
+   140,
+   320,
+   260,
+   390,
+   260,
+   170,
+   140,
+   210,
+   170,
+   170,
+   170,
+   170,
+   170,
+   210,
+   170,
+   210,
+   210,
+   210,
+   170,
+   110,
+   210,
+   260,
+   210,
+   210
+  ],
+  "growth": 1.33,
+  "last_seen": "2026-12-17",
+  "supply": {
+   "checked": "2026-12-17",
+   "results": 20,
+   "strong": 2,
+   "avg_rating": 4.85,
+   "median_votes": 4,
+   "top": [
+    {
+     "title": "Real Contabilidade",
+     "category": "Escritório de contabilidade",
+     "rating": 5,
+     "votes": 1,
+     "url": "https://realcontabsp.com.br/"
+    },
+    {
+     "title": "Real Contabilidade - Paulista",
+     "category": "Escritório de contabilidade",
+     "rating": 5,
+     "votes": 3,
+     "url": "https://escritoriorealcontabil.com.br/"
+    },
+    {
+     "title": "Contabilidade Real",
+     "category": "Assessoria contábil",
+     "rating": 4.8,
+     "votes": 6,
+     "url": "https://contreal.com.br/?utm_source=Acesso%20pelo%20google%20meu%20neg%C3%B3cio&utm_medium=google%20meu%20neg%C3%B3cio&utm_campaign=gmb"
+    },
+    {
+     "title": "Real Contábil l Escritorio de Contabilidade l Abrir empresa l Serviços contábeis",
+     "category": "Assessoria contábil",
+     "rating": 5,
+     "votes": 11,
+     "url": "https://www.gruporealcontabil.com/"
+    },
+    {
+     "title": "Real Assessoria Contábil",
+     "category": "Perito em contabilidade",
+     "rating": 5,
+     "votes": 1,
+     "url": "https://realassessoriacontabil.com.br/"
+    },
+    {
+     "title": "Real Contabilidade",
+     "category": "Escritório de contabilidade",
+     "rating": 5,
+     "votes": 1,
+     "url": null
+    }
+   ]
+  },
+  "group": "contabilidade real",
+  "components": {
+   "demand": 0.24,
+   "value": 1.0,
+   "growth": 0.71,
+   "gap": 0.6
+  },
+  "score": 40.6,
+  "pre_score": 67.6,
+  "weeks_seen": 1,
+  "variants": [
+   "contabilidade real"
+  ]
+ },
+ {
+  "keyword": "assessoria de imprensa",
+  "category": "8_b2b_empresas",
+  "first_seen": "2026-12-17",
+  "seen": [
+   "2026-12-17"
+  ],
+  "volume": 1300,
+  "cpc": 10,
+  "brand": false,
+  "competition_index": 59,
+  "monthly": [
+   1300,
+   2400,
+   2400,
+   1900,
+   1900,
+   1900,
+   1600,
+   2400,
+   2400,
+   2400,
+   1900,
+   1600,
+   1300,
+   1600,
+   1300,
+   1600,
+   1600,
+   1600,
+   1300,
+   1300,
+   1600,
+   1600,
+   1300,
+   880
+  ],
+  "growth": 0.64,
+  "last_seen": "2026-12-17",
+  "supply": {
+   "checked": "2026-12-17",
+   "results": 20,
+   "strong": 2,
+   "avg_rating": 4.87,
+   "median_votes": 6,
+   "top": [
+    {
+     "title": "Sua Imprensa - Assessoria de Imprensa e Divulgador de Noticias",
+     "category": "Assessoria de imprensa",
+     "rating": 4.8,
+     "votes": 212,
+     "url": "https://suaimprensa.com.br/"
+    },
+    {
+     "title": "Assessoria de Imprensa MGAPress",
+     "category": "Assessoria de imprensa",
+     "rating": 4.9,
+     "votes": 33,
+     "url": "http://www.mgapress.com.br/"
+    },
+    {
+     "title": "Queissada Comunicação- Assessoria de Imprensa e Digital Full Service",
+     "category": "Assessoria de imprensa",
+     "rating": 5,
+     "votes": 120,
+     "url": "http://queissada.com.br/"
+    },
+    {
+     "title": "Bossa Comunicação",
+     "category": "Assessoria de imprensa",
+     "rating": 5,
+     "votes": 5,
+     "url": "http://www.agenciacartaz.com.br/"
+    },
+    {
+     "title": "Assessoria de Imprensa - Fonte Assessoria de Comunicação",
+     "category": "Assessoria de imprensa",
+     "rating": 5,
+     "votes": 2,
+     "url": "https://fonte.com.br/"
+    },
+    {
+     "title": "Press UP Assessoria de Imprensa",
+     "category": "Assessoria de imprensa",
+     "rating": 4.8,
+     "votes": 13,
+     "url": "http://www.pressup.com.br/"
+    }
+   ]
+  },
+  "group": "assessor imprensa",
+  "components": {
+   "demand": 0.54,
+   "value": 1.0,
+   "growth": 0.18,
+   "gap": 0.6
+  },
+  "score": 40.5,
+  "pre_score": 67.5,
+  "weeks_seen": 1,
+  "variants": [
+   "assessor de imprensa",
+   "assessoriadeimprensa"
   ]
  },
  {
@@ -1542,6 +2170,108 @@
   "variants": [
    "fonoaudiologia infantil perto de mim"
   ]
+ },
+ {
+  "keyword": "contabeis",
+  "category": "8_b2b_empresas",
+  "first_seen": "2026-12-17",
+  "seen": [
+   "2026-12-17"
+  ],
+  "volume": 1300,
+  "cpc": 6.49,
+  "brand": false,
+  "competition_index": 7,
+  "monthly": [
+   880,
+   1600,
+   1600,
+   1300,
+   1300,
+   1300,
+   1000,
+   1000,
+   1300,
+   1600,
+   1300,
+   1000,
+   1000,
+   1300,
+   1300,
+   1600,
+   1300,
+   1300,
+   1300,
+   1600,
+   1300,
+   1000,
+   1300,
+   1000
+  ],
+  "growth": 0.85,
+  "last_seen": "2026-12-17",
+  "supply": {
+   "checked": "2026-12-17",
+   "results": 20,
+   "strong": 3,
+   "avg_rating": 4.85,
+   "median_votes": 30,
+   "top": [
+    {
+     "title": "Janderson contábeis",
+     "category": "Assessoria contábil",
+     "rating": 4.9,
+     "votes": 154,
+     "url": "https://jandersoncontabeis.com.br/"
+    },
+    {
+     "title": "Contabilidade.com Ltda",
+     "category": "Escritório de contabilidade",
+     "rating": 4.9,
+     "votes": 284,
+     "url": "https://contabilidade.com/"
+    },
+    {
+     "title": "TCONTA ASSESSORIA CONTABIL E FINANCEIRA",
+     "category": "Assessoria contábil",
+     "rating": 5,
+     "votes": 5,
+     "url": "https://www.tconta.com.br/"
+    },
+    {
+     "title": "DuxCont Contabilidade Especializada",
+     "category": "Assessoria contábil",
+     "rating": 4.9,
+     "votes": 96,
+     "url": "http://www.duxcont.com.br/"
+    },
+    {
+     "title": "Exata Contábil Jardins",
+     "category": "Assessoria contábil",
+     "rating": 2.8,
+     "votes": 12,
+     "url": "http://www.exata-contabil.com.br/"
+    },
+    {
+     "title": "Villar Papini Contabilidade",
+     "category": "Assessoria contábil",
+     "rating": 5,
+     "votes": 50,
+     "url": "http://www.villarpapini.com.br/"
+    }
+   ]
+  },
+  "group": "contabei",
+  "components": {
+   "demand": 0.54,
+   "value": 0.92,
+   "growth": 0.38,
+   "gap": 0.5
+  },
+  "score": 34.0,
+  "pre_score": 67.9,
+  "weeks_seen": 1,
+  "variants": []
  },
  {
   "keyword": "maple bear escolas",
@@ -4266,7 +4996,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-16"
+   "2026-12-16",
+   "2026-12-17"
   ],
   "volume": 590,
   "cpc": 7.54,
@@ -4298,7 +5029,7 @@
    390
   ],
   "growth": 0.65,
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "supply": {
    "checked": "2026-12-12",
    "results": 20,
@@ -4362,8 +5093,14 @@
   "weeks_seen": 2,
   "brand": false,
   "variants": [
+   "empresa de limpeza terceirizada",
    "empresa limpeza terceirizada",
-   "empresas de limpeza terceirizada"
+   "empresa terceirizada de limpeza",
+   "empresa terceirizada em limpeza",
+   "empresa terceirizada limpeza",
+   "empresas de limpeza terceirizada",
+   "empresas terceirizadas de limpeza",
+   "empresas terceirizadas em limpeza"
   ]
  },
  {
@@ -6147,6 +6884,114 @@
   ]
  },
  {
+  "keyword": "escritório de contabilidade",
+  "category": "8_b2b_empresas",
+  "first_seen": "2026-12-17",
+  "seen": [
+   "2026-12-17"
+  ],
+  "volume": 2900,
+  "cpc": 3.19,
+  "brand": false,
+  "competition_index": 26,
+  "monthly": [
+   1600,
+   2400,
+   2400,
+   2400,
+   1900,
+   1900,
+   1600,
+   1900,
+   1300,
+   1300,
+   2400,
+   1300,
+   1000,
+   1900,
+   1600,
+   2900,
+   12100,
+   1900,
+   1600,
+   1600,
+   2400,
+   2900,
+   2900,
+   2400
+  ],
+  "growth": 1.64,
+  "last_seen": "2026-12-17",
+  "supply": {
+   "checked": "2026-12-17",
+   "results": 20,
+   "strong": 6,
+   "avg_rating": 4.82,
+   "median_votes": 43,
+   "top": [
+    {
+     "title": "Evolução Contábil - Contabilidade São Paulo",
+     "category": "Assessoria contábil",
+     "rating": 5,
+     "votes": 158,
+     "url": "https://evolucaocontabilsp.com.br/contabilidade-em-sao-paulo/"
+    },
+    {
+     "title": "Elegance Contabilidade São Paulo",
+     "category": "Assessoria contábil",
+     "rating": 5,
+     "votes": 17,
+     "url": "https://www.elegancecontabil.com.br/"
+    },
+    {
+     "title": "Princípio Contabilidade Digital | Escritório de Contabilidade em São Paulo",
+     "category": "Escritório de contabilidade",
+     "rating": 5,
+     "votes": 9,
+     "url": "https://principiocontabilidade.com.br/"
+    },
+    {
+     "title": "Prime",
+     "category": "Escritório de contabilidade",
+     "rating": 4.8,
+     "votes": 21,
+     "url": "https://prime-contabilidade.com/"
+    },
+    {
+     "title": "BLN CONTABILIDADE - O Escritório de Contabilidade da Avenida Paulista",
+     "category": "Escritório de contabilidade",
+     "rating": 4.9,
+     "votes": 65,
+     "url": "https://www.blncontabilidade.com.br/"
+    },
+    {
+     "title": "Contabilidade.com Ltda",
+     "category": "Escritório de contabilidade",
+     "rating": 4.9,
+     "votes": 284,
+     "url": "https://contabilidade.com/"
+    }
+   ]
+  },
+  "group": "contabilidade escritorio",
+  "components": {
+   "demand": 0.68,
+   "value": 0.65,
+   "growth": 0.86,
+   "gap": 0.33
+  },
+  "score": 23.2,
+  "pre_score": 70.2,
+  "weeks_seen": 1,
+  "variants": [
+   "contabilidade escritório",
+   "escritorio contabilidade",
+   "escritorio de contabilidade",
+   "escritório de contabilidade em são paulo",
+   "escritório de contabilidade perto de mim"
+  ]
+ },
+ {
   "keyword": "hospital veterinario 24 horas",
   "category": "4_pets",
   "first_seen": "2026-12-12",
@@ -7430,6 +8275,111 @@
   ]
  },
  {
+  "keyword": "contabil",
+  "category": "8_b2b_empresas",
+  "first_seen": "2026-12-17",
+  "seen": [
+   "2026-12-17"
+  ],
+  "volume": 1300,
+  "cpc": 6.95,
+  "brand": false,
+  "competition_index": 30,
+  "monthly": [
+   720,
+   1000,
+   1300,
+   1000,
+   880,
+   1000,
+   1000,
+   880,
+   880,
+   880,
+   880,
+   720,
+   720,
+   1000,
+   880,
+   2900,
+   1600,
+   2400,
+   1300,
+   1300,
+   720,
+   880,
+   720,
+   590
+  ],
+  "growth": 0.88,
+  "last_seen": "2026-12-17",
+  "supply": {
+   "checked": "2026-12-17",
+   "results": 20,
+   "strong": 7,
+   "avg_rating": 4.81,
+   "median_votes": 43,
+   "top": [
+    {
+     "title": "Evolução Contábil - Contabilidade São Paulo",
+     "category": "Assessoria contábil",
+     "rating": 5,
+     "votes": 158,
+     "url": "https://evolucaocontabilsp.com.br/contabilidade-em-sao-paulo/"
+    },
+    {
+     "title": "Contabilizei Escritório de Contabilidade em São Paulo",
+     "category": "Escritório de contabilidade",
+     "rating": 4.7,
+     "votes": 6795,
+     "url": "https://www.contabilizei.com.br/?utm_source=google&utm_medium=organic&utm_campaign=GMBSaoPaulo"
+    },
+    {
+     "title": "P. Lemos Assessoria Contábil em São Paulo - MEI, Simples Nacional e Contabilidade para Médicos",
+     "category": "Assessoria contábil",
+     "rating": 5,
+     "votes": 31,
+     "url": "https://patrizcontabilidade.com.br/"
+    },
+    {
+     "title": "Exata Contábil Jardins",
+     "category": "Assessoria contábil",
+     "rating": 2.8,
+     "votes": 12,
+     "url": "http://www.exata-contabil.com.br/"
+    },
+    {
+     "title": "PROVERBS CONTABILIDADE DIGITAL LTDA",
+     "category": "Escritório de contabilidade",
+     "rating": 5,
+     "votes": 132,
+     "url": "https://www.proverbscontabil.com.br/"
+    },
+    {
+     "title": "SG Contábil",
+     "category": "Assessoria contábil",
+     "rating": 4.9,
+     "votes": 63,
+     "url": "http://www.sgcontabilbr.com.br/"
+    }
+   ]
+  },
+  "group": "contabil",
+  "components": {
+   "demand": 0.54,
+   "value": 0.95,
+   "growth": 0.41,
+   "gap": 0.3
+  },
+  "score": 21.0,
+  "pre_score": 69.8,
+  "weeks_seen": 1,
+  "variants": [
+   "contabil sao paulo",
+   "e contabil"
+  ]
+ },
+ {
   "keyword": "chaveiro automotivo",
   "category": "7_auto_servicos",
   "first_seen": "2026-12-12",
@@ -7533,6 +8483,110 @@
   "variants": [
    "chaveiro automotivo perto de mim",
    "chaveiro automotivo são paulo"
+  ]
+ },
+ {
+  "keyword": "contador são paulo",
+  "category": "8_b2b_empresas",
+  "first_seen": "2026-12-17",
+  "seen": [
+   "2026-12-17"
+  ],
+  "volume": 260,
+  "cpc": 6.78,
+  "brand": false,
+  "competition_index": 76,
+  "monthly": [
+   110,
+   390,
+   320,
+   260,
+   260,
+   320,
+   170,
+   140,
+   170,
+   140,
+   140,
+   480,
+   170,
+   320,
+   260,
+   320,
+   260,
+   320,
+   170,
+   260,
+   210,
+   260,
+   210,
+   320
+  ],
+  "growth": 1.04,
+  "last_seen": "2026-12-17",
+  "supply": {
+   "checked": "2026-12-17",
+   "results": 20,
+   "strong": 6,
+   "avg_rating": 4.82,
+   "median_votes": 37,
+   "top": [
+    {
+     "title": "Elegance Contabilidade São Paulo",
+     "category": "Assessoria contábil",
+     "rating": 5,
+     "votes": 17,
+     "url": "https://www.elegancecontabil.com.br/"
+    },
+    {
+     "title": "Evolução Contábil - Contabilidade São Paulo",
+     "category": "Assessoria contábil",
+     "rating": 5,
+     "votes": 158,
+     "url": "https://evolucaocontabilsp.com.br/contabilidade-em-sao-paulo/"
+    },
+    {
+     "title": "P. Lemos Assessoria Contábil em São Paulo - MEI, Simples Nacional e Contabilidade para Médicos",
+     "category": "Assessoria contábil",
+     "rating": 5,
+     "votes": 31,
+     "url": "https://patrizcontabilidade.com.br/"
+    },
+    {
+     "title": "Contabilizei Escritório de Contabilidade em São Paulo",
+     "category": "Escritório de contabilidade",
+     "rating": 4.7,
+     "votes": 6795,
+     "url": "https://www.contabilizei.com.br/?utm_source=google&utm_medium=organic&utm_campaign=GMBSaoPaulo"
+    },
+    {
+     "title": "ALS Contadores Associados - São Paulo",
+     "category": "Assessoria contábil",
+     "rating": 5,
+     "votes": 34,
+     "url": "https://www.alscontadores.com.br/"
+    },
+    {
+     "title": "Exata Contábil Jardins",
+     "category": "Assessoria contábil",
+     "rating": 2.8,
+     "votes": 12,
+     "url": "http://www.exata-contabil.com.br/"
+    }
+   ]
+  },
+  "group": "contador",
+  "components": {
+   "demand": 0.28,
+   "value": 0.94,
+   "growth": 0.53,
+   "gap": 0.33
+  },
+  "score": 20.7,
+  "pre_score": 62.7,
+  "weeks_seen": 1,
+  "variants": [
+   "contador perto de mim"
   ]
  },
  {
@@ -8389,6 +9443,110 @@
   ]
  },
  {
+  "keyword": "empresa de medicina e segurança do trabalho",
+  "category": "8_b2b_empresas",
+  "first_seen": "2026-12-17",
+  "seen": [
+   "2026-12-17"
+  ],
+  "volume": 70,
+  "cpc": 17.79,
+  "brand": false,
+  "competition_index": 64,
+  "monthly": [
+   30,
+   20,
+   90,
+   50,
+   50,
+   90,
+   70,
+   50,
+   30,
+   30,
+   40,
+   10,
+   30,
+   30,
+   90,
+   90,
+   40,
+   110,
+   110,
+   50,
+   70,
+   110,
+   50,
+   50
+  ],
+  "growth": 2.62,
+  "last_seen": "2026-12-17",
+  "supply": {
+   "checked": "2026-12-17",
+   "results": 20,
+   "strong": 7,
+   "avg_rating": 4.52,
+   "median_votes": 144,
+   "top": [
+    {
+     "title": "Global Work Saúde Ocupacional e Segurança do Trabalho",
+     "category": "Serviço de saúde ocupacional",
+     "rating": 4.8,
+     "votes": 577,
+     "url": "https://globalworksso.com.br/"
+    },
+    {
+     "title": "Clínica de Medicina Ocupacional e Segurança do Trabalho - SJR BRASIL",
+     "category": "Serviço de saúde ocupacional",
+     "rating": 4.2,
+     "votes": 240,
+     "url": "http://sjrbrasil.com.br/"
+    },
+    {
+     "title": "Tecno Med | Saúde Ocupacional e Medicina do Trabalho",
+     "category": "Saúde e segurança ocupacional",
+     "rating": 4.8,
+     "votes": 165,
+     "url": "https://www.tcmed.com.br/"
+    },
+    {
+     "title": "GAMPMED - Gestão em Medicina e Segurança do Trabalho",
+     "category": "Serviço de saúde ocupacional",
+     "rating": 5,
+     "votes": 455,
+     "url": "https://www.gampmed.com.br/"
+    },
+    {
+     "title": "ESAME MEDICINA DO TRABALHO",
+     "category": "Serviço de saúde ocupacional",
+     "rating": 4.3,
+     "votes": 492,
+     "url": "http://www.esame.com.br/"
+    },
+    {
+     "title": "Lico Medicina e Segurança do Trabalho: Exame Admissional, Demissional, São Paulo",
+     "category": "Saúde e segurança ocupacional",
+     "rating": 4.9,
+     "votes": 174,
+     "url": "http://www.licomedicinadotrabalho.com/"
+    }
+   ]
+  },
+  "group": "empresa medicina seguranca trabalho",
+  "components": {
+   "demand": 0.06,
+   "value": 1.0,
+   "growth": 1.0,
+   "gap": 0.3
+  },
+  "score": 20.1,
+  "pre_score": 67.1,
+  "weeks_seen": 1,
+  "variants": [
+   "empresas de segurança e medicina do trabalho"
+  ]
+ },
+ {
   "keyword": "tosa para shih tzu",
   "category": "4_pets",
   "first_seen": "2026-12-12",
@@ -9126,6 +10284,110 @@
   },
   "variants": [
    "vidros delaminados"
+  ]
+ },
+ {
+  "keyword": "empresa contabilidade",
+  "category": "8_b2b_empresas",
+  "first_seen": "2026-12-17",
+  "seen": [
+   "2026-12-17"
+  ],
+  "volume": 90,
+  "cpc": 15.72,
+  "brand": false,
+  "competition_index": 43,
+  "monthly": [
+   70,
+   90,
+   90,
+   140,
+   70,
+   70,
+   40,
+   70,
+   70,
+   70,
+   70,
+   30,
+   110,
+   110,
+   70,
+   110,
+   90,
+   140,
+   70,
+   90,
+   70,
+   110,
+   90,
+   70
+  ],
+  "growth": 1.59,
+  "last_seen": "2026-12-17",
+  "supply": {
+   "checked": "2026-12-17",
+   "results": 20,
+   "strong": 7,
+   "avg_rating": 4.91,
+   "median_votes": 82,
+   "top": [
+    {
+     "title": "Evolução Contábil - Contabilidade São Paulo",
+     "category": "Assessoria contábil",
+     "rating": 5,
+     "votes": 158,
+     "url": "https://evolucaocontabilsp.com.br/contabilidade-em-sao-paulo/"
+    },
+    {
+     "title": "Elegance Contabilidade São Paulo",
+     "category": "Assessoria contábil",
+     "rating": 5,
+     "votes": 17,
+     "url": "https://www.elegancecontabil.com.br/"
+    },
+    {
+     "title": "Contabilidade.com Ltda",
+     "category": "Escritório de contabilidade",
+     "rating": 4.9,
+     "votes": 284,
+     "url": "https://contabilidade.com/"
+    },
+    {
+     "title": "BLN CONTABILIDADE - O Escritório de Contabilidade da Avenida Paulista",
+     "category": "Escritório de contabilidade",
+     "rating": 4.9,
+     "votes": 65,
+     "url": "https://www.blncontabilidade.com.br/"
+    },
+    {
+     "title": "PROVERBS CONTABILIDADE DIGITAL LTDA",
+     "category": "Escritório de contabilidade",
+     "rating": 5,
+     "votes": 132,
+     "url": "https://www.proverbscontabil.com.br/"
+    },
+    {
+     "title": "Contabilizei Escritório de Contabilidade em São Paulo",
+     "category": "Escritório de contabilidade",
+     "rating": 4.7,
+     "votes": 6795,
+     "url": "https://www.contabilizei.com.br/?utm_source=google&utm_medium=organic&utm_campaign=GMBSaoPaulo"
+    }
+   ]
+  },
+  "group": "contabilidade empresa",
+  "components": {
+   "demand": 0.1,
+   "value": 1.0,
+   "growth": 0.83,
+   "gap": 0.3
+  },
+  "score": 19.5,
+  "pre_score": 65.1,
+  "weeks_seen": 1,
+  "variants": [
+   "empresa de contabilidade"
   ]
  },
  {
@@ -11037,7 +12299,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-16"
+   "2026-12-16",
+   "2026-12-17"
   ],
   "volume": 480,
   "cpc": 3.18,
@@ -11069,7 +12332,7 @@
    480
   ],
   "growth": 1.13,
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "supply": {
    "checked": "2026-12-12",
    "results": 20,
@@ -11656,6 +12919,108 @@
     }
    ]
   },
+  "variants": []
+ },
+ {
+  "keyword": "recrutamento",
+  "category": "8_b2b_empresas",
+  "first_seen": "2026-12-17",
+  "seen": [
+   "2026-12-17"
+  ],
+  "volume": 1300,
+  "cpc": 5.36,
+  "brand": false,
+  "competition_index": 18,
+  "monthly": [
+   1300,
+   3600,
+   5400,
+   2900,
+   1900,
+   1900,
+   1600,
+   1900,
+   1900,
+   1600,
+   1600,
+   1300,
+   1000,
+   1600,
+   1300,
+   1900,
+   1600,
+   1300,
+   1300,
+   1300,
+   1300,
+   1300,
+   1300,
+   1000
+  ],
+  "growth": 0.8,
+  "last_seen": "2026-12-17",
+  "supply": {
+   "checked": "2026-12-17",
+   "results": 20,
+   "strong": 8,
+   "avg_rating": 4.83,
+   "median_votes": 59,
+   "top": [
+    {
+     "title": "Gs Recrutamento e Consultoria",
+     "category": "Agência de empregos",
+     "rating": 5,
+     "votes": 43,
+     "url": "https://gsconsultoriaerecrutamento.com/"
+    },
+    {
+     "title": "Horizon | Recrutamento, Seleção e Headhunters",
+     "category": "Recrutamento",
+     "rating": 5,
+     "votes": 29,
+     "url": "https://www.horizonhc.com.br/"
+    },
+    {
+     "title": "Digital Hunters - Boutique de Recrutamento",
+     "category": "Recrutamento",
+     "rating": 5,
+     "votes": 186,
+     "url": "http://www.digitalhunters.com.br/"
+    },
+    {
+     "title": "Matriz RH - Agência de Emprego",
+     "category": "Agência de empregos",
+     "rating": 5,
+     "votes": 25,
+     "url": "https://matrizrh.com.br/"
+    },
+    {
+     "title": "B.Partner Consultoria em Gestão com Pessoas - Recrutamento e Seleção/Hunting em São Paulo",
+     "category": "Recrutamento",
+     "rating": 4.9,
+     "votes": 108,
+     "url": "http://www.bpartnerrh.com.br/"
+    },
+    {
+     "title": "Boia recrutamento",
+     "category": "Agência de empregos",
+     "rating": 5,
+     "votes": 18,
+     "url": "https://boiarecrutamento.com.br/"
+    }
+   ]
+  },
+  "group": "recrutamento",
+  "components": {
+   "demand": 0.54,
+   "value": 0.85,
+   "growth": 0.34,
+   "gap": 0.27
+  },
+  "score": 17.3,
+  "pre_score": 63.9,
+  "weeks_seen": 1,
   "variants": []
  },
  {
@@ -16728,6 +18093,123 @@
   "variants": []
  },
  {
+  "keyword": "tradução juramentada",
+  "category": "8_b2b_empresas",
+  "first_seen": "2026-12-17",
+  "seen": [
+   "2026-12-17"
+  ],
+  "volume": 1600,
+  "cpc": 9.66,
+  "brand": false,
+  "competition_index": 81,
+  "monthly": [
+   1900,
+   2900,
+   2400,
+   1900,
+   2400,
+   1900,
+   1900,
+   1900,
+   1900,
+   1900,
+   1900,
+   1600,
+   1600,
+   1900,
+   1600,
+   2400,
+   1600,
+   1900,
+   1600,
+   1600,
+   1600,
+   1600,
+   1900,
+   1600
+  ],
+  "growth": 0.94,
+  "last_seen": "2026-12-17",
+  "supply": {
+   "checked": "2026-12-17",
+   "results": 20,
+   "strong": 12,
+   "avg_rating": 4.88,
+   "median_votes": 208,
+   "top": [
+    {
+     "title": "Tradução Juramentada | Fast Translation",
+     "category": "Serviço de tradução",
+     "rating": 4.9,
+     "votes": 1359,
+     "url": "https://traducaojuramentada24h.com.br/"
+    },
+    {
+     "title": "One Translations - Tradução Juramentada e Simultânea - SP",
+     "category": "Serviço de tradução",
+     "rating": 4.9,
+     "votes": 647,
+     "url": "https://onetranslations.com.br/servico-de-traducao/traducao-juramentada-em-sao-paulo/"
+    },
+    {
+     "title": "Nexus Traduções - Tradução Juramentada em São Paulo",
+     "category": "Serviço de tradução",
+     "rating": 4.9,
+     "votes": 478,
+     "url": "https://nexustraducoes.com/servicos-traducao/traducao-juramentada-em-sao-paulo/"
+    },
+    {
+     "title": "SP Traduções - serviços de tradução técnica e juramentada",
+     "category": "Serviço de tradução",
+     "rating": 4.9,
+     "votes": 454,
+     "url": "https://sptraducoes.com.br/"
+    },
+    {
+     "title": "Easy TS - Serviços de Tradução Juramentada e Simultânea em São Paulo",
+     "category": "Serviço de tradução",
+     "rating": 4.9,
+     "votes": 320,
+     "url": "https://easyts.com/traducao-juramentada-sao-paulo-sp/"
+    },
+    {
+     "title": "eTraduções (SP) - Traduções Juramentadas e Certificadas",
+     "category": "Serviço de tradução",
+     "rating": 4.9,
+     "votes": 958,
+     "url": "https://www.etraducoes.com.br/?utm_source=MY_BUSINESS&utm_medium=PERFIL&utm_campaign=BOTAO_SITE_ETRAD_SP"
+    }
+   ]
+  },
+  "group": "juramentada traducao",
+  "components": {
+   "demand": 0.58,
+   "value": 1.0,
+   "growth": 0.46,
+   "gap": 0.2
+  },
+  "score": 14.9,
+  "pre_score": 74.5,
+  "weeks_seen": 1,
+  "variants": [
+   "traducao juramentada em sao paulo",
+   "traducao juramentada sao paulo",
+   "tradutor juramentada",
+   "tradutor juramentado",
+   "tradutor juramentado sao paulo",
+   "tradutor juramentado são paulo",
+   "tradutor juramentista",
+   "tradutora juramentada",
+   "tradução juramentada em sao paulo",
+   "tradução juramentada em são paulo",
+   "tradução juramentada sao paulo",
+   "tradução juramentada são paulo",
+   "tradução juramentado",
+   "traduções juramentadas"
+  ]
+ },
+ {
   "keyword": "cremacao pet",
   "category": "4_pets",
   "first_seen": "2026-12-12",
@@ -20810,6 +22292,111 @@
   ]
  },
  {
+  "keyword": "tradução juramentada histórico escolar",
+  "category": "8_b2b_empresas",
+  "first_seen": "2026-12-17",
+  "seen": [
+   "2026-12-17"
+  ],
+  "volume": 70,
+  "cpc": 7.72,
+  "brand": false,
+  "competition_index": 2,
+  "monthly": [
+   10,
+   10,
+   20,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   30,
+   30,
+   50,
+   50,
+   70,
+   90,
+   90,
+   90,
+   110,
+   140
+  ],
+  "growth": 11.33,
+  "last_seen": "2026-12-17",
+  "supply": {
+   "checked": "2026-12-17",
+   "results": 20,
+   "strong": 12,
+   "avg_rating": 4.88,
+   "median_votes": 271,
+   "top": [
+    {
+     "title": "One Translations - Tradução Juramentada e Simultânea - SP",
+     "category": "Serviço de tradução",
+     "rating": 4.9,
+     "votes": 647,
+     "url": "https://onetranslations.com.br/servico-de-traducao/traducao-juramentada-em-sao-paulo/"
+    },
+    {
+     "title": "Tradução Juramentada | Fast Translation",
+     "category": "Serviço de tradução",
+     "rating": 4.9,
+     "votes": 1359,
+     "url": "https://traducaojuramentada24h.com.br/"
+    },
+    {
+     "title": "eTraduções (SP) - Traduções Juramentadas e Certificadas",
+     "category": "Serviço de tradução",
+     "rating": 4.9,
+     "votes": 958,
+     "url": "https://www.etraducoes.com.br/?utm_source=MY_BUSINESS&utm_medium=PERFIL&utm_campaign=BOTAO_SITE_ETRAD_SP"
+    },
+    {
+     "title": "SP Traduções - serviços de tradução técnica e juramentada",
+     "category": "Serviço de tradução",
+     "rating": 4.9,
+     "votes": 454,
+     "url": "https://sptraducoes.com.br/"
+    },
+    {
+     "title": "Tradução Juramentada Perdizes",
+     "category": "Serviço de tradução",
+     "rating": 5,
+     "votes": 369,
+     "url": "https://traduzirdocumentos.com.br/"
+    },
+    {
+     "title": "Easy TS - Serviços de Tradução Juramentada e Simultânea em São Paulo",
+     "category": "Serviço de tradução",
+     "rating": 4.9,
+     "votes": 320,
+     "url": "https://easyts.com/traducao-juramentada-sao-paulo-sp/"
+    }
+   ]
+  },
+  "group": "escolar historico juramentada traducao",
+  "components": {
+   "demand": 0.06,
+   "value": 0.99,
+   "growth": 1.0,
+   "gap": 0.2
+  },
+  "score": 13.3,
+  "pre_score": 66.7,
+  "weeks_seen": 1,
+  "variants": [
+   "historico escolar traduzido juramentado",
+   "tradução juramentada historico escolar"
+  ]
+ },
+ {
   "keyword": "dedetização escorpião",
   "category": "1_casa_reforma",
   "first_seen": "2026-12-12",
@@ -22609,6 +24196,108 @@
   ]
  },
  {
+  "keyword": "certidao traduzida e juramentada",
+  "category": "8_b2b_empresas",
+  "first_seen": "2026-12-17",
+  "seen": [
+   "2026-12-17"
+  ],
+  "volume": 90,
+  "cpc": 7.23,
+  "brand": false,
+  "competition_index": 2,
+  "monthly": [
+   0,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   20,
+   30,
+   50,
+   40,
+   110,
+   90,
+   140,
+   140,
+   110,
+   170,
+   140
+  ],
+  "growth": 14.0,
+  "last_seen": "2026-12-17",
+  "supply": {
+   "checked": "2026-12-17",
+   "results": 20,
+   "strong": 13,
+   "avg_rating": 4.88,
+   "median_votes": 343,
+   "top": [
+    {
+     "title": "eTraduções (SP) - Traduções Juramentadas e Certificadas",
+     "category": "Serviço de tradução",
+     "rating": 4.9,
+     "votes": 958,
+     "url": "https://www.etraducoes.com.br/?utm_source=MY_BUSINESS&utm_medium=PERFIL&utm_campaign=BOTAO_SITE_ETRAD_SP"
+    },
+    {
+     "title": "JURAMENTADAS.COM",
+     "category": "Serviço de tradução",
+     "rating": 4.9,
+     "votes": 109,
+     "url": "http://juramentadas.com/"
+    },
+    {
+     "title": "Tradução Juramentada | Fast Translation",
+     "category": "Serviço de tradução",
+     "rating": 4.9,
+     "votes": 1359,
+     "url": "https://traducaojuramentada24h.com.br/"
+    },
+    {
+     "title": "Easy TS - Serviços de Tradução Juramentada e Simultânea em São Paulo",
+     "category": "Serviço de tradução",
+     "rating": 4.9,
+     "votes": 320,
+     "url": "https://easyts.com/traducao-juramentada-sao-paulo-sp/"
+    },
+    {
+     "title": "One Translations - Tradução Juramentada e Simultânea - SP",
+     "category": "Serviço de tradução",
+     "rating": 4.9,
+     "votes": 647,
+     "url": "https://onetranslations.com.br/servico-de-traducao/traducao-juramentada-em-sao-paulo/"
+    },
+    {
+     "title": "Tradução Juramentada Perdizes",
+     "category": "Serviço de tradução",
+     "rating": 5,
+     "votes": 369,
+     "url": "https://traduzirdocumentos.com.br/"
+    }
+   ]
+  },
+  "group": "certidao juramentada traduzida",
+  "components": {
+   "demand": 0.1,
+   "value": 0.96,
+   "growth": 1.0,
+   "gap": 0.19
+  },
+  "score": 12.7,
+  "pre_score": 66.7,
+  "weeks_seen": 1,
+  "variants": []
+ },
+ {
   "keyword": "moveis florença",
   "category": "6_bens_reparos",
   "first_seen": "2026-12-12",
@@ -23979,6 +25668,116 @@
    "hotel para cachorro são paulo sp",
    "hotel para cachorros",
    "hotéis para cachorro"
+  ]
+ },
+ {
+  "keyword": "tradução juramentada em ingles",
+  "category": "8_b2b_empresas",
+  "first_seen": "2026-12-17",
+  "seen": [
+   "2026-12-17"
+  ],
+  "volume": 110,
+  "cpc": 10.56,
+  "brand": false,
+  "competition_index": 70,
+  "monthly": [
+   90,
+   140,
+   70,
+   90,
+   90,
+   50,
+   70,
+   90,
+   90,
+   90,
+   90,
+   50,
+   50,
+   110,
+   110,
+   110,
+   110,
+   140,
+   210,
+   210,
+   110,
+   90,
+   90,
+   110
+  ],
+  "growth": 1.26,
+  "last_seen": "2026-12-17",
+  "supply": {
+   "checked": "2026-12-17",
+   "results": 20,
+   "strong": 13,
+   "avg_rating": 4.9,
+   "median_votes": 232,
+   "top": [
+    {
+     "title": "Easy TS - Serviços de Tradução Juramentada e Simultânea em São Paulo",
+     "category": "Serviço de tradução",
+     "rating": 4.9,
+     "votes": 320,
+     "url": "https://easyts.com/traducao-juramentada-sao-paulo-sp/"
+    },
+    {
+     "title": "One Translations - Tradução Juramentada e Simultânea - SP",
+     "category": "Serviço de tradução",
+     "rating": 4.9,
+     "votes": 647,
+     "url": "https://onetranslations.com.br/servico-de-traducao/traducao-juramentada-em-sao-paulo/"
+    },
+    {
+     "title": "Tradução Juramentada | Fast Translation",
+     "category": "Serviço de tradução",
+     "rating": 4.9,
+     "votes": 1359,
+     "url": "https://traducaojuramentada24h.com.br/"
+    },
+    {
+     "title": "Nexus Traduções - Tradução Juramentada em São Paulo",
+     "category": "Serviço de tradução",
+     "rating": 4.9,
+     "votes": 478,
+     "url": "https://nexustraducoes.com/servicos-traducao/traducao-juramentada-em-sao-paulo/"
+    },
+    {
+     "title": "Jin Languages | Tradução Juramentada e Certificada",
+     "category": "Serviço de tradução",
+     "rating": 5,
+     "votes": 366,
+     "url": "https://jinlanguages.com.br/"
+    },
+    {
+     "title": "SP Traduções - serviços de tradução técnica e juramentada",
+     "category": "Serviço de tradução",
+     "rating": 4.9,
+     "votes": 454,
+     "url": "https://sptraducoes.com.br/"
+    }
+   ]
+  },
+  "group": "ingle juramentada traducao",
+  "components": {
+   "demand": 0.13,
+   "value": 1.0,
+   "growth": 0.67,
+   "gap": 0.19
+  },
+  "score": 12.0,
+  "pre_score": 62.9,
+  "weeks_seen": 1,
+  "variants": [
+   "traducao juramentada em ingles",
+   "traducao juramentada ingles",
+   "tradutor juramentado em ingles",
+   "tradutor juramentado ingles",
+   "tradutora juramentada ingles",
+   "tradução juramentada ingles",
+   "tradução juramentada para ingles"
   ]
  },
  {
@@ -27038,7 +28837,8 @@
    "espaço evento corporativo",
    "espaço para evento corporativo",
    "espaço para eventos corporativos",
-   "espaço para eventos corporativos em são paulo"
+   "espaço para eventos corporativos em são paulo",
+   "espaços para eventos corporativos"
   ]
  },
  {
@@ -27778,7 +29578,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-16"
+   "2026-12-16",
+   "2026-12-17"
   ],
   "volume": 70,
   "cpc": 1.9,
@@ -27810,7 +29611,7 @@
    90
   ],
   "growth": 0.95,
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "group": "limpeza profissional residencial",
   "components": {
    "demand": 0.06,

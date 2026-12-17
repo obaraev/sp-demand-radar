@@ -8454,5 +8454,60 @@
   ],
   "growth": 1.0,
   "last_seen": "2026-12-16"
+ },
+ "lavoro vita medicina e segurança do trabalho": {
+  "keyword": "lavoro vita medicina e segurança do trabalho",
+  "category": "8_b2b_empresas",
+  "first_seen": "2026-12-17",
+  "seen": [
+   "2026-12-17"
+  ],
+  "volume": 590,
+  "cpc": 0.2,
+  "competition_index": 15,
+  "monthly": [
+   70,
+   260,
+   590,
+   590,
+   720,
+   880,
+   590,
+   480,
+   480,
+   720,
+   480,
+   390,
+   320,
+   480,
+   390,
+   720,
+   480,
+   480,
+   1000,
+   590,
+   590,
+   590,
+   880,
+   880
+  ],
+  "growth": 1.48,
+  "last_seen": "2026-12-17",
+  "supply": {
+   "checked": "2026-12-17",
+   "results": 1,
+   "strong": 0,
+   "avg_rating": 4,
+   "median_votes": 239,
+   "top": [
+    {
+     "title": "Lavoro Vita Medicina e Segurança do Trabalho",
+     "category": "Serviço de saúde ocupacional",
+     "rating": 4,
+     "votes": 239,
+     "url": "http://www.lavorovita.com.br/"
+    }
+   ]
+  }
  }
 }

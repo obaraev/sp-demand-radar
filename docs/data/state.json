@@ -117,10 +117,21 @@
     "supply check failed for 'blindagem nivel 3a': Task error 40102: No Search Results.",
     "7_auto_servicos: supply checks done: 29"
    ]
+  },
+  {
+   "date": "2026-12-17",
+   "category": "8_b2b_empresas",
+   "status": "ok",
+   "cost": 0.152,
+   "log": [
+    "run 2026-12-17T15:52:05Z",
+    "8_b2b_empresas: 8471 suggestions, 400 kept after filters, 1 unadvertised",
+    "8_b2b_empresas: supply checks done: 30"
+   ]
   }
  ],
  "spend": {
-  "2026-12": 2.84
+  "2026-12": 2.992
  },
  "location_code": 1001773
 }
