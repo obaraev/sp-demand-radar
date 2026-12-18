@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-17T15:52Z",
+ "updated": "2026-12-18T15:51Z",
  "mock": false,
- "category_today": "8_b2b_empresas",
+ "category_today": "1_casa_reforma",
  "status": "ok",
  "keywords_tracked": 3688,
- "supply_checked": 1342,
- "spend_month": 2.99,
+ "supply_checked": 1408,
+ "spend_month": 3.14,
  "budget_month": 15,
  "spend_by_month": {
-  "2026-12": 2.992
+  "2026-12": 3.142
  },
  "categories": [
   "1_casa_reforma",
@@ -148,6 +148,18 @@
     "run 2026-12-17T15:52:05Z",
     "8_b2b_empresas: 8471 suggestions, 400 kept after filters, 1 unadvertised",
     "8_b2b_empresas: supply checks done: 30"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "category": "1_casa_reforma",
+   "status": "ok",
+   "cost": 0.15,
+   "log": [
+    "run 2026-12-18T15:50:23Z",
+    "1_casa_reforma: 12524 suggestions, 400 kept after filters, 0 unadvertised",
+    "supply check failed for 'desentupidor de cano de esgoto': Task error 40102: No Search Results.",
+    "1_casa_reforma: supply checks done: 29"
    ]
   }
  ]
