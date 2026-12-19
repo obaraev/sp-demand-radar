@@ -7010,7 +7010,8 @@
   "category": "2_saude_beleza",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
   "volume": 50,
   "cpc": 3.39,
@@ -7043,7 +7044,7 @@
    70
   ],
   "growth": 0.94,
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
   "group": "depilacao mento",
   "components": {
    "demand": 0.0,
@@ -7053,7 +7054,7 @@
   },
   "score": null,
   "pre_score": 39.4,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "variants": [
    "mento depilação"
   ]
@@ -7530,59 +7531,6 @@
   ]
  },
  {
-  "keyword": "osteopatia",
-  "category": "2_saude_beleza",
-  "first_seen": "2026-12-12",
-  "seen": [
-   "2026-12-12"
-  ],
-  "volume": 1900,
-  "cpc": 1.17,
-  "competition_index": 49,
-  "monthly": [
-   1900,
-   2400,
-   2400,
-   2400,
-   2400,
-   2400,
-   1900,
-   2400,
-   2400,
-   2400,
-   2400,
-   1900,
-   1600,
-   1900,
-   2400,
-   2400,
-   1900,
-   1900,
-   1900,
-   1900,
-   1900,
-   1900,
-   1600,
-   1300
-  ],
-  "growth": 0.72,
-  "last_seen": "2026-12-12",
-  "group": "osteopatia",
-  "components": {
-   "demand": 0.61,
-   "value": 0.26,
-   "growth": 0.26,
-   "gap": null
-  },
-  "score": null,
-  "pre_score": 38.2,
-  "weeks_seen": 1,
-  "brand": false,
-  "variants": [
-   "osteopatia são paulo"
-  ]
- },
- {
   "keyword": "nr's",
   "category": "8_b2b_empresas",
   "first_seen": "2026-12-17",
@@ -7897,5 +7845,65 @@
   "pre_score": 37.4,
   "weeks_seen": 1,
   "variants": []
+ },
+ {
+  "keyword": "instalação piso vinilico",
+  "category": "1_casa_reforma",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-18"
+  ],
+  "volume": 210,
+  "cpc": 2.14,
+  "competition_index": 98,
+  "monthly": [
+   260,
+   320,
+   260,
+   320,
+   320,
+   260,
+   320,
+   260,
+   320,
+   320,
+   210,
+   260,
+   210,
+   260,
+   260,
+   260,
+   210,
+   260,
+   210,
+   210,
+   210,
+   210,
+   210,
+   210
+  ],
+  "growth": 0.8,
+  "last_seen": "2026-12-18",
+  "group": "instalacao piso vinilico",
+  "components": {
+   "demand": 0.24,
+   "value": 0.49,
+   "growth": 0.34,
+   "gap": null
+  },
+  "score": null,
+  "pre_score": 37.2,
+  "weeks_seen": 2,
+  "brand": false,
+  "variants": [
+   "instalacao de piso vinílico",
+   "instalador de piso vinilico",
+   "instalação de piso vinilico",
+   "instalação de pisos vinilicos",
+   "instalação do piso vinilico",
+   "piso vinilico instalação",
+   "pisos vinilicos instalação"
+  ]
  }
 ]

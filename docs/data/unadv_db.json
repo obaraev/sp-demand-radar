@@ -4,7 +4,8 @@
   "category": "2_saude_beleza",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
   "volume": 1300,
   "cpc": 0.16,
@@ -36,14 +37,66 @@
    1000
   ],
   "growth": 0.61,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-19",
+  "supply": {
+   "checked": "2026-12-19",
+   "results": 20,
+   "strong": 7,
+   "avg_rating": 4.45,
+   "median_votes": 2347,
+   "top": [
+    {
+     "title": "GUA.CO | Jardins",
+     "category": "Restaurante mexicano",
+     "rating": 4.7,
+     "votes": 2681,
+     "url": "https://www.gua.co.com/peca-aqui"
+    },
+    {
+     "title": "BLACKBALL Sinuca Home Design",
+     "category": "Loja de artigos para bilhar",
+     "rating": 4.9,
+     "votes": 230,
+     "url": "http://www.blackball.com.br/"
+    },
+    {
+     "title": "GUA.CO | Itaim Bibi",
+     "category": "Restaurante mexicano",
+     "rating": 4.6,
+     "votes": 573,
+     "url": "https://www.gua.co.com/peca-aqui"
+    },
+    {
+     "title": "Taquería La Sabrosa Cocina de México",
+     "category": "Restaurante mexicano",
+     "rating": 4.3,
+     "votes": 3554,
+     "url": "https://www.instagram.com/taquerialasabrosa/"
+    },
+    {
+     "title": "Tacolândia Snooker - Sinuca Pebolim Ping-Pong Poker Xadrez Carteado Taco Bola Giz",
+     "category": "Loja de jogos",
+     "rating": 4.6,
+     "votes": 347,
+     "url": "http://www.tacolandia.com.br/"
+    },
+    {
+     "title": "GUA.CO | Mackenzie",
+     "category": "Restaurante mexicano",
+     "rating": 4.7,
+     "votes": 1380,
+     "url": "https://www.gua.co.com/"
+    }
+   ]
+  }
  },
  "joseph pilates": {
   "keyword": "joseph pilates",
   "category": "2_saude_beleza",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
   "volume": 720,
   "cpc": 0,
@@ -75,14 +128,66 @@
    590
   ],
   "growth": 0.75,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-19",
+  "supply": {
+   "checked": "2026-12-19",
+   "results": 20,
+   "strong": 1,
+   "avg_rating": 4.97,
+   "median_votes": 21,
+   "top": [
+    {
+     "title": "Studio Pilates 108",
+     "category": "Estúdio de pilates",
+     "rating": 5,
+     "votes": 13,
+     "url": null
+    },
+    {
+     "title": "Meister Pilates",
+     "category": "Estúdio de pilates",
+     "rating": 4.9,
+     "votes": 16,
+     "url": "https://www.competition.com.br/pilates"
+    },
+    {
+     "title": "OPilates Studio",
+     "category": "Estúdio de pilates",
+     "rating": 5,
+     "votes": 8,
+     "url": "http://www.opilatesstudio.com.br/"
+    },
+    {
+     "title": "INELIA GARCIA Institute",
+     "category": "Estúdio de pilates",
+     "rating": 4.9,
+     "votes": 12,
+     "url": null
+    },
+    {
+     "title": "Studio fisio JP",
+     "category": "Estúdio de pilates",
+     "rating": 5,
+     "votes": 15,
+     "url": null
+    },
+    {
+     "title": "The Pilates Studio Brasil - Cerro Corá",
+     "category": "Estúdio de pilates",
+     "rating": 5,
+     "votes": 38,
+     "url": "https://pilates.com.br/studios/sp-cerro-cora/"
+    }
+   ]
+  }
  },
  "joseph h pilates": {
   "keyword": "joseph h pilates",
   "category": "2_saude_beleza",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
   "volume": 720,
   "cpc": 0,
@@ -114,14 +219,45 @@
    590
   ],
   "growth": 0.75,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-19",
+  "supply": {
+   "checked": "2026-12-19",
+   "results": 3,
+   "strong": 0,
+   "avg_rating": 4.83,
+   "median_votes": 15,
+   "top": [
+    {
+     "title": "Studio fisio JP",
+     "category": "Estúdio de pilates",
+     "rating": 5,
+     "votes": 15,
+     "url": null
+    },
+    {
+     "title": "INELIA GARCIA Institute",
+     "category": "Estúdio de pilates",
+     "rating": 4.9,
+     "votes": 12,
+     "url": null
+    },
+    {
+     "title": "Estudio de Pilates Espaço Iyasu - Limão",
+     "category": "Estúdio de pilates",
+     "rating": 4.6,
+     "votes": 15,
+     "url": "https://espacoiyasu.com.br/"
+    }
+   ]
+  }
  },
  "joseph hubertus pilates": {
   "keyword": "joseph hubertus pilates",
   "category": "2_saude_beleza",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
   "volume": 720,
   "cpc": 0,
@@ -153,14 +289,15 @@
    590
   ],
   "growth": 0.75,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-19"
  },
  "massagista masculino": {
   "keyword": "massagista masculino",
   "category": "2_saude_beleza",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
   "volume": 720,
   "cpc": 0,
@@ -192,14 +329,66 @@
    590
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-19",
+  "supply": {
+   "checked": "2026-12-19",
+   "results": 20,
+   "strong": 4,
+   "avg_rating": 4.73,
+   "median_votes": 65,
+   "top": [
+    {
+     "title": "Massoterapeuta masculino 24h",
+     "category": "Massoterapeuta",
+     "rating": 5,
+     "votes": 4,
+     "url": null
+    },
+    {
+     "title": "Raja Spa Massagem Masculina",
+     "category": "Centro de massagem",
+     "rating": 4.9,
+     "votes": 44,
+     "url": "https://rajaspa.com.br/"
+    },
+    {
+     "title": "Arthur Luzini Massagem Masculina SP",
+     "category": "Massoterapeuta",
+     "rating": 4.7,
+     "votes": 90,
+     "url": "https://www.massagemmasculinasp.com/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=15307788550373384393"
+    },
+    {
+     "title": "Massoterapeuta e Depilação Masculina",
+     "category": "Massoterapeuta",
+     "rating": 4.6,
+     "votes": 13,
+     "url": "http://www.massagemavenidapaulista.com.br/"
+    },
+    {
+     "title": "Spa Homem - Massagem Masculina SP",
+     "category": "Massoterapeuta",
+     "rating": 3.8,
+     "votes": 39,
+     "url": "https://www.spahomem.com.br/"
+    },
+    {
+     "title": "Mol spa",
+     "category": "Massagem erótica",
+     "rating": 4.4,
+     "votes": 37,
+     "url": "https://molspa.com.br/"
+    }
+   ]
+  }
  },
  "pilates joseph": {
   "keyword": "pilates joseph",
   "category": "2_saude_beleza",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
   "volume": 720,
   "cpc": 0,
@@ -231,14 +420,66 @@
    590
   ],
   "growth": 0.75,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-19",
+  "supply": {
+   "checked": "2026-12-19",
+   "results": 20,
+   "strong": 1,
+   "avg_rating": 4.97,
+   "median_votes": 21,
+   "top": [
+    {
+     "title": "Studio Pilates 108",
+     "category": "Estúdio de pilates",
+     "rating": 5,
+     "votes": 13,
+     "url": null
+    },
+    {
+     "title": "Meister Pilates",
+     "category": "Estúdio de pilates",
+     "rating": 4.9,
+     "votes": 16,
+     "url": "https://www.competition.com.br/pilates"
+    },
+    {
+     "title": "OPilates Studio",
+     "category": "Estúdio de pilates",
+     "rating": 5,
+     "votes": 8,
+     "url": "http://www.opilatesstudio.com.br/"
+    },
+    {
+     "title": "INELIA GARCIA Institute",
+     "category": "Estúdio de pilates",
+     "rating": 4.9,
+     "votes": 12,
+     "url": null
+    },
+    {
+     "title": "Studio fisio JP",
+     "category": "Estúdio de pilates",
+     "rating": 5,
+     "votes": 15,
+     "url": null
+    },
+    {
+     "title": "The Pilates Studio Brasil - Cerro Corá",
+     "category": "Estúdio de pilates",
+     "rating": 5,
+     "votes": 38,
+     "url": "https://pilates.com.br/studios/sp-cerro-cora/"
+    }
+   ]
+  }
  },
  "crossfit ximbo": {
   "keyword": "crossfit ximbo",
   "category": "2_saude_beleza",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
   "volume": 590,
   "cpc": 0.22,
@@ -270,14 +511,31 @@
    480
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-19",
+  "supply": {
+   "checked": "2026-12-19",
+   "results": 1,
+   "strong": 1,
+   "avg_rating": 4.9,
+   "median_votes": 102,
+   "top": [
+    {
+     "title": "CrossFit Ximbó",
+     "category": "Academia",
+     "rating": 4.9,
+     "votes": 102,
+     "url": "http://www.crossfitximbo.com/"
+    }
+   ]
+  }
  },
  "kuka cabeleireiro": {
   "keyword": "kuka cabeleireiro",
   "category": "2_saude_beleza",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
   "volume": 590,
   "cpc": 0,
@@ -309,7 +567,58 @@
    590
   ],
   "growth": 1.27,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-19",
+  "supply": {
+   "checked": "2026-12-19",
+   "results": 6,
+   "strong": 0,
+   "avg_rating": 4.65,
+   "median_votes": 61,
+   "top": [
+    {
+     "title": "Salão Kouki Cabeleireiros",
+     "category": "Salão de Beleza",
+     "rating": 4.8,
+     "votes": 52,
+     "url": "https://wa.me/5511972963270"
+    },
+    {
+     "title": "Kukas Cabeleireiros",
+     "category": "Salão de Beleza",
+     "rating": 4.5,
+     "votes": 1026,
+     "url": null
+    },
+    {
+     "title": "Kuka Cabeleireiro",
+     "category": "Salão de Beleza",
+     "rating": 4.6,
+     "votes": 19,
+     "url": null
+    },
+    {
+     "title": "KUKA Chik Cabeleireiros",
+     "category": "Salão de Beleza",
+     "rating": 4.7,
+     "votes": 71,
+     "url": "https://www.facebook.com/Vanessa-Alves-Kuka-Chic-2-1147633651913606/"
+    },
+    {
+     "title": "Kuka's Cabelereiros",
+     "category": "Salão de Beleza",
+     "rating": 4.5,
+     "votes": 130,
+     "url": null
+    },
+    {
+     "title": "KukaChik 1",
+     "category": "Cabeleireiro",
+     "rating": 4.8,
+     "votes": 36,
+     "url": null
+    }
+   ]
+  }
  },
  "pet shop tonicão": {
   "keyword": "pet shop tonicão",

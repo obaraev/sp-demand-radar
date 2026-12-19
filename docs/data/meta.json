@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-18T15:51Z",
+ "updated": "2026-12-19T15:02Z",
  "mock": false,
- "category_today": "1_casa_reforma",
+ "category_today": "2_saude_beleza",
  "status": "ok",
  "keywords_tracked": 3688,
- "supply_checked": 1408,
- "spend_month": 3.14,
+ "supply_checked": 1453,
+ "spend_month": 3.31,
  "budget_month": 15,
  "spend_by_month": {
-  "2026-12": 3.142
+  "2026-12": 3.306
  },
  "categories": [
   "1_casa_reforma",
@@ -160,6 +160,18 @@
     "1_casa_reforma: 12524 suggestions, 400 kept after filters, 0 unadvertised",
     "supply check failed for 'desentupidor de cano de esgoto': Task error 40102: No Search Results.",
     "1_casa_reforma: supply checks done: 29"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "category": "2_saude_beleza",
+   "status": "ok",
+   "cost": 0.164,
+   "log": [
+    "run 2026-12-19T15:02:06Z",
+    "2_saude_beleza: 12092 suggestions, 400 kept after filters, 8 unadvertised",
+    "supply check failed for 'depilacao mento': Task error 40102: No Search Results.",
+    "2_saude_beleza: supply checks done: 29"
    ]
   }
  ]

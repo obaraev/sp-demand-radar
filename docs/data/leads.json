@@ -925,7 +925,8 @@
   "category": "2_saude_beleza",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
   "volume": 3600,
   "cpc": 3.42,
@@ -957,7 +958,7 @@
    2900
   ],
   "growth": 0.71,
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
   "supply": {
    "checked": "2026-12-12",
    "results": 20,
@@ -1018,7 +1019,7 @@
   },
   "score": 45.0,
   "pre_score": 60.0,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "variants": [
    "cuidado de idoso",
@@ -1453,7 +1454,8 @@
   "category": "2_saude_beleza",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
   "volume": 50,
   "cpc": 4.32,
@@ -1485,7 +1487,7 @@
    70
   ],
   "growth": 0.71,
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
   "group": "evo fiber galaxy",
   "components": {
    "demand": 0.0,
@@ -1495,7 +1497,7 @@
   },
   "score": 39.2,
   "pre_score": 39.2,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -1541,7 +1543,8 @@
   "category": "2_saude_beleza",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
   "volume": 1000,
   "cpc": 2.95,
@@ -1573,7 +1576,7 @@
    2900
   ],
   "growth": 3.46,
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
   "supply": {
    "checked": "2026-12-12",
    "results": 20,
@@ -1634,7 +1637,7 @@
   },
   "score": 39.0,
   "pre_score": 65.0,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "variants": []
  },
@@ -2060,7 +2063,8 @@
   "category": "2_saude_beleza",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
   "volume": 480,
   "cpc": 1.5,
@@ -2092,7 +2096,7 @@
    590
   ],
   "growth": 2.42,
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
   "supply": {
    "checked": "2026-12-12",
    "results": 6,
@@ -2153,7 +2157,7 @@
   },
   "score": 36.8,
   "pre_score": 49.0,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "variants": []
  },
@@ -3111,7 +3115,8 @@
   "category": "2_saude_beleza",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
   "volume": 880,
   "cpc": 2.58,
@@ -3143,7 +3148,7 @@
    720
   ],
   "growth": 1.13,
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
   "supply": {
    "checked": "2026-12-12",
    "results": 20,
@@ -3204,7 +3209,7 @@
   },
   "score": 32.3,
   "pre_score": 53.8,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "variants": [
    "fisioterapeuta domiciliar"
@@ -3215,7 +3220,8 @@
   "category": "2_saude_beleza",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
   "volume": 90,
   "cpc": 3.06,
@@ -3247,7 +3253,7 @@
    70
   ],
   "growth": 1.09,
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
   "group": "cuidador domiciliar idoso",
   "components": {
    "demand": 0.1,
@@ -3257,7 +3263,7 @@
   },
   "score": 32.3,
   "pre_score": 43.0,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -3319,7 +3325,8 @@
   "category": "2_saude_beleza",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
   "volume": 90,
   "cpc": 6.45,
@@ -3351,7 +3358,7 @@
    90
   ],
   "growth": 0.92,
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
   "group": "cuidadore empresa idoso",
   "components": {
    "demand": 0.1,
@@ -3361,7 +3368,7 @@
   },
   "score": 32.2,
   "pre_score": 53.7,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -4351,7 +4358,8 @@
   "category": "2_saude_beleza",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
   "volume": 90,
   "cpc": 5.47,
@@ -4383,7 +4391,7 @@
    70
   ],
   "growth": 0.74,
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
   "group": "gestante nutricionista",
   "components": {
    "demand": 0.1,
@@ -4393,7 +4401,7 @@
   },
   "score": 28.4,
   "pre_score": 47.3,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -4453,7 +4461,8 @@
   "category": "2_saude_beleza",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
   "volume": 8100,
   "cpc": 1.03,
@@ -4485,7 +4494,7 @@
    6600
   ],
   "growth": 0.87,
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
   "group": "pilate",
   "supply": {
    "checked": "2026-12-12",
@@ -4546,7 +4555,7 @@
   },
   "score": 28.3,
   "pre_score": 47.2,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "variants": [
    "pilates",
@@ -4870,7 +4879,8 @@
   "category": "2_saude_beleza",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
   "volume": 2900,
   "cpc": 1.04,
@@ -4902,7 +4912,7 @@
    2900
   ],
   "growth": 1.22,
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
   "supply": {
    "checked": "2026-12-12",
    "results": 20,
@@ -4963,7 +4973,7 @@
   },
   "score": 27.6,
   "pre_score": 46.1,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "variants": []
  },
@@ -5726,7 +5736,8 @@
   "category": "2_saude_beleza",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
   "volume": 90,
   "cpc": 3.21,
@@ -5758,7 +5769,7 @@
    70
   ],
   "growth": 3.38,
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
   "group": "domicilio fisioterapia",
   "components": {
    "demand": 0.1,
@@ -5768,7 +5779,7 @@
   },
   "score": 26.4,
   "pre_score": 52.8,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -6241,7 +6252,8 @@
   "category": "2_saude_beleza",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
   "volume": 2400,
   "cpc": 1.54,
@@ -6273,7 +6285,7 @@
    1900
   ],
   "growth": 0.64,
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
   "group": "nutricao",
   "components": {
    "demand": 0.65,
@@ -6283,7 +6295,7 @@
   },
   "score": 25.5,
   "pre_score": 42.5,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -6671,7 +6683,8 @@
   "category": "2_saude_beleza",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
   "volume": 50,
   "cpc": 4.02,
@@ -6703,7 +6716,7 @@
    40
   ],
   "growth": 0.88,
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
   "group": "cuidador idoso servico",
   "components": {
    "demand": 0.0,
@@ -6713,7 +6726,7 @@
   },
   "score": 24.6,
   "pre_score": 41.1,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -7088,7 +7101,8 @@
   "category": "2_saude_beleza",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
   "volume": 8100,
   "cpc": 1.28,
@@ -7120,7 +7134,7 @@
    5400
   ],
   "growth": 0.67,
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
   "supply": {
    "checked": "2026-12-12",
    "results": 20,
@@ -7181,7 +7195,7 @@
   },
   "score": 23.5,
   "pre_score": 47.0,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "variants": [
    "nutricionista em sao paulo",
@@ -7196,7 +7210,8 @@
   "category": "2_saude_beleza",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
   "volume": 70,
   "cpc": 4.99,
@@ -7228,7 +7243,7 @@
    70
   ],
   "growth": 0.49,
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
   "group": "cuidadore empresa",
   "components": {
    "demand": 0.06,
@@ -7238,7 +7253,7 @@
   },
   "score": 23.4,
   "pre_score": 39.0,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -7298,7 +7313,8 @@
   "category": "2_saude_beleza",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
   "volume": 70,
   "cpc": 2.55,
@@ -7330,7 +7346,7 @@
    30
   ],
   "growth": 1.11,
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
   "group": "domiciliar fisioterapia idoso",
   "components": {
    "demand": 0.06,
@@ -7340,7 +7356,7 @@
   },
   "score": 23.3,
   "pre_score": 38.9,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -7942,11 +7958,117 @@
   ]
  },
  {
+  "keyword": "osteopatia",
+  "category": "2_saude_beleza",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-19"
+  ],
+  "volume": 1900,
+  "cpc": 1.17,
+  "competition_index": 49,
+  "monthly": [
+   1900,
+   2400,
+   2400,
+   2400,
+   2400,
+   2400,
+   1900,
+   2400,
+   2400,
+   2400,
+   2400,
+   1900,
+   1600,
+   1900,
+   2400,
+   2400,
+   1900,
+   1900,
+   1900,
+   1900,
+   1900,
+   1900,
+   1600,
+   1300
+  ],
+  "growth": 0.72,
+  "last_seen": "2026-12-19",
+  "group": "osteopatia",
+  "components": {
+   "demand": 0.61,
+   "value": 0.26,
+   "growth": 0.26,
+   "gap": 0.6
+  },
+  "score": 22.9,
+  "pre_score": 38.2,
+  "weeks_seen": 2,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-19",
+   "results": 20,
+   "strong": 2,
+   "avg_rating": 4.92,
+   "median_votes": 20,
+   "top": [
+    {
+     "title": "CLINICA PAULISTA DE OSTEOPATIA LTDA",
+     "category": "Clínica de Fisioterapia",
+     "rating": null,
+     "votes": 0,
+     "url": null
+    },
+    {
+     "title": "Dra Bárbara Fahur Osteopatia Jardins",
+     "category": "Osteopata",
+     "rating": 5,
+     "votes": 59,
+     "url": "https://www.drabarbarafahur.com.br/contato"
+    },
+    {
+     "title": "Osteo Jardins - Clínica de Osteopatia",
+     "category": "Osteopata",
+     "rating": 5,
+     "votes": 25,
+     "url": "https://www.osteojardins.com.br/"
+    },
+    {
+     "title": "Osteopatia Jardins",
+     "category": "Osteopata",
+     "rating": 5,
+     "votes": 41,
+     "url": "http://www.osteopatiajardins.com.br/"
+    },
+    {
+     "title": "LIBERACT",
+     "category": "Clínica de Fisioterapia",
+     "rating": 5,
+     "votes": 127,
+     "url": "http://www.liberact.com.br/"
+    },
+    {
+     "title": "Dra Maiara Valentim Fisioterapia e Osteopatia",
+     "category": "Osteopata",
+     "rating": 5,
+     "votes": 7,
+     "url": null
+    }
+   ]
+  },
+  "variants": [
+   "osteopatia são paulo"
+  ]
+ },
+ {
   "keyword": "acupuntura",
   "category": "2_saude_beleza",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
   "volume": 12100,
   "cpc": 1.41,
@@ -7978,7 +8100,7 @@
    9900
   ],
   "growth": 0.76,
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
   "supply": {
    "checked": "2026-12-12",
    "results": 20,
@@ -8039,7 +8161,7 @@
   },
   "score": 22.8,
   "pre_score": 53.0,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "variants": [
    "acupuntura em sao paulo",
@@ -8566,6 +8688,111 @@
    ]
   },
   "variants": []
+ },
+ {
+  "keyword": "cuidadora de idosos particular",
+  "category": "2_saude_beleza",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-19"
+  ],
+  "volume": 140,
+  "cpc": 2.64,
+  "competition_index": 97,
+  "monthly": [
+   260,
+   320,
+   260,
+   320,
+   210,
+   210,
+   260,
+   170,
+   170,
+   170,
+   140,
+   170,
+   110,
+   170,
+   140,
+   140,
+   140,
+   140,
+   110,
+   110,
+   110,
+   110,
+   110,
+   110
+  ],
+  "growth": 0.69,
+  "last_seen": "2026-12-19",
+  "group": "cuidadora idoso particular",
+  "components": {
+   "demand": 0.17,
+   "value": 0.57,
+   "growth": 0.23,
+   "gap": 0.6
+  },
+  "score": 21.7,
+  "pre_score": 36.2,
+  "weeks_seen": 2,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-19",
+   "results": 20,
+   "strong": 2,
+   "avg_rating": 4.96,
+   "median_votes": 25,
+   "top": [
+    {
+     "title": "Cuidar com Amor | Cuidador de Idoso | São Paulo",
+     "category": "Serviços de cuidados para idosos",
+     "rating": 5,
+     "votes": 45,
+     "url": "http://ccasaude.com.br/"
+    },
+    {
+     "title": "Cuidadores de Idosos Especializados - Cuidado Integral - São Paulo",
+     "category": "Serviços de cuidados para idosos",
+     "rating": 5,
+     "votes": 22,
+     "url": "https://cuidadointegralsp.com.br/"
+    },
+    {
+     "title": "CuidBem Cuidadores de Pessoas SP - Idosos, Acompanhamento Hospitalar, Exames e Pós-Cirúrgicos",
+     "category": "Serviços de cuidados para idosos",
+     "rating": 5,
+     "votes": 58,
+     "url": "https://www.cuidbem.com.br/"
+    },
+    {
+     "title": "Cuidador 360 – Cuidadores de Idosos em São Paulo",
+     "category": "Serviços de cuidados para idosos",
+     "rating": 5,
+     "votes": 91,
+     "url": "http://www.cuidador360.com.br/"
+    },
+    {
+     "title": "Diali Cuidadores de Idosos na Bela Vista",
+     "category": "Serviços de cuidados para idosos",
+     "rating": 5,
+     "votes": 28,
+     "url": "http://www.diali.com.br/"
+    },
+    {
+     "title": "Connect Care Cuidadores de Idosos Ltda.",
+     "category": "Serviços de cuidados para idosos",
+     "rating": 5,
+     "votes": 17,
+     "url": "https://connectcarecuidadores.com.br/"
+    }
+   ]
+  },
+  "variants": [
+   "cuidar de idosos particular"
+  ]
  },
  {
   "keyword": "professor de ingles particular",
@@ -9219,7 +9446,8 @@
   "category": "2_saude_beleza",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
   "volume": 320,
   "cpc": 2.43,
@@ -9251,7 +9479,7 @@
    260
   ],
   "growth": 0.76,
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
   "group": "cuidadora",
   "components": {
    "demand": 0.31,
@@ -9261,7 +9489,7 @@
   },
   "score": 20.6,
   "pre_score": 41.2,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -9865,7 +10093,8 @@
   "category": "2_saude_beleza",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
   "volume": 70,
   "cpc": 4.17,
@@ -9897,7 +10126,7 @@
    70
   ],
   "growth": 0.68,
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
   "group": "cirurgica drenagem pos",
   "components": {
    "demand": 0.06,
@@ -9907,7 +10136,7 @@
   },
   "score": 20.1,
   "pre_score": 40.2,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -10490,6 +10719,112 @@
    ]
   },
   "variants": []
+ },
+ {
+  "keyword": "aulas de pilates perto de mim",
+  "category": "2_saude_beleza",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-19"
+  ],
+  "volume": 480,
+  "cpc": 1.11,
+  "competition_index": 91,
+  "monthly": [
+   260,
+   880,
+   720,
+   880,
+   590,
+   590,
+   480,
+   590,
+   590,
+   480,
+   590,
+   480,
+   390,
+   720,
+   590,
+   590,
+   590,
+   390,
+   390,
+   590,
+   720,
+   480,
+   480,
+   480
+  ],
+  "growth": 0.93,
+  "last_seen": "2026-12-19",
+  "group": "aula pilate",
+  "components": {
+   "demand": 0.38,
+   "value": 0.24,
+   "growth": 0.45,
+   "gap": 0.6
+  },
+  "score": 19.9,
+  "pre_score": 33.1,
+  "weeks_seen": 2,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-19",
+   "results": 20,
+   "strong": 2,
+   "avg_rating": 4.86,
+   "median_votes": 31,
+   "top": [
+    {
+     "title": "Essencial Pilates Jardins",
+     "category": "Estúdio de pilates",
+     "rating": 5,
+     "votes": 70,
+     "url": "https://essencialpilates.com.br/"
+    },
+    {
+     "title": "Essencial Pilates - Unidade 2",
+     "category": "Estúdio de pilates",
+     "rating": 4.9,
+     "votes": 59,
+     "url": "https://essencialpilates.com.br/"
+    },
+    {
+     "title": "Pilates Jardins - The Movement Academy",
+     "category": "Estúdio de pilates",
+     "rating": 4.9,
+     "votes": 56,
+     "url": "http://www.pilatesjardins.com.br/"
+    },
+    {
+     "title": "Studio de pilates no jardins | SIlvana Diniz",
+     "category": "Estúdio de pilates",
+     "rating": 4.9,
+     "votes": 12,
+     "url": null
+    },
+    {
+     "title": "FF Pilates Jardins",
+     "category": "Academia",
+     "rating": 5,
+     "votes": 26,
+     "url": null
+    },
+    {
+     "title": "STUDIO SENSE",
+     "category": "Estúdio de pilates",
+     "rating": 5,
+     "votes": 17,
+     "url": null
+    }
+   ]
+  },
+  "variants": [
+   "aula de pilates",
+   "aula pilates"
+  ]
  },
  {
   "keyword": "veterinario 24hs",
@@ -11441,7 +11776,8 @@
   "category": "2_saude_beleza",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
   "volume": 2900,
   "cpc": 1.15,
@@ -11473,7 +11809,7 @@
    2400
   ],
   "growth": 0.62,
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
   "group": "osteopata",
   "components": {
    "demand": 0.68,
@@ -11483,7 +11819,7 @@
   },
   "score": 19.1,
   "pre_score": 38.2,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -12608,7 +12944,8 @@
   "category": "2_saude_beleza",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
   "volume": 170,
   "cpc": 2.39,
@@ -12640,7 +12977,7 @@
    170
   ],
   "growth": 1.06,
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
   "group": "care fisioterapeuta home",
   "components": {
    "demand": 0.2,
@@ -12650,7 +12987,7 @@
   },
   "score": 17.9,
   "pre_score": 41.6,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -13963,7 +14300,8 @@
   "category": "2_saude_beleza",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
   "volume": 5400,
   "cpc": 0.86,
@@ -13995,7 +14333,7 @@
    4400
   ],
   "growth": 0.76,
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
   "group": "personal trainer",
   "components": {
    "demand": 0.78,
@@ -14005,7 +14343,7 @@
   },
   "score": 17.0,
   "pre_score": 39.6,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -14590,6 +14928,109 @@
    "assistência técnica para geladeira electrolux",
    "geladeira electrolux assistência técnica"
   ]
+ },
+ {
+  "keyword": "cuidador de idosos valores",
+  "category": "2_saude_beleza",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-19"
+  ],
+  "volume": 260,
+  "cpc": 1.56,
+  "competition_index": 80,
+  "monthly": [
+   320,
+   390,
+   390,
+   390,
+   320,
+   320,
+   320,
+   390,
+   390,
+   320,
+   320,
+   320,
+   260,
+   320,
+   260,
+   260,
+   260,
+   210,
+   260,
+   320,
+   260,
+   260,
+   260,
+   260
+  ],
+  "growth": 0.81,
+  "last_seen": "2026-12-19",
+  "group": "cuidador idoso valore",
+  "components": {
+   "demand": 0.28,
+   "value": 0.37,
+   "growth": 0.35,
+   "gap": 0.5
+  },
+  "score": 16.7,
+  "pre_score": 33.5,
+  "weeks_seen": 2,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-19",
+   "results": 20,
+   "strong": 3,
+   "avg_rating": 4.92,
+   "median_votes": 46,
+   "top": [
+    {
+     "title": "CuidBem Cuidadores de Pessoas SP - Idosos, Acompanhamento Hospitalar, Exames e Pós-Cirúrgicos",
+     "category": "Serviços de cuidados para idosos",
+     "rating": 5,
+     "votes": 58,
+     "url": "https://www.cuidbem.com.br/"
+    },
+    {
+     "title": "Cuidar com Amor | Cuidador de Idoso | São Paulo",
+     "category": "Serviços de cuidados para idosos",
+     "rating": 5,
+     "votes": 45,
+     "url": "http://ccasaude.com.br/"
+    },
+    {
+     "title": "Cuidare Vila Mariana",
+     "category": "Serviços de cuidados para idosos",
+     "rating": 4.8,
+     "votes": 102,
+     "url": "https://franquias.cuidarebr.com.br/sp/vila-mariana"
+    },
+    {
+     "title": "Cuidadores de Idosos Especializados - Cuidado Integral - São Paulo",
+     "category": "Serviços de cuidados para idosos",
+     "rating": 5,
+     "votes": 22,
+     "url": "https://cuidadointegralsp.com.br/"
+    },
+    {
+     "title": "Grupo SAID Cuidador de Idoso SP - Paraíso",
+     "category": "Serviços de cuidados para idosos",
+     "rating": 4.6,
+     "votes": 74,
+     "url": "http://www.saidsp.com/"
+    },
+    {
+     "title": "Duarte Sênior Care - Cuidadores de Idosos",
+     "category": "Serviços de cuidados para idosos",
+     "rating": 5,
+     "votes": 620,
+     "url": "https://www.duarteseniorcare.com.br/"
+    }
+   ]
+  },
+  "variants": []
  },
  {
   "keyword": "ingles particular",
@@ -16191,6 +16632,109 @@
    "dedetização perto de mim",
    "dedetização são paulo"
   ]
+ },
+ {
+  "keyword": "nutricionista gestacional",
+  "category": "2_saude_beleza",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-19"
+  ],
+  "volume": 70,
+  "cpc": 4.54,
+  "competition_index": 94,
+  "monthly": [
+   110,
+   170,
+   210,
+   170,
+   170,
+   170,
+   70,
+   90,
+   110,
+   90,
+   110,
+   90,
+   70,
+   90,
+   70,
+   90,
+   70,
+   70,
+   90,
+   90,
+   50,
+   50,
+   40,
+   50
+  ],
+  "growth": 0.48,
+  "last_seen": "2026-12-19",
+  "group": "gestacional nutricionista",
+  "components": {
+   "demand": 0.06,
+   "value": 0.78,
+   "growth": 0.0,
+   "gap": 0.43
+  },
+  "score": 16.0,
+  "pre_score": 37.2,
+  "weeks_seen": 2,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-19",
+   "results": 20,
+   "strong": 4,
+   "avg_rating": 5.0,
+   "median_votes": 42,
+   "top": [
+    {
+     "title": "Nutricionista de gestante, bebês e crianças Thalyta Machado",
+     "category": "Nutricionista",
+     "rating": 5,
+     "votes": 8,
+     "url": "https://nutrithalytamachado.com.br/"
+    },
+    {
+     "title": "Diana Grando - Nutricionista Gestacional e Materno Infantil",
+     "category": "Nutricionista",
+     "rating": 5,
+     "votes": 46,
+     "url": "https://www.dianagrandonutri.com.br/"
+    },
+    {
+     "title": "Dra. Juliane Hipólito",
+     "category": "Nutricionista",
+     "rating": 5,
+     "votes": 42,
+     "url": "https://nutrijulianehipolito.com.br/"
+    },
+    {
+     "title": "Bruna Burti - Nutricionista",
+     "category": "Nutricionista",
+     "rating": 5,
+     "votes": 76,
+     "url": "http://brunaburti.com.br/"
+    },
+    {
+     "title": "Agatha Lopes Nutricionista - Jejum Intermitente - Materno Infantil",
+     "category": "Nutricionista",
+     "rating": 5,
+     "votes": 151,
+     "url": null
+    },
+    {
+     "title": "Thais Fernandes Nutricionista Saúde da Mulher | Gestação | Doença Renal Crônica",
+     "category": "Nutricionista",
+     "rating": 5,
+     "votes": 22,
+     "url": "https://thaisfernandesnutri.com.br/"
+    }
+   ]
+  },
+  "variants": []
  },
  {
   "keyword": "escola ingles",
@@ -17999,7 +18543,8 @@
   "category": "2_saude_beleza",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
   "volume": 320,
   "cpc": 2.13,
@@ -18031,7 +18576,7 @@
    320
   ],
   "growth": 0.87,
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
   "group": "acompanhante idoso",
   "components": {
    "demand": 0.31,
@@ -18041,7 +18586,7 @@
   },
   "score": 15.1,
   "pre_score": 40.9,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -19686,7 +20231,8 @@
   "category": "2_saude_beleza",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
   "volume": 1600,
   "cpc": 1.75,
@@ -19718,7 +20264,7 @@
    1600
   ],
   "growth": 0.72,
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
   "group": "nutricional tabela",
   "components": {
    "demand": 0.58,
@@ -19728,7 +20274,7 @@
   },
   "score": 14.5,
   "pre_score": 43.9,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -20643,7 +21189,8 @@
   "category": "2_saude_beleza",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
   "volume": 880,
   "cpc": 1.47,
@@ -20675,7 +21222,7 @@
    880
   ],
   "growth": 0.96,
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
   "group": "linfatica",
   "components": {
    "demand": 0.48,
@@ -20685,7 +21232,7 @@
   },
   "score": 13.8,
   "pre_score": 41.9,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -22735,7 +23282,8 @@
   "category": "2_saude_beleza",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
   "volume": 2400,
   "cpc": 1.89,
@@ -22767,7 +23315,7 @@
    1900
   ],
   "growth": 0.82,
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
   "supply": {
    "checked": "2026-12-12",
    "results": 20,
@@ -22828,7 +23376,7 @@
   },
   "score": 13.4,
   "pre_score": 49.8,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "variants": [
    "massagem quick",
@@ -23987,7 +24535,8 @@
   "category": "2_saude_beleza",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
   "volume": 1600,
   "cpc": 1.92,
@@ -24019,7 +24568,7 @@
    1900
   ],
   "growth": 1.55,
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
   "group": "alaser depilacao",
   "supply": {
    "checked": "2026-12-12",
@@ -24080,7 +24629,7 @@
   },
   "score": 13.1,
   "pre_score": 57.0,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "variants": [
    "depilacao a laser sao paulo",
@@ -24092,6 +24641,109 @@
    "laser depilação",
    "laser para depilação"
   ]
+ },
+ {
+  "keyword": "nutricionista especialista em intestino",
+  "category": "2_saude_beleza",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-19"
+  ],
+  "volume": 50,
+  "cpc": 2.42,
+  "brand": false,
+  "competition_index": 97,
+  "monthly": [
+   20,
+   40,
+   30,
+   70,
+   40,
+   40,
+   50,
+   40,
+   70,
+   50,
+   50,
+   40,
+   20,
+   40,
+   70,
+   50,
+   50,
+   90,
+   20,
+   70,
+   70,
+   70,
+   40,
+   40
+  ],
+  "growth": 1.07,
+  "last_seen": "2026-12-19",
+  "group": "especialista intestino nutricionista",
+  "components": {
+   "demand": 0.0,
+   "value": 0.54,
+   "growth": 0.55,
+   "gap": 0.37
+  },
+  "score": 13.1,
+  "pre_score": 35.3,
+  "weeks_seen": 2,
+  "supply": {
+   "checked": "2026-12-19",
+   "results": 20,
+   "strong": 5,
+   "avg_rating": 4.97,
+   "median_votes": 51,
+   "top": [
+    {
+     "title": "Dra Leila Hashimoto Nutricionista Pinheiros |Saúde Intestinal, Microbiota, Intolerância Alimentar, Emagrecimento, Disbiose",
+     "category": "Nutricionista",
+     "rating": 4.9,
+     "votes": 70,
+     "url": "http://www.draleilahashimoto.com/"
+    },
+    {
+     "title": "Dr. Natan Strazzeri Moraes",
+     "category": "Nutricionista",
+     "rating": 5,
+     "votes": 100,
+     "url": "https://www.doctoralia.com.br/natan-strazzeri-moraes/nutricionista/sao-paulo?utm_source=google&utm_medium=gmb&utm_campaign=696378&utm_content=website"
+    },
+    {
+     "title": "Dra. Analia Barhouch, Nutricionista Ph.D - Obesidade e Emagrecimento",
+     "category": "Nutricionista",
+     "rating": 5,
+     "votes": 12,
+     "url": "http://analiabarhouch.com.br/"
+    },
+    {
+     "title": "Dr. Luís Guilhermo Nutricionista Esportivo | Funcional Integrativo",
+     "category": "Nutricionista",
+     "rating": 5,
+     "votes": 42,
+     "url": "https://luisguilhermo.com/"
+    },
+    {
+     "title": "Bruna Burti - Nutricionista",
+     "category": "Nutricionista",
+     "rating": 5,
+     "votes": 76,
+     "url": "http://brunaburti.com.br/"
+    },
+    {
+     "title": "Fernanda Lobo Nutricionista de endometriose",
+     "category": "Nutricionista",
+     "rating": 5,
+     "votes": 70,
+     "url": "http://www.fernandawlobo.com.br/"
+    }
+   ]
+  },
+  "variants": []
  },
  {
   "keyword": "dedetização de ratos",
@@ -24206,7 +24858,8 @@
   "category": "2_saude_beleza",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
   "volume": 22200,
   "cpc": 0.67,
@@ -24238,7 +24891,7 @@
    27100
   ],
   "growth": 1.41,
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
   "supply": {
    "checked": "2026-12-12",
    "results": 20,
@@ -24299,7 +24952,7 @@
   },
   "score": 13.0,
   "pre_score": 51.8,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "variants": [
    "barbearia",
@@ -24311,6 +24964,109 @@
    "barbearia sao paulo",
    "barbearia são paulo"
   ]
+ },
+ {
+  "keyword": "nutricionista clinico",
+  "category": "2_saude_beleza",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-19"
+  ],
+  "volume": 210,
+  "cpc": 1.66,
+  "competition_index": 17,
+  "monthly": [
+   110,
+   170,
+   260,
+   260,
+   210,
+   260,
+   260,
+   210,
+   260,
+   210,
+   210,
+   210,
+   170,
+   210,
+   210,
+   260,
+   210,
+   260,
+   170,
+   260,
+   170,
+   170,
+   210,
+   210
+  ],
+  "growth": 0.94,
+  "last_seen": "2026-12-19",
+  "group": "clinico nutricionista",
+  "components": {
+   "demand": 0.24,
+   "value": 0.39,
+   "growth": 0.46,
+   "gap": 0.37
+  },
+  "score": 13.0,
+  "pre_score": 35.2,
+  "weeks_seen": 2,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-19",
+   "results": 20,
+   "strong": 5,
+   "avg_rating": 4.97,
+   "median_votes": 59,
+   "top": [
+    {
+     "title": "Letícia Carolina | Nutricionista Avenida Paulista",
+     "category": "Nutricionista",
+     "rating": 5,
+     "votes": 116,
+     "url": "https://sites.google.com/view/leticiacarolinanutri/in%C3%ADcio"
+    },
+    {
+     "title": "Nutricionista Flávia Roque",
+     "category": "Nutricionista",
+     "rating": 5,
+     "votes": 23,
+     "url": "https://www.cennutricao.com.br/"
+    },
+    {
+     "title": "Bruna Burti - Nutricionista",
+     "category": "Nutricionista",
+     "rating": 5,
+     "votes": 76,
+     "url": "http://brunaburti.com.br/"
+    },
+    {
+     "title": "Dr. Natan Strazzeri Moraes",
+     "category": "Nutricionista",
+     "rating": 5,
+     "votes": 100,
+     "url": "https://www.doctoralia.com.br/natan-strazzeri-moraes/nutricionista/sao-paulo?utm_source=google&utm_medium=gmb&utm_campaign=696378&utm_content=website"
+    },
+    {
+     "title": "Jennifer Costa - Nutricionista Clínica e Esportiva",
+     "category": "Nutricionista",
+     "rating": 5,
+     "votes": 4,
+     "url": "https://www.instagram.com/nutri.jennifer_/?igsh=MXd2MXJydzR2OGQzcA==&utm_source=qr#"
+    },
+    {
+     "title": "Nutricionista GAB",
+     "category": "Nutricionista",
+     "rating": 5,
+     "votes": 141,
+     "url": "http://www.nutricionistagab.com.br/"
+    }
+   ]
+  },
+  "variants": []
  },
  {
   "keyword": "aula de piano",
@@ -25996,7 +26752,8 @@
   "category": "2_saude_beleza",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
   "volume": 2400,
   "cpc": 1.1,
@@ -26028,7 +26785,7 @@
    2900
   ],
   "growth": 0.89,
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
   "group": "drenagem linfatica",
   "supply": {
    "checked": "2026-12-12",
@@ -26089,13 +26846,119 @@
   },
   "score": 12.4,
   "pre_score": 41.5,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "variants": [
    "drenagem linfatica",
    "drenagem linfatica são paulo",
    "drenagem linfática",
    "drenagens linfaticas"
+  ]
+ },
+ {
+  "keyword": "acupuntura para enxaqueca",
+  "category": "2_saude_beleza",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-19"
+  ],
+  "volume": 110,
+  "cpc": 2.05,
+  "competition_index": 55,
+  "monthly": [
+   90,
+   110,
+   110,
+   110,
+   140,
+   170,
+   90,
+   110,
+   110,
+   110,
+   110,
+   140,
+   70,
+   90,
+   90,
+   170,
+   90,
+   110,
+   90,
+   90,
+   140,
+   110,
+   90,
+   110
+  ],
+  "growth": 0.86,
+  "last_seen": "2026-12-19",
+  "group": "acupuntura enxaqueca",
+  "components": {
+   "demand": 0.13,
+   "value": 0.47,
+   "growth": 0.39,
+   "gap": 0.37
+  },
+  "score": 12.4,
+  "pre_score": 33.5,
+  "weeks_seen": 2,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-19",
+   "results": 20,
+   "strong": 5,
+   "avg_rating": 4.85,
+   "median_votes": 58,
+   "top": [
+    {
+     "title": "Espaço Mais Bem-Estar - Massagem, Acupuntura e Quiropraxia",
+     "category": "Clínica de acupuntura",
+     "rating": 5,
+     "votes": 249,
+     "url": "http://www.maisbemestar.com.br/"
+    },
+    {
+     "title": "Dra. Andressa Tardim",
+     "category": "Clínica de Medicina Chinesa",
+     "rating": 5,
+     "votes": 89,
+     "url": "https://linkme.bio/andressatardim.acupuntura?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAdGRleAOP5WZleHRuA2FlbQIxMQBzcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAae1VsQOFcHoqG1fSJ8psEm-wJoYlrFbRJ15pj9NB4yJxk2q58UmD4y6tYhikg_aem_FGcFbd0yipz9CYJdrOUq3g"
+    },
+    {
+     "title": "Clínica Dr. Hong Jin Pai - Centro de Dor e Acupuntura",
+     "category": "Clínica de acupuntura",
+     "rating": 4.8,
+     "votes": 93,
+     "url": "https://www.hong.com.br/?utm_source=gbp&utm_medium=organic&utm_campaign=perfil"
+    },
+    {
+     "title": "clinica de Acupuntura e massagem—CHEN JIA ZHEN SUO",
+     "category": "Clínica de acupuntura",
+     "rating": 5,
+     "votes": 7,
+     "url": null
+    },
+    {
+     "title": "Clínica Alexandre Feldman",
+     "category": "Consultório médico",
+     "rating": 4.8,
+     "votes": 123,
+     "url": "https://www.enxaqueca.com.br/consultas/"
+    },
+    {
+     "title": "TAO Pinheiros Acupuntura Terapias Vibracionais",
+     "category": "Clínica de acupuntura",
+     "rating": 5,
+     "votes": 63,
+     "url": "http://taopinheiros.com.br/"
+    }
+   ]
+  },
+  "variants": [
+   "acupuntura e enxaqueca",
+   "acupuntura enxaqueca"
   ]
  },
  {
@@ -26732,7 +27595,8 @@
   "category": "2_saude_beleza",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
   "volume": 2400,
   "cpc": 0.76,
@@ -26764,7 +27628,7 @@
    2400
   ],
   "growth": 0.75,
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
   "group": "massagem tantra",
   "supply": {
    "checked": "2026-12-12",
@@ -26825,7 +27689,7 @@
   },
   "score": 12.1,
   "pre_score": 32.6,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "variants": [
    "massagem tantrica",
@@ -27686,6 +28550,111 @@
   "brand": false,
   "variants": [
    "preço descupinização"
+  ]
+ },
+ {
+  "keyword": "clinica de acupuntura",
+  "category": "2_saude_beleza",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-19"
+  ],
+  "volume": 170,
+  "cpc": 2.35,
+  "competition_index": 73,
+  "monthly": [
+   140,
+   320,
+   390,
+   320,
+   260,
+   260,
+   320,
+   210,
+   170,
+   260,
+   260,
+   170,
+   110,
+   260,
+   170,
+   170,
+   170,
+   260,
+   110,
+   140,
+   170,
+   140,
+   210,
+   140
+  ],
+  "growth": 0.71,
+  "last_seen": "2026-12-19",
+  "group": "acupuntura clinica",
+  "components": {
+   "demand": 0.2,
+   "value": 0.53,
+   "growth": 0.25,
+   "gap": 0.33
+  },
+  "score": 11.8,
+  "pre_score": 35.9,
+  "weeks_seen": 2,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-19",
+   "results": 20,
+   "strong": 6,
+   "avg_rating": 4.92,
+   "median_votes": 67,
+   "top": [
+    {
+     "title": "Clínica de Acupuntura Taichizen",
+     "category": "Clínica de acupuntura",
+     "rating": 5,
+     "votes": 104,
+     "url": "http://www.acupuntura-taichizen.com.br/"
+    },
+    {
+     "title": "Espaço Mais Bem-Estar - Massagem, Acupuntura e Quiropraxia",
+     "category": "Clínica de acupuntura",
+     "rating": 5,
+     "votes": 249,
+     "url": "http://www.maisbemestar.com.br/"
+    },
+    {
+     "title": "Clínica ComCiência - Acupuntura e Dermatologia",
+     "category": "Grupo médico",
+     "rating": 5,
+     "votes": 42,
+     "url": "http://www.clinicacomciencia.com.br/"
+    },
+    {
+     "title": "Vibe Terapias | Jardins - Clínica de Liberação Miofascial",
+     "category": "Massoterapeuta",
+     "rating": 4.5,
+     "votes": 214,
+     "url": "https://vibechat.vibeapi.com.br/api/v1/vibeads/click/lp_4ebf7566911d4ea182?vibe_source=src_cf01d2e90c6341ca954a71&utm_source=google&utm_medium=organic&utm_campaign=perfil_empresa&utm_content=website"
+    },
+    {
+     "title": "Awake Health",
+     "category": "Centro de bem-estar",
+     "rating": 4.7,
+     "votes": 125,
+     "url": "http://www.awakehealth.com.br/"
+    },
+    {
+     "title": "Clínica Dr. Hong Jin Pai - Centro de Dor e Acupuntura",
+     "category": "Clínica de acupuntura",
+     "rating": 4.8,
+     "votes": 93,
+     "url": "https://www.hong.com.br/?utm_source=gbp&utm_medium=organic&utm_campaign=perfil"
+    }
+   ]
+  },
+  "variants": [
+   "clínica de acupuntura perto de mim"
   ]
  },
  {
@@ -29080,6 +30049,214 @@
   ]
  },
  {
+  "keyword": "sistemas para salão de beleza",
+  "category": "2_saude_beleza",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-19"
+  ],
+  "volume": 90,
+  "cpc": 2.94,
+  "competition_index": 70,
+  "monthly": [
+   140,
+   320,
+   110,
+   210,
+   210,
+   90,
+   110,
+   170,
+   210,
+   90,
+   70,
+   90,
+   70,
+   90,
+   40,
+   70,
+   110,
+   170,
+   110,
+   140,
+   50,
+   40,
+   70,
+   50
+  ],
+  "growth": 0.64,
+  "last_seen": "2026-12-19",
+  "group": "beleza salao sistema",
+  "components": {
+   "demand": 0.1,
+   "value": 0.61,
+   "growth": 0.18,
+   "gap": 0.33
+  },
+  "score": 11.4,
+  "pre_score": 34.5,
+  "weeks_seen": 2,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-19",
+   "results": 16,
+   "strong": 6,
+   "avg_rating": 4.58,
+   "median_votes": 83,
+   "top": [
+    {
+     "title": "Saint Beauty Coworking De Beleza E Saúde",
+     "category": "Salão de Beleza",
+     "rating": 4.3,
+     "votes": 27,
+     "url": "http://www.saintbeauty.com.br/"
+    },
+    {
+     "title": "Instituto de Beleza S&A",
+     "category": "Salão de Beleza",
+     "rating": 4.8,
+     "votes": 11,
+     "url": null
+    },
+    {
+     "title": "Graces",
+     "category": "Empresa de Software",
+     "rating": 4.2,
+     "votes": 28,
+     "url": "http://www.graces.com.br/"
+    },
+    {
+     "title": "Salão Cassolari's",
+     "category": "Salão de Beleza",
+     "rating": 4.9,
+     "votes": 109,
+     "url": "http://www.cassolaris.com.br/"
+    },
+    {
+     "title": "Gendo",
+     "category": "Empresa de Software",
+     "rating": 4.8,
+     "votes": 1068,
+     "url": "https://www.gendo.com.br/"
+    },
+    {
+     "title": "Beleza Patronal",
+     "category": "Salão de Beleza",
+     "rating": 3.7,
+     "votes": 6,
+     "url": null
+    }
+   ]
+  },
+  "variants": []
+ },
+ {
+  "keyword": "sessão de acupuntura",
+  "category": "2_saude_beleza",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-19"
+  ],
+  "volume": 110,
+  "cpc": 2.17,
+  "competition_index": 59,
+  "monthly": [
+   70,
+   90,
+   110,
+   110,
+   110,
+   140,
+   90,
+   140,
+   140,
+   140,
+   140,
+   90,
+   90,
+   90,
+   110,
+   110,
+   110,
+   110,
+   110,
+   110,
+   110,
+   110,
+   110,
+   90
+  ],
+  "growth": 0.84,
+  "last_seen": "2026-12-19",
+  "group": "acupuntura sessao",
+  "components": {
+   "demand": 0.13,
+   "value": 0.5,
+   "growth": 0.37,
+   "gap": 0.33
+  },
+  "score": 11.4,
+  "pre_score": 34.5,
+  "weeks_seen": 2,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-19",
+   "results": 20,
+   "strong": 6,
+   "avg_rating": 4.86,
+   "median_votes": 68,
+   "top": [
+    {
+     "title": "Clínica de Acupuntura Taichizen",
+     "category": "Clínica de acupuntura",
+     "rating": 5,
+     "votes": 104,
+     "url": "http://www.acupuntura-taichizen.com.br/"
+    },
+    {
+     "title": "Awake Health",
+     "category": "Centro de bem-estar",
+     "rating": 4.7,
+     "votes": 125,
+     "url": "http://www.awakehealth.com.br/"
+    },
+    {
+     "title": "Ceata Centro de Estudos de Acupuntura Terapias Alternativas",
+     "category": "Escola de acupuntura",
+     "rating": 4.8,
+     "votes": 113,
+     "url": "http://ceata.com.br/"
+    },
+    {
+     "title": "Acupuntura Tratamentos",
+     "category": "Acupunturista",
+     "rating": 5,
+     "votes": 11,
+     "url": "https://www.acupuntura-tratamentos.com.br/"
+    },
+    {
+     "title": "Dra. Andressa Tardim",
+     "category": "Clínica de Medicina Chinesa",
+     "rating": 5,
+     "votes": 89,
+     "url": "https://linkme.bio/andressatardim.acupuntura?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAdGRleAOP5WZleHRuA2FlbQIxMQBzcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAae1VsQOFcHoqG1fSJ8psEm-wJoYlrFbRJ15pj9NB4yJxk2q58UmD4y6tYhikg_aem_FGcFbd0yipz9CYJdrOUq3g"
+    },
+    {
+     "title": "Vibe Terapias | Jardins - Clínica de Liberação Miofascial",
+     "category": "Massoterapeuta",
+     "rating": 4.5,
+     "votes": 214,
+     "url": "https://vibechat.vibeapi.com.br/api/v1/vibeads/click/lp_4ebf7566911d4ea182?vibe_source=src_cf01d2e90c6341ca954a71&utm_source=google&utm_medium=organic&utm_campaign=perfil_empresa&utm_content=website"
+    }
+   ]
+  },
+  "variants": [
+   "sessao de acupuntura"
+  ]
+ },
+ {
   "keyword": "alimentacao natural cachorros",
   "category": "4_pets",
   "first_seen": "2026-12-12",
@@ -30123,6 +31300,111 @@
    ]
   },
   "variants": []
+ },
+ {
+  "keyword": "nutricionista emagrecimento",
+  "category": "2_saude_beleza",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-19"
+  ],
+  "volume": 70,
+  "cpc": 2.28,
+  "brand": false,
+  "competition_index": 55,
+  "monthly": [
+   110,
+   110,
+   170,
+   210,
+   170,
+   90,
+   90,
+   110,
+   110,
+   70,
+   90,
+   70,
+   40,
+   170,
+   70,
+   110,
+   90,
+   50,
+   30,
+   50,
+   90,
+   40,
+   70,
+   90
+  ],
+  "growth": 0.87,
+  "last_seen": "2026-12-19",
+  "group": "emagrecimento nutricionista",
+  "components": {
+   "demand": 0.06,
+   "value": 0.52,
+   "growth": 0.4,
+   "gap": 0.33
+  },
+  "score": 11.1,
+  "pre_score": 33.5,
+  "weeks_seen": 2,
+  "supply": {
+   "checked": "2026-12-19",
+   "results": 20,
+   "strong": 6,
+   "avg_rating": 4.98,
+   "median_votes": 41,
+   "top": [
+    {
+     "title": "Dr Eduardo Machado",
+     "category": "Nutricionista",
+     "rating": 5,
+     "votes": 25,
+     "url": "https://dredumachadonutri.com.br/"
+    },
+    {
+     "title": "Bruna Burti - Nutricionista",
+     "category": "Nutricionista",
+     "rating": 5,
+     "votes": 76,
+     "url": "http://brunaburti.com.br/"
+    },
+    {
+     "title": "Caian Maroni | Esportivo-Emagrecimento",
+     "category": "Nutricionista",
+     "rating": 5,
+     "votes": 35,
+     "url": "http://caianmaroninutricionista.com.br/"
+    },
+    {
+     "title": "Dra Leila Hashimoto Nutricionista Pinheiros |Saúde Intestinal, Microbiota, Intolerância Alimentar, Emagrecimento, Disbiose",
+     "category": "Nutricionista",
+     "rating": 4.9,
+     "votes": 70,
+     "url": "http://www.draleilahashimoto.com/"
+    },
+    {
+     "title": "Vitor Oliveira - Nutricionista Clínico, Metabólismo e Emagrecimento",
+     "category": "Nutricionista",
+     "rating": 5,
+     "votes": 24,
+     "url": null
+    },
+    {
+     "title": "Letícia Carolina | Nutricionista Avenida Paulista",
+     "category": "Nutricionista",
+     "rating": 5,
+     "votes": 116,
+     "url": "https://sites.google.com/view/leticiacarolinanutri/in%C3%ADcio"
+    }
+   ]
+  },
+  "variants": [
+   "nutricionista para emagrecimento"
+  ]
  },
  {
   "keyword": "curso intensivo de ingles",
@@ -31291,7 +32573,8 @@
   "category": "2_saude_beleza",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
   "volume": 1000,
   "cpc": 3.1,
@@ -31323,7 +32606,7 @@
    1000
   ],
   "growth": 0.67,
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
   "group": "buco",
   "components": {
    "demand": 0.5,
@@ -31333,7 +32616,7 @@
   },
   "score": 10.5,
   "pre_score": 50.1,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -31383,6 +32666,109 @@
      "rating": 4.8,
      "votes": 405,
      "url": "https://jardins.maislaser.com.br/"
+    }
+   ]
+  },
+  "variants": []
+ },
+ {
+  "keyword": "consulta nutricionista",
+  "category": "2_saude_beleza",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-19"
+  ],
+  "volume": 210,
+  "cpc": 1.27,
+  "competition_index": 68,
+  "monthly": [
+   210,
+   390,
+   260,
+   320,
+   210,
+   210,
+   170,
+   210,
+   210,
+   210,
+   170,
+   170,
+   110,
+   260,
+   170,
+   210,
+   170,
+   170,
+   170,
+   170,
+   170,
+   210,
+   320,
+   170
+  ],
+  "growth": 1.27,
+  "last_seen": "2026-12-19",
+  "group": "consulta nutricionista",
+  "components": {
+   "demand": 0.24,
+   "value": 0.29,
+   "growth": 0.67,
+   "gap": 0.3
+  },
+  "score": 10.5,
+  "pre_score": 34.9,
+  "weeks_seen": 2,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-19",
+   "results": 20,
+   "strong": 7,
+   "avg_rating": 4.91,
+   "median_votes": 68,
+   "top": [
+    {
+     "title": "Clínica Seven",
+     "category": "Centro de saúde e beleza",
+     "rating": 4.7,
+     "votes": 1185,
+     "url": "http://www.clinicaseven.com.br/"
+    },
+    {
+     "title": "Nutricionista Paola Abreu",
+     "category": "Nutricionista",
+     "rating": 5,
+     "votes": 6,
+     "url": null
+    },
+    {
+     "title": "Dr Eduardo Machado",
+     "category": "Nutricionista",
+     "rating": 5,
+     "votes": 25,
+     "url": "https://dredumachadonutri.com.br/"
+    },
+    {
+     "title": "Nutricionista nos Jardins - Nathália D'Abruzzo",
+     "category": "Nutricionista",
+     "rating": 5,
+     "votes": 30,
+     "url": "https://www.instagram.com/nathalia.nutri/"
+    },
+    {
+     "title": "Carolina Moreno - Nutrição em Movimento",
+     "category": "Nutricionista",
+     "rating": 5,
+     "votes": 33,
+     "url": "https://bio.site/Carolmoreno"
+    },
+    {
+     "title": "ITS Nutrição & Vida Saudável",
+     "category": "Nutricionista",
+     "rating": 4.7,
+     "votes": 1541,
+     "url": "https://itsvidasaudavel.com.br/"
     }
    ]
   },
@@ -32238,7 +33624,8 @@
   "category": "2_saude_beleza",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
   "volume": 880,
   "cpc": 1.55,
@@ -32270,7 +33657,7 @@
    720
   ],
   "growth": 0.84,
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
   "group": "massagem miofascial",
   "components": {
    "demand": 0.48,
@@ -32280,7 +33667,7 @@
   },
   "score": 10.2,
   "pre_score": 40.9,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -32656,6 +34043,109 @@
    "assistência do iphone",
    "iphone assistencia"
   ]
+ },
+ {
+  "keyword": "light sheer",
+  "category": "2_saude_beleza",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-19"
+  ],
+  "volume": 110,
+  "cpc": 3.09,
+  "competition_index": 46,
+  "monthly": [
+   170,
+   210,
+   170,
+   210,
+   140,
+   480,
+   210,
+   170,
+   140,
+   110,
+   110,
+   140,
+   140,
+   170,
+   90,
+   140,
+   90,
+   90,
+   110,
+   110,
+   110,
+   70,
+   50,
+   70
+  ],
+  "growth": 0.53,
+  "last_seen": "2026-12-19",
+  "group": "light sheer",
+  "components": {
+   "demand": 0.13,
+   "value": 0.63,
+   "growth": 0.04,
+   "gap": 0.3
+  },
+  "score": 10.1,
+  "pre_score": 33.7,
+  "weeks_seen": 2,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-19",
+   "results": 20,
+   "strong": 7,
+   "avg_rating": 4.68,
+   "median_votes": 129,
+   "top": [
+    {
+     "title": "Lalla Laurente",
+     "category": "Serviço de depilação a laser",
+     "rating": 4.9,
+     "votes": 33,
+     "url": "https://lallalaurente.com.br/index.php"
+    },
+    {
+     "title": "Just Laser Aluguel de Lasers",
+     "category": "Fornecedor de equipamentos de laser",
+     "rating": 4.9,
+     "votes": 209,
+     "url": "https://justlaser.com.br/alugueldelasers"
+    },
+    {
+     "title": "Depilação a Laser - Dra. Maysa Cruz",
+     "category": "Serviço de depilação a laser",
+     "rating": 5,
+     "votes": 70,
+     "url": "https://dramaysacruz.netlify.app/"
+    },
+    {
+     "title": "Clinica Amitá Medical | Depilação a Laser Feminina, Masculina em Moema, Tratamento De Gordura Localizada, Flacidez, Celulite",
+     "category": "Clínica especializada",
+     "rating": 4.9,
+     "votes": 264,
+     "url": "https://www.amitamedical.com.br/"
+    },
+    {
+     "title": "Depillaser - Light Sheer Duet",
+     "category": "Serviço de depilação a laser",
+     "rating": 5,
+     "votes": 20,
+     "url": "https://www.instagram.com/depillaserbr/"
+    },
+    {
+     "title": "GiO Estética Avançada Bela Vista São Paulo",
+     "category": "Centro de saúde e beleza",
+     "rating": 4.5,
+     "votes": 177,
+     "url": "https://www.gioesteticaavancada.com.br/"
+    }
+   ]
+  },
+  "variants": []
  },
  {
   "keyword": "buffet festa de 15 anos",
@@ -34322,11 +35812,117 @@
   "variants": []
  },
  {
+  "keyword": "massagem relaxante",
+  "category": "2_saude_beleza",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-19"
+  ],
+  "volume": 5400,
+  "cpc": 0.62,
+  "competition_index": 71,
+  "monthly": [
+   6600,
+   6600,
+   6600,
+   6600,
+   6600,
+   6600,
+   5400,
+   5400,
+   5400,
+   6600,
+   5400,
+   5400,
+   5400,
+   5400,
+   4400,
+   6600,
+   5400,
+   5400,
+   4400,
+   5400,
+   5400,
+   5400,
+   4400,
+   4400
+  ],
+  "growth": 0.82,
+  "last_seen": "2026-12-19",
+  "group": "massagem relaxante",
+  "components": {
+   "demand": 0.78,
+   "value": 0.01,
+   "growth": 0.36,
+   "gap": 0.27
+  },
+  "score": 9.4,
+  "pre_score": 34.9,
+  "weeks_seen": 2,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-19",
+   "results": 20,
+   "strong": 8,
+   "avg_rating": 4.81,
+   "median_votes": 97,
+   "top": [
+    {
+     "title": "Mol spa",
+     "category": "Massagem erótica",
+     "rating": 4.4,
+     "votes": 37,
+     "url": "https://molspa.com.br/"
+    },
+    {
+     "title": "Elora & Dama Massagista",
+     "category": "Massagem erótica",
+     "rating": 5,
+     "votes": 6,
+     "url": null
+    },
+    {
+     "title": "Espaço Mais Bem-Estar - Massagem, Acupuntura e Quiropraxia",
+     "category": "Massoterapeuta",
+     "rating": 5,
+     "votes": 249,
+     "url": "http://www.maisbemestar.com.br/"
+    },
+    {
+     "title": "Hara Spa | Casa de Massagem Tântrica e Nuru | Jardins",
+     "category": "Massoterapeuta",
+     "rating": 4.9,
+     "votes": 96,
+     "url": "https://spahara.com.br/"
+    },
+    {
+     "title": "Indra Spa | Casa de Massagem Tântrica e Nuru",
+     "category": "Massoterapeuta",
+     "rating": 4.9,
+     "votes": 201,
+     "url": "https://indraspa.com.br/"
+    },
+    {
+     "title": "Buddha Spa Jardim Europa",
+     "category": "Spa",
+     "rating": 4.8,
+     "votes": 352,
+     "url": "https://buddhaspa.com.br/vendas/jardim-europa/"
+    }
+   ]
+  },
+  "variants": [
+   "massagem relaxante sao paulo"
+  ]
+ },
+ {
   "keyword": "nutricionista esportivo",
   "category": "2_saude_beleza",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
   "volume": 1300,
   "cpc": 1.81,
@@ -34358,7 +35954,7 @@
    880
   ],
   "growth": 0.6,
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
   "group": "desportiva nutricionista",
   "components": {
    "demand": 0.54,
@@ -34368,7 +35964,7 @@
   },
   "score": 9.4,
   "pre_score": 40.9,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -34653,6 +36249,109 @@
    "espaço para eventos sao paulo",
    "espaço para eventos são paulo"
   ]
+ },
+ {
+  "keyword": "pilates é bom para emagrecer",
+  "category": "2_saude_beleza",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-19"
+  ],
+  "volume": 50,
+  "cpc": 2.72,
+  "brand": false,
+  "competition_index": 10,
+  "monthly": [
+   20,
+   40,
+   40,
+   30,
+   20,
+   30,
+   30,
+   30,
+   40,
+   40,
+   40,
+   30,
+   20,
+   70,
+   50,
+   70,
+   50,
+   40,
+   40,
+   50,
+   50,
+   40,
+   50,
+   30
+  ],
+  "growth": 1.09,
+  "last_seen": "2026-12-19",
+  "group": "bom emagrecer pilate",
+  "components": {
+   "demand": 0.0,
+   "value": 0.58,
+   "growth": 0.56,
+   "gap": 0.25
+  },
+  "score": 9.3,
+  "pre_score": 37.3,
+  "weeks_seen": 2,
+  "supply": {
+   "checked": "2026-12-19",
+   "results": 20,
+   "strong": 9,
+   "avg_rating": 4.63,
+   "median_votes": 158,
+   "top": [
+    {
+     "title": "FF Pilates Jardins",
+     "category": "Academia",
+     "rating": 5,
+     "votes": 26,
+     "url": null
+    },
+    {
+     "title": "Vidya Studio - Jardins",
+     "category": "Academia",
+     "rating": 4.6,
+     "votes": 127,
+     "url": "https://vidyastudio.com.br/unidade-jardins?utm_source=google&utm_medium=maps&utm_campaign=mirumSSPCJRD1-V"
+    },
+    {
+     "title": "Omega4 Paraíso - Pilates, Estética, Massagem, Acupuntura e Podologia",
+     "category": "Estúdio de pilates",
+     "rating": 4.6,
+     "votes": 100,
+     "url": "https://www.omega4.com.br/"
+    },
+    {
+     "title": "Go Now Cerqueira Cesar",
+     "category": "Academia",
+     "rating": 4.8,
+     "votes": 115,
+     "url": "http://www.gonowstudio.com.br/"
+    },
+    {
+     "title": "Studio Eko",
+     "category": "Estúdio de pilates",
+     "rating": 5,
+     "votes": 154,
+     "url": "https://studioeko.com.br/"
+    },
+    {
+     "title": "Bodytech - Jardins",
+     "category": "Academia",
+     "rating": 4.4,
+     "votes": 362,
+     "url": "http://www.bodytech.com.br/jardins--consolacao?utm_source=googlebuiss&utm_campaign=Jardins+Consolacao"
+    }
+   ]
+  },
+  "variants": []
  },
  {
   "keyword": "italinea planejados",
@@ -35807,6 +37506,109 @@
   "variants": []
  },
  {
+  "keyword": "laser light sheer",
+  "category": "2_saude_beleza",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-19"
+  ],
+  "volume": 210,
+  "cpc": 1.63,
+  "competition_index": 82,
+  "monthly": [
+   140,
+   260,
+   140,
+   210,
+   170,
+   720,
+   390,
+   210,
+   260,
+   170,
+   170,
+   210,
+   170,
+   260,
+   170,
+   260,
+   140,
+   170,
+   260,
+   390,
+   390,
+   140,
+   210,
+   170
+  ],
+  "growth": 0.95,
+  "last_seen": "2026-12-19",
+  "group": "laser light sheer",
+  "components": {
+   "demand": 0.24,
+   "value": 0.39,
+   "growth": 0.46,
+   "gap": 0.25
+  },
+  "score": 8.8,
+  "pre_score": 35.2,
+  "weeks_seen": 2,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-19",
+   "results": 20,
+   "strong": 9,
+   "avg_rating": 4.65,
+   "median_votes": 176,
+   "top": [
+    {
+     "title": "Depilação a Laser - Dra. Maysa Cruz",
+     "category": "Serviço de depilação a laser",
+     "rating": 5,
+     "votes": 70,
+     "url": "https://dramaysacruz.netlify.app/"
+    },
+    {
+     "title": "Just Laser Aluguel de Lasers",
+     "category": "Serviço de depilação a laser",
+     "rating": 4.9,
+     "votes": 209,
+     "url": "https://justlaser.com.br/alugueldelasers"
+    },
+    {
+     "title": "Depila Laser | Depilação a Laser em Brooklin",
+     "category": "Serviço de depilação a laser",
+     "rating": 4.8,
+     "votes": 270,
+     "url": "https://depilalaser.com.br/"
+    },
+    {
+     "title": "Lalla Laurente",
+     "category": "Serviço de depilação a laser",
+     "rating": 4.9,
+     "votes": 33,
+     "url": "https://lallalaurente.com.br/index.php"
+    },
+    {
+     "title": "Depillaser - Light Sheer Duet",
+     "category": "Serviço de depilação a laser",
+     "rating": 5,
+     "votes": 20,
+     "url": "https://www.instagram.com/depillaserbr/"
+    },
+    {
+     "title": "Espaço Karina Laser",
+     "category": "Serviço de depilação a laser",
+     "rating": 4.9,
+     "votes": 267,
+     "url": "https://espacokarinalaser.com.br/"
+    }
+   ]
+  },
+  "variants": []
+ },
+ {
   "keyword": "loja ortobom perto de mim",
   "category": "6_bens_reparos",
   "first_seen": "2026-12-12",
@@ -36235,7 +38037,8 @@
   "category": "2_saude_beleza",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
   "volume": 3600,
   "cpc": 0.69,
@@ -36267,7 +38070,7 @@
    3600
   ],
   "growth": 0.7,
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
   "group": "massagem",
   "supply": {
    "checked": "2026-12-12",
@@ -36328,7 +38131,7 @@
   },
   "score": 8.6,
   "pre_score": 31.9,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "variants": [
    "massagem",
@@ -36344,6 +38147,112 @@
    "massagistas",
    "massagistas em sao paulo",
    "massagistas sao paulo"
+  ]
+ },
+ {
+  "keyword": "massagem barriga",
+  "category": "2_saude_beleza",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-19"
+  ],
+  "volume": 90,
+  "cpc": 2.22,
+  "competition_index": 49,
+  "monthly": [
+   170,
+   170,
+   140,
+   140,
+   110,
+   90,
+   90,
+   110,
+   90,
+   110,
+   90,
+   110,
+   110,
+   110,
+   70,
+   110,
+   110,
+   70,
+   50,
+   70,
+   70,
+   90,
+   90,
+   90
+  ],
+  "growth": 0.87,
+  "last_seen": "2026-12-19",
+  "group": "barriga massagem",
+  "components": {
+   "demand": 0.1,
+   "value": 0.51,
+   "growth": 0.4,
+   "gap": 0.25
+  },
+  "score": 8.6,
+  "pre_score": 34.5,
+  "weeks_seen": 2,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-19",
+   "results": 20,
+   "strong": 9,
+   "avg_rating": 4.76,
+   "median_votes": 117,
+   "top": [
+    {
+     "title": "Mol spa",
+     "category": "Massagem erótica",
+     "rating": 4.4,
+     "votes": 37,
+     "url": "https://molspa.com.br/"
+    },
+    {
+     "title": "Clinica de Massoterapia Rai Day | Jardins | SP",
+     "category": "Massoterapeuta",
+     "rating": 4.9,
+     "votes": 155,
+     "url": "https://www.massagemjardins24hs.com.br/"
+    },
+    {
+     "title": "Massoterapia humanizada, massage.",
+     "category": "Massoterapeuta",
+     "rating": 5,
+     "votes": 12,
+     "url": "http://www.massagistasp.com.br/"
+    },
+    {
+     "title": "Champi Massoterapia",
+     "category": "Spa",
+     "rating": 4.9,
+     "votes": 235,
+     "url": "https://champi.com.br/"
+    },
+    {
+     "title": "Champi Massoterapia",
+     "category": "Massoterapeuta",
+     "rating": 4.9,
+     "votes": 209,
+     "url": "https://champi.com.br/"
+    },
+    {
+     "title": "Curae",
+     "category": "Massoterapeuta",
+     "rating": 4.9,
+     "votes": 147,
+     "url": "http://www.curae.com.br/"
+    }
+   ]
+  },
+  "variants": [
+   "massagem na barriga",
+   "massagem para barriga"
   ]
  },
  {
@@ -36667,7 +38576,8 @@
   "category": "2_saude_beleza",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
   "volume": 170,
   "cpc": 2.88,
@@ -36699,7 +38609,7 @@
    170
   ],
   "growth": 0.93,
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
   "group": "depilacao perianal",
   "components": {
    "demand": 0.2,
@@ -36709,7 +38619,7 @@
   },
   "score": 8.3,
   "pre_score": 43.5,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -38741,6 +40651,112 @@
   "variants": []
  },
  {
+  "keyword": "micropigmentação labial",
+  "category": "2_saude_beleza",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-19"
+  ],
+  "volume": 1900,
+  "cpc": 0.73,
+  "competition_index": 57,
+  "monthly": [
+   2400,
+   2400,
+   2400,
+   2400,
+   2400,
+   2400,
+   1900,
+   2400,
+   1900,
+   1900,
+   1900,
+   1900,
+   1600,
+   1600,
+   1300,
+   1900,
+   1900,
+   1900,
+   1900,
+   1900,
+   1900,
+   1900,
+   1900,
+   1900
+  ],
+  "growth": 1.0,
+  "last_seen": "2026-12-19",
+  "group": "labial micro pigmentacao",
+  "components": {
+   "demand": 0.61,
+   "value": 0.08,
+   "growth": 0.5,
+   "gap": 0.21
+  },
+  "score": 7.3,
+  "pre_score": 35.0,
+  "weeks_seen": 2,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-19",
+   "results": 20,
+   "strong": 11,
+   "avg_rating": 4.92,
+   "median_votes": 129,
+   "top": [
+    {
+     "title": "Lu Make Up São Paulo | A melhor Micropigmentação do Brasil",
+     "category": "Centro de saúde e beleza",
+     "rating": 4.5,
+     "votes": 390,
+     "url": "https://www.lumakeup.com.br/"
+    },
+    {
+     "title": "Clínica de Estética Beauty Glow",
+     "category": "Centro de saúde e beleza",
+     "rating": 4.9,
+     "votes": 102,
+     "url": "https://beautyglow.com.br/"
+    },
+    {
+     "title": "Polly Albuquerque Academy",
+     "category": "Centro de saúde e beleza",
+     "rating": 4.9,
+     "votes": 163,
+     "url": null
+    },
+    {
+     "title": "Loveena Maison",
+     "category": "Centro de saúde e beleza",
+     "rating": 4.9,
+     "votes": 909,
+     "url": "https://www.instagram.com/loveenamaison/"
+    },
+    {
+     "title": "Michael Ribeiro | Casa Conceito",
+     "category": "Salão de Beleza",
+     "rating": 4.9,
+     "votes": 264,
+     "url": "https://michaelribeiro.zyonlab.dev.br/"
+    },
+    {
+     "title": "Sobrancelha Desenhada",
+     "category": "Salão de sobrancelhas",
+     "rating": 4.8,
+     "votes": 355,
+     "url": "https://sobrancelhadesenhada.com.br/?utm_medium=organic&utm_source=google&utm_campaign=gmn&utm_content=link_site"
+    }
+   ]
+  },
+  "variants": [
+   "micro pigmentação labial",
+   "micropigmentação lábial"
+  ]
+ },
+ {
   "keyword": "funileiro automotivo",
   "category": "7_auto_servicos",
   "first_seen": "2026-12-12",
@@ -39683,6 +41699,112 @@
   ]
  },
  {
+  "keyword": "barbearia mais próxima de mim",
+  "category": "2_saude_beleza",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-19"
+  ],
+  "volume": 390,
+  "cpc": 0.85,
+  "competition_index": 74,
+  "monthly": [
+   260,
+   320,
+   320,
+   390,
+   320,
+   260,
+   210,
+   320,
+   260,
+   320,
+   260,
+   260,
+   320,
+   320,
+   320,
+   320,
+   320,
+   390,
+   320,
+   480,
+   390,
+   390,
+   480,
+   480
+  ],
+  "growth": 1.61,
+  "last_seen": "2026-12-19",
+  "group": "barbearia mai",
+  "components": {
+   "demand": 0.34,
+   "value": 0.13,
+   "growth": 0.84,
+   "gap": 0.2
+  },
+  "score": 6.9,
+  "pre_score": 34.6,
+  "weeks_seen": 2,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-19",
+   "results": 20,
+   "strong": 12,
+   "avg_rating": 4.85,
+   "median_votes": 137,
+   "top": [
+    {
+     "title": "Barbearia Carvão",
+     "category": "Barbearia",
+     "rating": 5,
+     "votes": 287,
+     "url": "https://barbeariacarvao.com.br/"
+    },
+    {
+     "title": "Ebert Barbeiro da Casa Conceito ( Jardins e Oscar Freire )",
+     "category": "Barbearia",
+     "rating": 5,
+     "votes": 113,
+     "url": null
+    },
+    {
+     "title": "Local 011 Barbearia",
+     "category": "Barbearia",
+     "rating": 5,
+     "votes": 137,
+     "url": "https://wa.me/5511991057794?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Local%20011."
+    },
+    {
+     "title": "Feel King Barbearia e Visagismo - Jardins",
+     "category": "Barbearia",
+     "rating": 4.9,
+     "votes": 138,
+     "url": "https://feelkingbarbearia.com.br/"
+    },
+    {
+     "title": "Bler",
+     "category": "Salão de Beleza",
+     "rating": 5,
+     "votes": 61,
+     "url": "https://bleroficial.com.br/"
+    },
+    {
+     "title": "Tiago Sputza | visagista",
+     "category": "Salão de Beleza",
+     "rating": 5,
+     "votes": 25,
+     "url": "https://instagram.com/tiagosputza?igshid=YmMyMTA2M2Y="
+    }
+   ]
+  },
+  "variants": [
+   "barbearia mais proxima",
+   "barbearia mais próxima"
+  ]
+ },
+ {
   "keyword": "festa infantil",
   "category": "3_educacao_criancas",
   "first_seen": "2026-12-12",
@@ -40000,6 +42122,109 @@
    "chaveiro a domicilio perto de mim",
    "chaveiro a domicílio"
   ]
+ },
+ {
+  "keyword": "massagem para torcicolo",
+  "category": "2_saude_beleza",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-19"
+  ],
+  "volume": 70,
+  "cpc": 2.45,
+  "brand": false,
+  "competition_index": 88,
+  "monthly": [
+   90,
+   110,
+   90,
+   90,
+   70,
+   110,
+   70,
+   90,
+   70,
+   70,
+   70,
+   90,
+   70,
+   90,
+   90,
+   70,
+   50,
+   50,
+   70,
+   50,
+   70,
+   70,
+   40,
+   70
+  ],
+  "growth": 0.78,
+  "last_seen": "2026-12-19",
+  "group": "massagem torcicolo",
+  "components": {
+   "demand": 0.06,
+   "value": 0.54,
+   "growth": 0.32,
+   "gap": 0.2
+  },
+  "score": 6.6,
+  "pre_score": 32.8,
+  "weeks_seen": 2,
+  "supply": {
+   "checked": "2026-12-19",
+   "results": 20,
+   "strong": 12,
+   "avg_rating": 4.96,
+   "median_votes": 118,
+   "top": [
+    {
+     "title": "Espaço Mais Bem-Estar - Massagem, Acupuntura e Quiropraxia",
+     "category": "Massoterapeuta",
+     "rating": 5,
+     "votes": 249,
+     "url": "http://www.maisbemestar.com.br/"
+    },
+    {
+     "title": "Clinica de Massoterapia Rai Day | Jardins | SP",
+     "category": "Massoterapeuta",
+     "rating": 4.9,
+     "votes": 155,
+     "url": "https://www.massagemjardins24hs.com.br/"
+    },
+    {
+     "title": "Espaço Shiatsu Itaim Bibi",
+     "category": "Massoterapeuta",
+     "rating": 5,
+     "votes": 36,
+     "url": null
+    },
+    {
+     "title": "Jing Shi Massagens - Av. Paulista",
+     "category": "Massoterapeuta",
+     "rating": 4.9,
+     "votes": 98,
+     "url": "http://jingshi.com.br/"
+    },
+    {
+     "title": "Vitória Freitas",
+     "category": "Massoterapeuta",
+     "rating": 5,
+     "votes": 73,
+     "url": null
+    },
+    {
+     "title": "GAIJIN Massoterapia e Quiropraxia Terapias Integrativas - UNIDADE JARDIM PAULISTA",
+     "category": "Massoterapeuta",
+     "rating": 5,
+     "votes": 125,
+     "url": null
+    }
+   ]
+  },
+  "variants": []
  },
  {
   "keyword": "melhores colchoes",
@@ -40324,6 +42549,112 @@
    "colchao casal",
    "colchões casal",
    "colchões de casal"
+  ]
+ },
+ {
+  "keyword": "clinica de depilação a laser",
+  "category": "2_saude_beleza",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-19"
+  ],
+  "volume": 140,
+  "cpc": 1.61,
+  "competition_index": 94,
+  "monthly": [
+   170,
+   210,
+   260,
+   210,
+   210,
+   170,
+   90,
+   110,
+   170,
+   140,
+   110,
+   140,
+   170,
+   210,
+   140,
+   170,
+   170,
+   110,
+   110,
+   170,
+   170,
+   110,
+   140,
+   140
+  ],
+  "growth": 1.0,
+  "last_seen": "2026-12-19",
+  "group": "clinica depilacao laser",
+  "components": {
+   "demand": 0.17,
+   "value": 0.38,
+   "growth": 0.5,
+   "gap": 0.19
+  },
+  "score": 6.3,
+  "pre_score": 33.1,
+  "weeks_seen": 2,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-19",
+   "results": 20,
+   "strong": 13,
+   "avg_rating": 4.7,
+   "median_votes": 160,
+   "top": [
+    {
+     "title": "Deep Laser | Clínica de Estética, Remoção de Tatuagem e Depilação a Laser",
+     "category": "Serviço de depilação a laser",
+     "rating": 4.6,
+     "votes": 89,
+     "url": "http://www.deeplasersp.com/"
+    },
+    {
+     "title": "Depila Laser | Depilação a Laser em Jardins",
+     "category": "Serviço de depilação a laser",
+     "rating": 4.9,
+     "votes": 188,
+     "url": "https://depilalaser.com.br/"
+    },
+    {
+     "title": "Maislaser Jardins - Depilação a laser",
+     "category": "Serviço de depilação a laser",
+     "rating": 4.8,
+     "votes": 405,
+     "url": "https://jardins.maislaser.com.br/"
+    },
+    {
+     "title": "Não+Pelo Itaim Bibi • Clínica de Depilação a Laser no Itaim Bibi",
+     "category": "Serviço de depilação a laser",
+     "rating": 4.9,
+     "votes": 226,
+     "url": "https://naomaispeloitaim.com.br/?utm_source=google&utm_medium=perfil-empresa"
+    },
+    {
+     "title": "Fiolaser SPA Lorena",
+     "category": "Serviço de depilação a laser",
+     "rating": 4.4,
+     "votes": 13,
+     "url": "https://www.fiolaser.com.br/"
+    },
+    {
+     "title": "Maislaser by Ana Hickmann SP Vila Mariana - Depilação a Laser",
+     "category": "Serviço de depilação a laser",
+     "rating": 4.8,
+     "votes": 464,
+     "url": "https://maislaserspvilamariana.com.br/"
+    }
+   ]
+  },
+  "variants": [
+   "clinica depilação a laser",
+   "clinicas de depilação a laser"
   ]
  },
  {
@@ -41272,7 +43603,8 @@
   "category": "2_saude_beleza",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-19"
   ],
   "volume": 390,
   "cpc": 0.73,
@@ -41304,7 +43636,7 @@
    480
   ],
   "growth": 0.78,
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
   "group": "barbeiro",
   "supply": {
    "checked": "2026-12-12",
@@ -41365,7 +43697,7 @@
   },
   "score": 5.5,
   "pre_score": 21.9,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "variants": [
    "barbeiro perto de mim"
