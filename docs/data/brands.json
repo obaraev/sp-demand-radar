@@ -147,6 +147,20 @@
   "growth": 1.7
  },
  {
+  "keyword": "buffet infantil comics",
+  "category": "3_educacao_criancas",
+  "volume": 1000,
+  "cpc": 0.69,
+  "growth": 0.91
+ },
+ {
+  "keyword": "comics buffet infantil",
+  "category": "3_educacao_criancas",
+  "volume": 1000,
+  "cpc": 0.69,
+  "growth": 0.91
+ },
+ {
   "keyword": "amare hospital veterinário 24 horas",
   "category": "4_pets",
   "volume": 1000,
@@ -273,6 +287,13 @@
   "growth": 1.07
  },
  {
+  "keyword": "pais das maravilhas buffet",
+  "category": "3_educacao_criancas",
+  "volume": 390,
+  "cpc": 1.21,
+  "growth": 0.74
+ },
+ {
   "keyword": "central pet panamby centro veterinário 24 horas",
   "category": "4_pets",
   "volume": 390,
@@ -292,6 +313,13 @@
   "volume": 320,
   "cpc": 1.74,
   "growth": 1.43
+ },
+ {
+  "keyword": "alakazam buffet infantil",
+  "category": "3_educacao_criancas",
+  "volume": 320,
+  "cpc": 0.8,
+  "growth": 1.26
  },
  {
   "keyword": "showa natacao",
@@ -427,6 +455,13 @@
   "growth": 1.02
  },
  {
+  "keyword": "digdô digdô buffet infantil",
+  "category": "3_educacao_criancas",
+  "volume": 210,
+  "cpc": 0.95,
+  "growth": 1.31
+ },
+ {
   "keyword": "cart blindagens",
   "category": "7_auto_servicos",
   "volume": 210,
@@ -502,6 +537,13 @@
   "volume": 140,
   "cpc": 2.42,
   "growth": 0.92
+ },
+ {
+  "keyword": "berçário e educação infantil progresso",
+  "category": "3_educacao_criancas",
+  "volume": 140,
+  "cpc": 0.74,
+  "growth": 2.26
  },
  {
   "keyword": "bicho mania pet shop",

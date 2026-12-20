@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-19T15:02Z",
+ "updated": "2026-12-20T15:18Z",
  "mock": false,
- "category_today": "2_saude_beleza",
+ "category_today": "3_educacao_criancas",
  "status": "ok",
  "keywords_tracked": 3688,
- "supply_checked": 1453,
- "spend_month": 3.31,
+ "supply_checked": 1539,
+ "spend_month": 3.46,
  "budget_month": 15,
  "spend_by_month": {
-  "2026-12": 3.306
+  "2026-12": 3.456
  },
  "categories": [
   "1_casa_reforma",
@@ -172,6 +172,18 @@
     "2_saude_beleza: 12092 suggestions, 400 kept after filters, 8 unadvertised",
     "supply check failed for 'depilacao mento': Task error 40102: No Search Results.",
     "2_saude_beleza: supply checks done: 29"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "category": "3_educacao_criancas",
+   "status": "ok",
+   "cost": 0.15,
+   "log": [
+    "run 2026-12-20T15:17:48Z",
+    "3_educacao_criancas: 7527 suggestions, 400 kept after filters, 0 unadvertised",
+    "supply check failed for 'recreação infantil para festas': Task error 40102: No Search Results.",
+    "3_educacao_criancas: supply checks done: 29"
    ]
   }
  ]
