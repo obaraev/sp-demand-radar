@@ -2695,7 +2695,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 480,
   "cpc": 3.2,
@@ -2727,7 +2728,7 @@
    720
   ],
   "growth": 1.24,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "supply": {
    "checked": "2026-12-12",
    "results": 20,
@@ -2788,7 +2789,7 @@
   },
   "score": 33.4,
   "pre_score": 55.8,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "variants": [
    "vet em domicílio",
@@ -3633,7 +3634,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 390,
   "cpc": 0.66,
@@ -3665,7 +3667,7 @@
    590
   ],
   "growth": 1.72,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "group": "hotel pet",
   "components": {
    "demand": 0.34,
@@ -3675,7 +3677,7 @@
   },
   "score": 31.5,
   "pre_score": 31.5,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -5950,7 +5952,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 480,
   "cpc": 1.27,
@@ -5982,7 +5985,7 @@
    390
   ],
   "growth": 1.79,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "supply": {
    "checked": "2026-12-12",
    "results": 20,
@@ -6043,7 +6046,7 @@
   },
   "score": 26.8,
   "pre_score": 44.8,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "variants": [
    "adestrador"
@@ -6480,7 +6483,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 140,
   "cpc": 0.62,
@@ -6512,7 +6516,7 @@
    110
   ],
   "growth": 2.05,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "group": "castrado fresh gato meat",
   "components": {
    "demand": 0.17,
@@ -6522,7 +6526,7 @@
   },
   "score": 26.4,
   "pre_score": 26.4,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-13",
@@ -7104,7 +7108,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 140,
   "cpc": 2.26,
@@ -7136,7 +7141,7 @@
    110
   ],
   "growth": 1.22,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "group": "atendimento domiciliar veterinario",
   "components": {
    "demand": 0.17,
@@ -7146,7 +7151,7 @@
   },
   "score": 25.0,
   "pre_score": 41.7,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -7537,7 +7542,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 70,
   "cpc": 1.79,
@@ -7569,7 +7575,7 @@
    110
   ],
   "growth": 1.93,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "group": "24h pronto socorro veterinario",
   "components": {
    "demand": 0.06,
@@ -7579,7 +7585,7 @@
   },
   "score": 24.2,
   "pre_score": 40.4,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -8163,7 +8169,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 260,
   "cpc": 1.02,
@@ -8195,7 +8202,7 @@
    320
   ],
   "growth": 2.51,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "group": "adestrador cae",
   "supply": {
    "checked": "2026-12-12",
@@ -8256,7 +8263,7 @@
   },
   "score": 23.3,
   "pre_score": 38.8,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "variants": [
    "adestrador de caes",
@@ -8379,7 +8386,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 1000,
   "cpc": 1.69,
@@ -8411,7 +8419,7 @@
    880
   ],
   "growth": 1.04,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "supply": {
    "checked": "2026-12-12",
    "results": 20,
@@ -8472,7 +8480,7 @@
   },
   "score": 23.0,
   "pre_score": 46.1,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "variants": [
    "hospitais veterinarios 24 horas",
@@ -11258,7 +11266,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 110,
   "cpc": 8.74,
@@ -11290,7 +11299,7 @@
    110
   ],
   "growth": 0.69,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "supply": {
    "checked": "2026-12-12",
    "results": 20,
@@ -11351,7 +11360,7 @@
   },
   "score": 20.0,
   "pre_score": 54.1,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "variants": [
    "tosa de shih tzu",
@@ -11684,7 +11693,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 1600,
   "cpc": 1.47,
@@ -11716,7 +11726,7 @@
    1600
   ],
   "growth": 1.67,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "supply": {
    "checked": "2026-12-12",
    "results": 20,
@@ -11777,7 +11787,7 @@
   },
   "score": 19.8,
   "pre_score": 53.4,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "variants": [
    "veterinario 24h perto de mim",
@@ -12416,7 +12426,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 170,
   "cpc": 1.64,
@@ -12448,7 +12459,7 @@
    170
   ],
   "growth": 1.32,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "group": "24 clinica hora vet",
   "components": {
    "demand": 0.2,
@@ -12458,7 +12469,7 @@
   },
   "score": 19.3,
   "pre_score": 38.5,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -13044,7 +13055,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 390,
   "cpc": 1.99,
@@ -13076,7 +13088,7 @@
    390
   ],
   "growth": 1.08,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "supply": {
    "checked": "2026-12-12",
    "results": 20,
@@ -13137,7 +13149,7 @@
   },
   "score": 18.8,
   "pre_score": 43.8,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "variants": [
    "clinica 24h veterinaria",
@@ -13905,7 +13917,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 390,
   "cpc": 1.34,
@@ -13937,7 +13950,7 @@
    320
   ],
   "growth": 0.66,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "group": "adestrador cachorro",
   "components": {
    "demand": 0.34,
@@ -13947,7 +13960,7 @@
   },
   "score": 17.9,
   "pre_score": 29.8,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-13",
@@ -14011,7 +14024,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 590,
   "cpc": 4.2,
@@ -14043,7 +14057,7 @@
    590
   ],
   "growth": 1.08,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "supply": {
    "checked": "2026-12-12",
    "results": 18,
@@ -14104,7 +14118,7 @@
   },
   "score": 17.8,
   "pre_score": 59.3,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "variants": [
    "crematório pet"
@@ -15377,7 +15391,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 90,
   "cpc": 1.93,
@@ -15409,7 +15424,7 @@
    90
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "group": "24h vet",
   "components": {
    "demand": 0.1,
@@ -15419,7 +15434,7 @@
   },
   "score": 16.9,
   "pre_score": 33.8,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -16215,7 +16230,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 210,
   "cpc": 4.73,
@@ -16247,7 +16263,7 @@
    260
   ],
   "growth": 1.07,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "supply": {
    "checked": "2026-12-12",
    "results": 14,
@@ -16308,7 +16324,7 @@
   },
   "score": 16.6,
   "pre_score": 55.4,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "variants": [
    "cremar cachorro",
@@ -16845,7 +16861,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 210,
   "cpc": 2.06,
@@ -16877,7 +16894,7 @@
    90
   ],
   "growth": 0.88,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "group": "fisio veterinaria",
   "components": {
    "demand": 0.24,
@@ -16887,7 +16904,7 @@
   },
   "score": 16.4,
   "pre_score": 38.2,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -16951,7 +16968,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 70,
   "cpc": 1.67,
@@ -16983,7 +17001,7 @@
    70
   ],
   "growth": 1.19,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "group": "24hr clinica veterinaria",
   "components": {
    "demand": 0.06,
@@ -16993,7 +17011,7 @@
   },
   "score": 16.4,
   "pre_score": 32.7,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -18132,7 +18150,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 590,
   "cpc": 0.64,
@@ -18164,7 +18183,7 @@
    720
   ],
   "growth": 1.07,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "group": "creche pet",
   "components": {
    "demand": 0.41,
@@ -18174,7 +18193,7 @@
   },
   "score": 15.8,
   "pre_score": 26.2,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-13",
@@ -18873,7 +18892,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 320,
   "cpc": 1.43,
@@ -18905,7 +18925,7 @@
    260
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "group": "24h hospitai veterinario",
   "components": {
    "demand": 0.31,
@@ -18915,7 +18935,7 @@
   },
   "score": 15.5,
   "pre_score": 36.2,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -19090,7 +19110,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 1000,
   "cpc": 1.69,
@@ -19122,7 +19143,7 @@
    880
   ],
   "growth": 0.77,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "group": "24 hora veterinaria",
   "supply": {
    "checked": "2026-12-12",
@@ -19183,7 +19204,7 @@
   },
   "score": 15.4,
   "pre_score": 41.7,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "variants": [
    "veterinária 24 horas",
@@ -20472,7 +20493,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 70,
   "cpc": 5.21,
@@ -20504,7 +20526,7 @@
    70
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "supply": {
    "checked": "2026-12-12",
    "results": 17,
@@ -20565,7 +20587,7 @@
   },
   "score": 14.8,
   "pre_score": 49.5,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "variants": [
    "cremação de pet"
@@ -21834,7 +21856,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 590,
   "cpc": 0.83,
@@ -21866,7 +21889,7 @@
    720
   ],
   "growth": 1.22,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "group": "cachorro creche",
   "supply": {
    "checked": "2026-12-12",
@@ -21927,7 +21950,7 @@
   },
   "score": 14.2,
   "pre_score": 33.0,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "variants": [
    "creche cachorro",
@@ -21947,7 +21970,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 1000,
   "cpc": 0.68,
@@ -21979,7 +22003,7 @@
    1000
   ],
   "growth": 1.19,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "group": "banho pet shop tosa",
   "components": {
    "demand": 0.5,
@@ -21989,7 +22013,7 @@
   },
   "score": 13.9,
   "pre_score": 32.4,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -22049,6 +22073,110 @@
    "pet shop perto de mim banho e tosa",
    "pet shop tosa e banho"
   ]
+ },
+ {
+  "keyword": "hospital veterinário taipas 24 horas mutvet",
+  "category": "4_pets",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-13",
+   "2026-12-21"
+  ],
+  "volume": 720,
+  "cpc": 0.63,
+  "competition_index": 11,
+  "monthly": [
+   480,
+   1600,
+   1600,
+   720,
+   880,
+   880,
+   880,
+   880,
+   1300,
+   720,
+   880,
+   720,
+   720,
+   720,
+   880,
+   880,
+   720,
+   880,
+   880,
+   480,
+   720,
+   880,
+   480,
+   480
+  ],
+  "growth": 0.79,
+  "last_seen": "2026-12-21",
+  "group": "24 hora hospital mutvet taipa veterinario",
+  "components": {
+   "demand": 0.45,
+   "value": 0.02,
+   "growth": 0.33,
+   "gap": 0.6
+  },
+  "score": 13.9,
+  "pre_score": 23.2,
+  "weeks_seen": 2,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-21",
+   "results": 7,
+   "strong": 2,
+   "avg_rating": 4.5,
+   "median_votes": 688,
+   "top": [
+    {
+     "title": "MAKTUB Clinica Veterinária 24 h",
+     "category": "Veterinário",
+     "rating": 4.7,
+     "votes": 226,
+     "url": null
+    },
+    {
+     "title": "Hospital Veterinário Saúde - Clínica Pet - Pronto Socorro 24 horas",
+     "category": "Hospital Veterinário",
+     "rating": 4.4,
+     "votes": 610,
+     "url": "https://hospitalveterinariosaude.com.br/"
+    },
+    {
+     "title": "WeVets | Hospital Veterinário 24h | Unidade Braz Leme",
+     "category": "Serviço veterinário de emergência",
+     "rating": 4.3,
+     "votes": 1391,
+     "url": "https://wevets.com.br/"
+    },
+    {
+     "title": "WeVets | Hospital Veterinário 24h | Unidade Sena Madureira",
+     "category": "Serviço veterinário de emergência",
+     "rating": 4.5,
+     "votes": 1396,
+     "url": "https://wevets.com.br/"
+    },
+    {
+     "title": "WeVets | Hospital Veterinário 24h | Unidade Campo Belo",
+     "category": "Hospital Veterinário",
+     "rating": 4.4,
+     "votes": 698,
+     "url": "https://wevets.com.br/"
+    },
+    {
+     "title": "Hospital Veterinário 24h +PET (Mais Pet)",
+     "category": "Hospital Veterinário",
+     "rating": 4.8,
+     "votes": 526,
+     "url": "https://maispetoficial.com.br/"
+    }
+   ]
+  },
+  "variants": []
  },
  {
   "keyword": "faxineira perto de mim",
@@ -22371,7 +22499,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 320,
   "cpc": 3.75,
@@ -22403,7 +22532,7 @@
    260
   ],
   "growth": 0.62,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "supply": {
    "checked": "2026-12-12",
    "results": 20,
@@ -22464,7 +22593,7 @@
   },
   "score": 13.8,
   "pre_score": 46.0,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "variants": [
    "crematório para animais",
@@ -22478,7 +22607,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 210,
   "cpc": 1.78,
@@ -22510,7 +22640,7 @@
    210
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "group": "24 h veterinario",
   "components": {
    "demand": 0.24,
@@ -22520,7 +22650,7 @@
   },
   "score": 13.8,
   "pre_score": 37.3,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -23007,7 +23137,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 90,
   "cpc": 1.17,
@@ -23039,7 +23170,7 @@
    90
   ],
   "growth": 1.16,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "group": "24 centro hora medico veterinario",
   "components": {
    "demand": 0.1,
@@ -23049,7 +23180,7 @@
   },
   "score": 13.7,
   "pre_score": 27.4,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-13",
@@ -23321,7 +23452,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 260,
   "cpc": 1.42,
@@ -23353,7 +23485,7 @@
    260
   ],
   "growth": 0.81,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "group": "cachorro comida natural",
   "components": {
    "demand": 0.28,
@@ -23363,7 +23495,7 @@
   },
   "score": 13.6,
   "pre_score": 31.6,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -23948,7 +24080,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 590,
   "cpc": 0.69,
@@ -23980,7 +24113,7 @@
    720
   ],
   "growth": 1.39,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "group": "hipoalergenica premier racao",
   "components": {
    "demand": 0.41,
@@ -23990,7 +24123,7 @@
   },
   "score": 13.5,
   "pre_score": 31.4,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -24468,7 +24601,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 50,
   "cpc": 1.45,
@@ -24500,7 +24634,7 @@
    20
   ],
   "growth": 1.5,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "group": "24 hora sul veterinario",
   "components": {
    "demand": 0.0,
@@ -24510,7 +24644,7 @@
   },
   "score": 13.4,
   "pre_score": 31.1,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-13",
@@ -24781,7 +24915,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 90,
   "cpc": 1.86,
@@ -24813,7 +24948,7 @@
    70
   ],
   "growth": 1.19,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "group": "emergencia veterinario",
   "components": {
    "demand": 0.1,
@@ -24823,7 +24958,7 @@
   },
   "score": 13.3,
   "pre_score": 35.9,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -25201,7 +25336,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 70,
   "cpc": 1.87,
@@ -25233,7 +25369,7 @@
    110
   ],
   "growth": 0.92,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "group": "promocao racao",
   "components": {
    "demand": 0.06,
@@ -25243,7 +25379,7 @@
   },
   "score": 13.2,
   "pre_score": 30.7,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-13",
@@ -26265,7 +26401,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 90,
   "cpc": 1.41,
@@ -26297,7 +26434,7 @@
    110
   ],
   "growth": 0.85,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "group": "pronto socorro veterinario",
   "components": {
    "demand": 0.1,
@@ -26307,7 +26444,7 @@
   },
   "score": 13.0,
   "pre_score": 26.0,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-13",
@@ -27728,7 +27865,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 590,
   "cpc": 0.89,
@@ -27760,7 +27898,7 @@
    590
   ],
   "growth": 0.87,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "group": "24 hora pet",
   "components": {
    "demand": 0.41,
@@ -27770,7 +27908,7 @@
   },
   "score": 12.5,
   "pre_score": 29.1,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-13",
@@ -29100,7 +29238,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 720,
   "cpc": 0.93,
@@ -29132,7 +29271,7 @@
    720
   ],
   "growth": 0.93,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "group": "cachorro hotei",
   "components": {
    "demand": 0.45,
@@ -29142,7 +29281,7 @@
   },
   "score": 12.0,
   "pre_score": 32.4,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -30064,7 +30203,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 320,
   "cpc": 0.7,
@@ -30096,7 +30236,7 @@
    390
   ],
   "growth": 1.3,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "group": "cachorro hotelzinho",
   "components": {
    "demand": 0.31,
@@ -30106,7 +30246,7 @@
   },
   "score": 11.8,
   "pre_score": 27.3,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-13",
@@ -30703,7 +30843,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 320,
   "cpc": 0.88,
@@ -30735,7 +30876,7 @@
    390
   ],
   "growth": 1.32,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "group": "cachorro natural racao",
   "components": {
    "demand": 0.31,
@@ -30745,7 +30886,7 @@
   },
   "score": 11.7,
   "pre_score": 31.6,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -31126,7 +31267,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 210,
   "cpc": 1.57,
@@ -31158,7 +31300,7 @@
    170
   ],
   "growth": 0.76,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "group": "aberta agora veterinaria",
   "components": {
    "demand": 0.24,
@@ -31168,7 +31310,7 @@
   },
   "score": 11.5,
   "pre_score": 31.1,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-13",
@@ -31659,7 +31801,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 140,
   "cpc": 1.91,
@@ -31691,7 +31834,7 @@
    70
   ],
   "growth": 0.51,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "group": "alimentacao cachorro natural",
   "components": {
    "demand": 0.17,
@@ -31701,7 +31844,7 @@
   },
   "score": 11.4,
   "pre_score": 26.4,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-13",
@@ -32916,7 +33059,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 50,
   "cpc": 2.32,
@@ -32948,7 +33092,7 @@
    20
   ],
   "growth": 0.58,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "group": "24 clinica hora pet",
   "components": {
    "demand": 0.0,
@@ -32958,7 +33102,7 @@
   },
   "score": 11.0,
   "pre_score": 25.6,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-13",
@@ -33657,7 +33801,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 50,
   "cpc": 1.49,
@@ -33689,7 +33834,7 @@
    40
   ],
   "growth": 1.22,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "group": "delivery racao",
   "components": {
    "demand": 0.0,
@@ -33699,7 +33844,7 @@
   },
   "score": 10.6,
   "pre_score": 28.5,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-13",
@@ -33749,6 +33894,110 @@
      "rating": 4.6,
      "votes": 160,
      "url": "https://petlandbrasil.com.br/lojas-cadastradas/petland-jardins/"
+    }
+   ]
+  },
+  "variants": []
+ },
+ {
+  "keyword": "ração guabi natural obesos",
+  "category": "4_pets",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-13",
+   "2026-12-21"
+  ],
+  "volume": 70,
+  "cpc": 0.63,
+  "brand": false,
+  "competition_index": 100,
+  "monthly": [
+   50,
+   50,
+   50,
+   70,
+   30,
+   30,
+   50,
+   50,
+   70,
+   40,
+   40,
+   50,
+   50,
+   70,
+   50,
+   40,
+   70,
+   70,
+   70,
+   70,
+   90,
+   90,
+   50,
+   90
+  ],
+  "growth": 1.77,
+  "last_seen": "2026-12-21",
+  "group": "guabi natural obeso racao",
+  "components": {
+   "demand": 0.06,
+   "value": 0.02,
+   "growth": 0.91,
+   "gap": 0.5
+  },
+  "score": 10.6,
+  "pre_score": 21.2,
+  "weeks_seen": 2,
+  "supply": {
+   "checked": "2026-12-21",
+   "results": 12,
+   "strong": 3,
+   "avg_rating": 4.49,
+   "median_votes": 806,
+   "top": [
+    {
+     "title": "Cobasi Augusta - São Paulo",
+     "category": "Loja de suprimentos para animais de estimação",
+     "rating": 4.6,
+     "votes": 5583,
+     "url": "https://www.cobasi.com.br/"
+    },
+    {
+     "title": "Petz Itaim",
+     "category": "Pet Shop",
+     "rating": 4.5,
+     "votes": 5124,
+     "url": null
+    },
+    {
+     "title": "Cobasi Tutóia - São Paulo",
+     "category": "Loja de suprimentos para animais de estimação",
+     "rating": 4.5,
+     "votes": 657,
+     "url": "https://www.cobasi.com.br/"
+    },
+    {
+     "title": "Petz Angélica",
+     "category": "Pet Shop",
+     "rating": 4.4,
+     "votes": 262,
+     "url": "https://www.petz.com.br/loja/petz-angelica"
+    },
+    {
+     "title": "Cobasi Conselheiro Rodrigues - São Paulo",
+     "category": "Loja de suprimentos para animais de estimação",
+     "rating": 4.6,
+     "votes": 949,
+     "url": "https://www.cobasi.com.br/"
+    },
+    {
+     "title": "Petz Alameda Santos",
+     "category": "Pet Shop",
+     "rating": 4.4,
+     "votes": 357,
+     "url": null
     }
    ]
   },
@@ -34277,6 +34526,112 @@
   "variants": []
  },
  {
+  "keyword": "veterinario 24",
+  "category": "4_pets",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-13",
+   "2026-12-21"
+  ],
+  "volume": 50,
+  "cpc": 2.03,
+  "competition_index": 63,
+  "monthly": [
+   110,
+   90,
+   90,
+   110,
+   70,
+   70,
+   70,
+   70,
+   70,
+   70,
+   90,
+   50,
+   70,
+   70,
+   50,
+   70,
+   70,
+   40,
+   40,
+   40,
+   40,
+   50,
+   30,
+   50
+  ],
+  "growth": 0.62,
+  "last_seen": "2026-12-21",
+  "group": "24 veterinario",
+  "components": {
+   "demand": 0.0,
+   "value": 0.47,
+   "growth": 0.16,
+   "gap": 0.43
+  },
+  "score": 10.5,
+  "pre_score": 24.3,
+  "weeks_seen": 2,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-21",
+   "results": 20,
+   "strong": 4,
+   "avg_rating": 4.44,
+   "median_votes": 547,
+   "top": [
+    {
+     "title": "Nouvet Centro Veterinário 24h",
+     "category": "Veterinário",
+     "rating": 4.5,
+     "votes": 345,
+     "url": "http://www.nouvet.com.br/"
+    },
+    {
+     "title": "4cats - Av. Brasil - Hospital Veterinário 24 horas para gatos",
+     "category": "Hospital Veterinário",
+     "rating": 4.6,
+     "votes": 258,
+     "url": "https://4cats.com.br/"
+    },
+    {
+     "title": "UFAPE - HOSPITAL VETERINÁRIO E UTI 24H",
+     "category": "Hospital Veterinário",
+     "rating": 4.3,
+     "votes": 443,
+     "url": "http://ufape.com.br/"
+    },
+    {
+     "title": "Vetnasa Brigadeiro 24 horas - Clínica Veterinária 24h",
+     "category": "Veterinário",
+     "rating": 4.6,
+     "votes": 865,
+     "url": "https://www.vetnasa.com.br/"
+    },
+    {
+     "title": "Pata Dourada Medicina Veterinária Atendimento Em Domicílio",
+     "category": "Veterinário",
+     "rating": null,
+     "votes": 0,
+     "url": null
+    },
+    {
+     "title": "Vet Domus | Centro Veterinário 24H",
+     "category": "Veterinário",
+     "rating": 4.8,
+     "votes": 485,
+     "url": "https://vetdomus.com.br/"
+    }
+   ]
+  },
+  "variants": [
+   "veterinário 24"
+  ]
+ },
+ {
   "keyword": "box para guardar moveis",
   "category": "7_auto_servicos",
   "first_seen": "2026-12-12",
@@ -34378,6 +34733,112 @@
    ]
   },
   "variants": []
+ },
+ {
+  "keyword": "hospital veterinario 24",
+  "category": "4_pets",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-13",
+   "2026-12-21"
+  ],
+  "volume": 50,
+  "cpc": 1.17,
+  "competition_index": 85,
+  "monthly": [
+   50,
+   40,
+   50,
+   40,
+   50,
+   30,
+   30,
+   50,
+   50,
+   40,
+   30,
+   70,
+   70,
+   50,
+   70,
+   30,
+   30,
+   50,
+   30,
+   40,
+   50,
+   50,
+   40,
+   40
+  ],
+  "growth": 0.93,
+  "last_seen": "2026-12-21",
+  "group": "24 hospital veterinario",
+  "components": {
+   "demand": 0.0,
+   "value": 0.26,
+   "growth": 0.45,
+   "gap": 0.5
+  },
+  "score": 10.4,
+  "pre_score": 20.7,
+  "weeks_seen": 2,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-21",
+   "results": 20,
+   "strong": 3,
+   "avg_rating": 4.33,
+   "median_votes": 547,
+   "top": [
+    {
+     "title": "4cats - Av. Brasil - Hospital Veterinário 24 horas para gatos",
+     "category": "Hospital Veterinário",
+     "rating": 4.6,
+     "votes": 258,
+     "url": "https://4cats.com.br/"
+    },
+    {
+     "title": "Vetnasa Brigadeiro 24 horas - Clínica Veterinária 24h",
+     "category": "Veterinário",
+     "rating": 4.6,
+     "votes": 865,
+     "url": "https://www.vetnasa.com.br/"
+    },
+    {
+     "title": "UFAPE - HOSPITAL VETERINÁRIO E UTI 24H",
+     "category": "Hospital Veterinário",
+     "rating": 4.3,
+     "votes": 443,
+     "url": "http://ufape.com.br/"
+    },
+    {
+     "title": "Vet Domus | Centro Veterinário 24H",
+     "category": "Veterinário",
+     "rating": 4.8,
+     "votes": 485,
+     "url": "https://vetdomus.com.br/"
+    },
+    {
+     "title": "Nouvet Centro Veterinário 24h",
+     "category": "Hospital Veterinário",
+     "rating": 4.5,
+     "votes": 345,
+     "url": "http://www.nouvet.com.br/"
+    },
+    {
+     "title": "Hospital Veterinário 24 horas",
+     "category": "Hospital",
+     "rating": 4.6,
+     "votes": 5,
+     "url": null
+    }
+   ]
+  },
+  "variants": [
+   "hospital veterinário 24"
+  ]
  },
  {
   "keyword": "limpeza residencial profissional",
@@ -34595,7 +35056,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 90,
   "cpc": 2.49,
@@ -34627,7 +35089,7 @@
    70
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "group": "cao pet",
   "components": {
    "demand": 0.1,
@@ -34637,7 +35099,7 @@
   },
   "score": 10.3,
   "pre_score": 38.3,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -37228,6 +37690,110 @@
   ]
  },
  {
+  "keyword": "pet 24h",
+  "category": "4_pets",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-13",
+   "2026-12-21"
+  ],
+  "volume": 140,
+  "cpc": 0.68,
+  "competition_index": 83,
+  "monthly": [
+   210,
+   110,
+   210,
+   170,
+   140,
+   140,
+   140,
+   110,
+   140,
+   90,
+   110,
+   110,
+   170,
+   110,
+   140,
+   140,
+   140,
+   110,
+   140,
+   140,
+   110,
+   110,
+   170,
+   140
+  ],
+  "growth": 1.35,
+  "last_seen": "2026-12-21",
+  "group": "24h pet",
+  "components": {
+   "demand": 0.17,
+   "value": 0.05,
+   "growth": 0.72,
+   "gap": 0.43
+  },
+  "score": 9.7,
+  "pre_score": 22.6,
+  "weeks_seen": 2,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-21",
+   "results": 20,
+   "strong": 4,
+   "avg_rating": 4.35,
+   "median_votes": 480,
+   "top": [
+    {
+     "title": "Nouvet Centro Veterinário 24h",
+     "category": "Hospital Veterinário",
+     "rating": 4.5,
+     "votes": 345,
+     "url": "http://www.nouvet.com.br/"
+    },
+    {
+     "title": "4cats - Av. Brasil - Hospital Veterinário 24 horas para gatos",
+     "category": "Hospital Veterinário",
+     "rating": 4.6,
+     "votes": 258,
+     "url": "https://4cats.com.br/"
+    },
+    {
+     "title": "UFAPE - HOSPITAL VETERINÁRIO E UTI 24H",
+     "category": "Hospital Veterinário",
+     "rating": 4.3,
+     "votes": 443,
+     "url": "http://ufape.com.br/"
+    },
+    {
+     "title": "Pet Care Hospital Veterinário - Unidade Jardins",
+     "category": "Hospital Veterinário",
+     "rating": 4.4,
+     "votes": 116,
+     "url": "https://petcare.com.br/unidades/sao-paulo/pet-care-jardins/"
+    },
+    {
+     "title": "Vet Domus | Centro Veterinário 24H",
+     "category": "Veterinário",
+     "rating": 4.8,
+     "votes": 485,
+     "url": "https://vetdomus.com.br/"
+    },
+    {
+     "title": "Vetnasa Brigadeiro 24 horas - Clínica Veterinária 24h",
+     "category": "Veterinário",
+     "rating": 4.6,
+     "votes": 865,
+     "url": "https://www.vetnasa.com.br/"
+    }
+   ]
+  },
+  "variants": []
+ },
+ {
   "keyword": "buffet para 15 anos",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
@@ -37873,7 +38439,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 90,
   "cpc": 0.61,
@@ -37905,7 +38472,7 @@
    90
   ],
   "growth": 1.74,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "group": "banho tosa",
   "supply": {
    "checked": "2026-12-12",
@@ -37966,7 +38533,7 @@
   },
   "score": 9.4,
   "pre_score": 22.0,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "variants": [
    "banho e tosa",
@@ -38091,6 +38658,110 @@
    "espaço para eventos sao paulo",
    "espaço para eventos são paulo"
   ]
+ },
+ {
+  "keyword": "hospital pet 24 horas",
+  "category": "4_pets",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-13",
+   "2026-12-21"
+  ],
+  "volume": 50,
+  "cpc": 1.4,
+  "competition_index": 98,
+  "monthly": [
+   70,
+   70,
+   70,
+   110,
+   70,
+   50,
+   90,
+   50,
+   70,
+   70,
+   50,
+   50,
+   50,
+   50,
+   70,
+   70,
+   50,
+   30,
+   40,
+   30,
+   70,
+   40,
+   40,
+   30
+  ],
+  "growth": 0.65,
+  "last_seen": "2026-12-21",
+  "group": "24 hora hospital pet",
+  "components": {
+   "demand": 0.0,
+   "value": 0.33,
+   "growth": 0.19,
+   "gap": 0.5
+  },
+  "score": 9.3,
+  "pre_score": 18.7,
+  "weeks_seen": 2,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-21",
+   "results": 20,
+   "strong": 3,
+   "avg_rating": 4.35,
+   "median_votes": 547,
+   "top": [
+    {
+     "title": "4cats - Av. Brasil - Hospital Veterinário 24 horas para gatos",
+     "category": "Hospital Veterinário",
+     "rating": 4.6,
+     "votes": 258,
+     "url": "https://4cats.com.br/"
+    },
+    {
+     "title": "UFAPE - HOSPITAL VETERINÁRIO E UTI 24H",
+     "category": "Hospital Veterinário",
+     "rating": 4.3,
+     "votes": 443,
+     "url": "http://ufape.com.br/"
+    },
+    {
+     "title": "Hospital Veterinário 24 horas",
+     "category": "Hospital",
+     "rating": 4.6,
+     "votes": 5,
+     "url": null
+    },
+    {
+     "title": "Nouvet Centro Veterinário 24h",
+     "category": "Hospital Veterinário",
+     "rating": 4.5,
+     "votes": 345,
+     "url": "http://www.nouvet.com.br/"
+    },
+    {
+     "title": "Vetnasa Brigadeiro 24 horas - Clínica Veterinária 24h",
+     "category": "Veterinário",
+     "rating": 4.6,
+     "votes": 865,
+     "url": "https://www.vetnasa.com.br/"
+    },
+    {
+     "title": "Pet care Ibirapuera",
+     "category": "Hospital Veterinário",
+     "rating": 4.1,
+     "votes": 430,
+     "url": "http://www.petcare.com.br/"
+    }
+   ]
+  },
+  "variants": []
  },
  {
   "keyword": "pilates é bom para emagrecer",
@@ -38517,7 +39188,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 210,
   "cpc": 1.29,
@@ -38549,7 +39221,7 @@
    210
   ],
   "growth": 0.75,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "group": "cachorro fisioterapia",
   "components": {
    "demand": 0.24,
@@ -38559,7 +39231,7 @@
   },
   "score": 9.1,
   "pre_score": 27.7,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-13",
@@ -38622,7 +39294,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 70,
   "cpc": 0.82,
@@ -38654,7 +39327,7 @@
    110
   ],
   "growth": 2.38,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "group": "banho pet shop",
   "components": {
    "demand": 0.06,
@@ -38664,7 +39337,7 @@
   },
   "score": 9.1,
   "pre_score": 27.5,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-13",
@@ -39245,6 +39918,110 @@
   ]
  },
  {
+  "keyword": "ração vet life gastrointestinal",
+  "category": "4_pets",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-13",
+   "2026-12-21"
+  ],
+  "volume": 90,
+  "cpc": 0.62,
+  "competition_index": 100,
+  "monthly": [
+   70,
+   40,
+   90,
+   70,
+   50,
+   50,
+   50,
+   40,
+   50,
+   50,
+   50,
+   40,
+   40,
+   70,
+   50,
+   70,
+   70,
+   110,
+   140,
+   70,
+   90,
+   70,
+   90,
+   140
+  ],
+  "growth": 2.14,
+  "last_seen": "2026-12-21",
+  "group": "gastrointestinal life racao vet",
+  "components": {
+   "demand": 0.1,
+   "value": 0.01,
+   "growth": 1.0,
+   "gap": 0.37
+  },
+  "score": 8.9,
+  "pre_score": 23.9,
+  "weeks_seen": 2,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-21",
+   "results": 20,
+   "strong": 5,
+   "avg_rating": 4.54,
+   "median_votes": 794,
+   "top": [
+    {
+     "title": "Cobasi Augusta - São Paulo",
+     "category": "Loja de suprimentos para animais de estimação",
+     "rating": 4.6,
+     "votes": 5583,
+     "url": "https://www.cobasi.com.br/"
+    },
+    {
+     "title": "Botica Pets Suplementos Alimentares para cães e gatos",
+     "category": "Loja de vitaminas e suplementos",
+     "rating": 5,
+     "votes": 24,
+     "url": "https://www.boticapets.com.br/"
+    },
+    {
+     "title": "Pet Chef Chico - Alimentação Natural para Pets",
+     "category": "Veterinário",
+     "rating": 5,
+     "votes": 932,
+     "url": "http://petchefchico.com.br/"
+    },
+    {
+     "title": "Mercearia do Animal",
+     "category": "Pet Shop",
+     "rating": 4.6,
+     "votes": 411,
+     "url": "http://www.merceariadoanimal.com.br/"
+    },
+    {
+     "title": "Petz Alameda Santos",
+     "category": "Pet Shop",
+     "rating": 4.4,
+     "votes": 357,
+     "url": null
+    },
+    {
+     "title": "Cobasi Tutóia - São Paulo",
+     "category": "Loja de suprimentos para animais de estimação",
+     "rating": 4.5,
+     "votes": 657,
+     "url": "https://www.cobasi.com.br/"
+    }
+   ]
+  },
+  "variants": []
+ },
+ {
   "keyword": "ortobom perto de mim",
   "category": "6_bens_reparos",
   "first_seen": "2026-12-12",
@@ -39449,6 +40226,113 @@
    ]
   },
   "variants": []
+ },
+ {
+  "keyword": "pet banho e tosa perto de mim",
+  "category": "4_pets",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-13",
+   "2026-12-21"
+  ],
+  "volume": 210,
+  "cpc": 0.61,
+  "competition_index": 65,
+  "monthly": [
+   170,
+   170,
+   110,
+   170,
+   140,
+   170,
+   170,
+   170,
+   140,
+   140,
+   140,
+   210,
+   210,
+   170,
+   140,
+   210,
+   210,
+   140,
+   170,
+   210,
+   210,
+   170,
+   210,
+   170
+  ],
+  "growth": 1.12,
+  "last_seen": "2026-12-21",
+  "group": "banho pet tosa",
+  "components": {
+   "demand": 0.24,
+   "value": 0.01,
+   "growth": 0.58,
+   "gap": 0.43
+  },
+  "score": 8.8,
+  "pre_score": 20.4,
+  "weeks_seen": 2,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-21",
+   "results": 20,
+   "strong": 4,
+   "avg_rating": 4.38,
+   "median_votes": 94,
+   "top": [
+    {
+     "title": "Lilu App",
+     "category": "Banho e tosa",
+     "rating": 3.6,
+     "votes": 19,
+     "url": null
+    },
+    {
+     "title": "Vilati Clínica & Petshop",
+     "category": "Banho e tosa",
+     "rating": 4.9,
+     "votes": 96,
+     "url": "https://linktr.ee/VilatiPetshop"
+    },
+    {
+     "title": "Care Center Nouvet",
+     "category": "Banho e tosa",
+     "rating": null,
+     "votes": 0,
+     "url": "https://nouvet.com.br/care-center/"
+    },
+    {
+     "title": "Petshop - Petlove Loja Oscar Freire",
+     "category": "Banho e tosa",
+     "rating": 4.3,
+     "votes": 320,
+     "url": "https://www.petlove.com.br/"
+    },
+    {
+     "title": "Nouvet Centro Veterinário 24h",
+     "category": "Banho e tosa",
+     "rating": 4.5,
+     "votes": 345,
+     "url": "http://www.nouvet.com.br/"
+    },
+    {
+     "title": "The Dog Spa",
+     "category": "Banho e tosa",
+     "rating": 4.7,
+     "votes": 55,
+     "url": "https://www.instagram.com/thedogspaoficial/"
+    }
+   ]
+  },
+  "variants": [
+   "banho e tosa pet",
+   "pet banho e tosa"
+  ]
  },
  {
   "keyword": "loja ortobom perto de mim",
@@ -40625,7 +41509,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 50,
   "cpc": 1.88,
@@ -40657,7 +41542,7 @@
    50
   ],
   "growth": 1.06,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "group": "cae fisioterapia",
   "components": {
    "demand": 0.0,
@@ -40667,7 +41552,7 @@
   },
   "score": 8.3,
   "pre_score": 30.6,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-13",
@@ -40724,6 +41609,424 @@
    "fisioterapia cães",
    "fisioterapia em cães"
   ]
+ },
+ {
+  "keyword": "comida caseira para cachorro",
+  "category": "4_pets",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-13",
+   "2026-12-21"
+  ],
+  "volume": 70,
+  "cpc": 1.45,
+  "competition_index": 100,
+  "monthly": [
+   110,
+   170,
+   110,
+   170,
+   110,
+   90,
+   90,
+   110,
+   90,
+   90,
+   90,
+   70,
+   90,
+   70,
+   70,
+   70,
+   70,
+   70,
+   70,
+   90,
+   70,
+   70,
+   70,
+   70
+  ],
+  "growth": 0.84,
+  "last_seen": "2026-12-21",
+  "group": "cachorro caseira comida",
+  "components": {
+   "demand": 0.06,
+   "value": 0.34,
+   "growth": 0.37,
+   "gap": 0.33
+  },
+  "score": 8.2,
+  "pre_score": 24.8,
+  "weeks_seen": 2,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-21",
+   "results": 20,
+   "strong": 6,
+   "avg_rating": 4.71,
+   "median_votes": 228,
+   "top": [
+    {
+     "title": "Pet Chef Chico - Alimentação Natural para Pets",
+     "category": "Pet Shop",
+     "rating": 5,
+     "votes": 932,
+     "url": "http://petchefchico.com.br/"
+    },
+    {
+     "title": "Dog Natural Food",
+     "category": "Fabricante",
+     "rating": 4.8,
+     "votes": 487,
+     "url": "https://www.dognaturalfood.com.br/"
+    },
+    {
+     "title": "La Pet Cuisine - Alimentação Natural para Cachorro e Gato",
+     "category": "Loja de suprimentos para animais de estimação",
+     "rating": 4.5,
+     "votes": 73,
+     "url": "http://www.lapetcuisine.com.br/"
+    },
+    {
+     "title": "Dog Fit Alimentação natural",
+     "category": "Fabricação de alimentos",
+     "rating": 5,
+     "votes": 1,
+     "url": null
+    },
+    {
+     "title": "4dogs Alimentação Natural para Cães",
+     "category": null,
+     "rating": 4.3,
+     "votes": 6,
+     "url": null
+    },
+    {
+     "title": "Animal Natural",
+     "category": "Pet Shop",
+     "rating": 4.8,
+     "votes": 104,
+     "url": null
+    }
+   ]
+  },
+  "variants": [
+   "comida caseira cachorro"
+  ]
+ },
+ {
+  "keyword": "vila pets",
+  "category": "4_pets",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-13",
+   "2026-12-21"
+  ],
+  "volume": 140,
+  "cpc": 0.7,
+  "competition_index": 26,
+  "monthly": [
+   110,
+   110,
+   90,
+   90,
+   110,
+   110,
+   110,
+   110,
+   110,
+   140,
+   90,
+   110,
+   140,
+   140,
+   110,
+   140,
+   110,
+   140,
+   110,
+   210,
+   170,
+   170,
+   210,
+   140
+  ],
+  "growth": 1.53,
+  "last_seen": "2026-12-21",
+  "group": "pet vila",
+  "components": {
+   "demand": 0.17,
+   "value": 0.06,
+   "growth": 0.81,
+   "gap": 0.33
+  },
+  "score": 8.2,
+  "pre_score": 24.9,
+  "weeks_seen": 2,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-21",
+   "results": 20,
+   "strong": 6,
+   "avg_rating": 4.71,
+   "median_votes": 76,
+   "top": [
+    {
+     "title": "Pet da Vila",
+     "category": "Veterinário",
+     "rating": 4.5,
+     "votes": 137,
+     "url": "https://pet-da-vila-clinica-e-daycare.negocio.site/"
+    },
+    {
+     "title": "VILA PET STORE",
+     "category": "Pet Shop",
+     "rating": 4.9,
+     "votes": 206,
+     "url": "https://instagram.com/vila_pet_store?igshid=YmMyMTA2M2Y="
+    },
+    {
+     "title": "Pet da Villa | Banho e Tosa, Creche e Hotel em Pinheiros",
+     "category": "Pet Shop",
+     "rating": 4.8,
+     "votes": 71,
+     "url": "https://instagram.com/petdavilla_pinheiros?igshid=MzRlODBiNWFlZA=="
+    },
+    {
+     "title": "Villa's Pet",
+     "category": "Pet Shop",
+     "rating": 4.8,
+     "votes": 28,
+     "url": "https://www.instagram.com/villaspetcaiograco/"
+    },
+    {
+     "title": "Pet da Vila Nova",
+     "category": "Pet Shop",
+     "rating": 4.5,
+     "votes": 82,
+     "url": null
+    },
+    {
+     "title": "Toca da Vila Pet Shop - Banho e Tosa - Leva e Traz - Alto de Pinheiros",
+     "category": "Pet Shop",
+     "rating": 4.7,
+     "votes": 155,
+     "url": "https://petshoptocadavila.com.br/"
+    }
+   ]
+  },
+  "variants": []
+ },
+ {
+  "keyword": "hotelzinho pet",
+  "category": "4_pets",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-13",
+   "2026-12-21"
+  ],
+  "volume": 90,
+  "cpc": 0.9,
+  "competition_index": 50,
+  "monthly": [
+   140,
+   70,
+   110,
+   140,
+   90,
+   50,
+   110,
+   140,
+   90,
+   70,
+   110,
+   110,
+   170,
+   90,
+   50,
+   70,
+   70,
+   40,
+   70,
+   70,
+   70,
+   50,
+   70,
+   140
+  ],
+  "growth": 0.9,
+  "last_seen": "2026-12-21",
+  "group": "hotelzinho pet",
+  "components": {
+   "demand": 0.1,
+   "value": 0.16,
+   "growth": 0.42,
+   "gap": 0.43
+  },
+  "score": 8.2,
+  "pre_score": 19.1,
+  "weeks_seen": 2,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-21",
+   "results": 20,
+   "strong": 4,
+   "avg_rating": 4.76,
+   "median_votes": 63,
+   "top": [
+    {
+     "title": "Buddies Daycare & Hotel - JARDINS",
+     "category": "Hotel para animais de estimação",
+     "rating": 5,
+     "votes": 45,
+     "url": "https://www.buddiesdaycare.com.br/"
+    },
+    {
+     "title": "Ponto Dog Creche e Hotel para Cães - Jardins",
+     "category": "Hotel para animais de estimação",
+     "rating": 4.9,
+     "votes": 94,
+     "url": null
+    },
+    {
+     "title": "Quintal do Toddy Hotelzinho Domiciliar & Creche Pet",
+     "category": "Hotel para animais de estimação",
+     "rating": 5,
+     "votes": 11,
+     "url": "https://www.instagram.com/quintaldotoddy?cplk=NWYyZDlrYTJsbnZv&utm_source=qr"
+    },
+    {
+     "title": "PetVitallity",
+     "category": "Hotel para animais de estimação",
+     "rating": 4.6,
+     "votes": 37,
+     "url": null
+    },
+    {
+     "title": "Hotel E Day Care/ Creche Para Cães Capim Limão",
+     "category": "Hotel para animais de estimação",
+     "rating": 4.5,
+     "votes": 48,
+     "url": "http://www.capimlimaorecreacao.com.br/"
+    },
+    {
+     "title": "Pet.Me Creche e Hotelzinho para cães",
+     "category": "Hotel para animais de estimação",
+     "rating": 4.9,
+     "votes": 90,
+     "url": "https://www.instagram.com/petme.creche?igsh=dDZtOXJkYnJwZDM0"
+    }
+   ]
+  },
+  "variants": []
+ },
+ {
+  "keyword": "pet shop leva e traz perto de mim",
+  "category": "4_pets",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-13",
+   "2026-12-21"
+  ],
+  "volume": 110,
+  "cpc": 0.63,
+  "competition_index": 72,
+  "monthly": [
+   90,
+   110,
+   90,
+   110,
+   90,
+   110,
+   110,
+   110,
+   140,
+   90,
+   90,
+   70,
+   140,
+   90,
+   110,
+   140,
+   140,
+   70,
+   90,
+   110,
+   110,
+   140,
+   90,
+   90
+  ],
+  "growth": 1.28,
+  "last_seen": "2026-12-21",
+  "group": "leva pet shop traz",
+  "components": {
+   "demand": 0.13,
+   "value": 0.02,
+   "growth": 0.68,
+   "gap": 0.43
+  },
+  "score": 8.2,
+  "pre_score": 19.1,
+  "weeks_seen": 2,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-21",
+   "results": 20,
+   "strong": 4,
+   "avg_rating": 4.49,
+   "median_votes": 39,
+   "top": [
+    {
+     "title": "Lilu App",
+     "category": "Banho e tosa",
+     "rating": 3.6,
+     "votes": 19,
+     "url": null
+    },
+    {
+     "title": "Petshop - Petlove Loja Oscar Freire",
+     "category": "Pet Shop",
+     "rating": 4.3,
+     "votes": 320,
+     "url": "https://www.petlove.com.br/"
+    },
+    {
+     "title": "Smartpet pet shop | Shops Jardins",
+     "category": "Pet Shop",
+     "rating": 4.5,
+     "votes": 11,
+     "url": null
+    },
+    {
+     "title": "Sampa Pet shop e clínica",
+     "category": "Pet Shop",
+     "rating": 4.7,
+     "votes": 112,
+     "url": "https://www.instagram.com/sampa.pet/"
+    },
+    {
+     "title": "Marting Beauty Pet",
+     "category": "Pet Shop",
+     "rating": 5,
+     "votes": 10,
+     "url": null
+    },
+    {
+     "title": "ESTAÇÃO PET MODA E ACESSORIOS",
+     "category": "Pet Shop",
+     "rating": 5,
+     "votes": 23,
+     "url": "https://estacaopetma.lojavirtualnuvem.com.br/"
+    }
+   ]
+  },
+  "variants": []
  },
  {
   "keyword": "chaveiro automotivo 24 horas",
@@ -41245,6 +42548,110 @@
   ]
  },
  {
+  "keyword": "tosa perto de mim",
+  "category": "4_pets",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-13",
+   "2026-12-21"
+  ],
+  "volume": 50,
+  "cpc": 0.86,
+  "brand": false,
+  "competition_index": 76,
+  "monthly": [
+   50,
+   70,
+   40,
+   30,
+   70,
+   30,
+   20,
+   50,
+   40,
+   40,
+   40,
+   70,
+   110,
+   70,
+   70,
+   70,
+   50,
+   50,
+   30,
+   70,
+   40,
+   50,
+   90,
+   40
+  ],
+  "growth": 1.2,
+  "last_seen": "2026-12-21",
+  "group": "tosa",
+  "components": {
+   "demand": 0.0,
+   "value": 0.14,
+   "growth": 0.63,
+   "gap": 0.43
+  },
+  "score": 8.1,
+  "pre_score": 18.9,
+  "weeks_seen": 2,
+  "supply": {
+   "checked": "2026-12-21",
+   "results": 20,
+   "strong": 4,
+   "avg_rating": 4.36,
+   "median_votes": 95,
+   "top": [
+    {
+     "title": "Vilati Clínica & Petshop",
+     "category": "Banho e tosa",
+     "rating": 4.9,
+     "votes": 96,
+     "url": "https://linktr.ee/VilatiPetshop"
+    },
+    {
+     "title": "Lilu App",
+     "category": "Banho e tosa",
+     "rating": 3.6,
+     "votes": 19,
+     "url": null
+    },
+    {
+     "title": "The Dog Spa",
+     "category": "Banho e tosa",
+     "rating": 4.7,
+     "votes": 55,
+     "url": "https://www.instagram.com/thedogspaoficial/"
+    },
+    {
+     "title": "Petshop - Petlove Loja Oscar Freire",
+     "category": "Banho e tosa",
+     "rating": 4.3,
+     "votes": 320,
+     "url": "https://www.petlove.com.br/"
+    },
+    {
+     "title": "Care Center Nouvet",
+     "category": "Banho e tosa",
+     "rating": null,
+     "votes": 0,
+     "url": "https://nouvet.com.br/care-center/"
+    },
+    {
+     "title": "Nouvet Centro Veterinário 24h",
+     "category": "Banho e tosa",
+     "rating": 4.5,
+     "votes": 345,
+     "url": "http://www.nouvet.com.br/"
+    }
+   ]
+  },
+  "variants": []
+ },
+ {
   "keyword": "loja italinea",
   "category": "6_bens_reparos",
   "first_seen": "2026-12-12",
@@ -41346,6 +42753,221 @@
    ]
   },
   "variants": []
+ },
+ {
+  "keyword": "pro care hospital veterinário 24 horas",
+  "category": "4_pets",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-13",
+   "2026-12-21"
+  ],
+  "volume": 390,
+  "cpc": 0.63,
+  "competition_index": 17,
+  "monthly": [
+   260,
+   260,
+   390,
+   320,
+   260,
+   320,
+   320,
+   320,
+   320,
+   480,
+   320,
+   390,
+   390,
+   480,
+   260,
+   390,
+   320,
+   260,
+   320,
+   260,
+   390,
+   320,
+   390,
+   390
+  ],
+  "growth": 0.92,
+  "last_seen": "2026-12-21",
+  "group": "24 care hora hospital pro veterinario",
+  "components": {
+   "demand": 0.34,
+   "value": 0.02,
+   "growth": 0.44,
+   "gap": 0.37
+  },
+  "score": 8.0,
+  "pre_score": 21.6,
+  "weeks_seen": 2,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-21",
+   "results": 20,
+   "strong": 5,
+   "avg_rating": 4.41,
+   "median_votes": 480,
+   "top": [
+    {
+     "title": "Pet care Ibirapuera",
+     "category": "Hospital Veterinário",
+     "rating": 4.1,
+     "votes": 430,
+     "url": "http://www.petcare.com.br/"
+    },
+    {
+     "title": "Pet Care Hospital Veterinário 24 horas - Unidade Pacaembu",
+     "category": "Hospital Veterinário",
+     "rating": 4.2,
+     "votes": 476,
+     "url": "http://www.petcare.com.br/"
+    },
+    {
+     "title": "Pet Care Hospital Veterinário - Unidade Jardins",
+     "category": "Hospital Veterinário",
+     "rating": 4.4,
+     "votes": 116,
+     "url": "https://petcare.com.br/unidades/sao-paulo/pet-care-jardins/"
+    },
+    {
+     "title": "UFAPE - HOSPITAL VETERINÁRIO E UTI 24H",
+     "category": "Hospital Veterinário",
+     "rating": 4.3,
+     "votes": 443,
+     "url": "http://ufape.com.br/"
+    },
+    {
+     "title": "Vetnasa Brigadeiro 24 horas - Clínica Veterinária 24h",
+     "category": "Veterinário",
+     "rating": 4.6,
+     "votes": 865,
+     "url": "https://www.vetnasa.com.br/"
+    },
+    {
+     "title": "Pet Care Hospital Veterinário - Unidade Morumbi",
+     "category": "Hospital Veterinário",
+     "rating": 4.5,
+     "votes": 1302,
+     "url": "http://www.petcare.com.br/"
+    }
+   ]
+  },
+  "variants": []
+ },
+ {
+  "keyword": "banho pet perto de mim",
+  "category": "4_pets",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-13",
+   "2026-12-21"
+  ],
+  "volume": 260,
+  "cpc": 0.63,
+  "competition_index": 79,
+  "monthly": [
+   260,
+   210,
+   170,
+   210,
+   260,
+   210,
+   260,
+   260,
+   260,
+   260,
+   260,
+   320,
+   260,
+   260,
+   260,
+   260,
+   260,
+   260,
+   260,
+   390,
+   320,
+   320,
+   320,
+   260
+  ],
+  "growth": 1.07,
+  "last_seen": "2026-12-21",
+  "group": "banho pet",
+  "components": {
+   "demand": 0.28,
+   "value": 0.02,
+   "growth": 0.55,
+   "gap": 0.37
+  },
+  "score": 8.0,
+  "pre_score": 21.7,
+  "weeks_seen": 2,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-21",
+   "results": 20,
+   "strong": 5,
+   "avg_rating": 4.42,
+   "median_votes": 95,
+   "top": [
+    {
+     "title": "Lilu App",
+     "category": "Banho e tosa",
+     "rating": 3.6,
+     "votes": 19,
+     "url": null
+    },
+    {
+     "title": "Smartpet pet shop | Shops Jardins",
+     "category": "Pet Shop",
+     "rating": 4.5,
+     "votes": 11,
+     "url": null
+    },
+    {
+     "title": "Petshop - Petlove Loja Oscar Freire",
+     "category": "Banho e tosa",
+     "rating": 4.3,
+     "votes": 320,
+     "url": "https://www.petlove.com.br/"
+    },
+    {
+     "title": "Vilati Clínica & Petshop",
+     "category": "Banho e tosa",
+     "rating": 4.9,
+     "votes": 96,
+     "url": "https://linktr.ee/VilatiPetshop"
+    },
+    {
+     "title": "The Dog Spa",
+     "category": "Banho e tosa",
+     "rating": 4.7,
+     "votes": 55,
+     "url": "https://www.instagram.com/thedogspaoficial/"
+    },
+    {
+     "title": "Marting Beauty Pet",
+     "category": "Pet Shop",
+     "rating": 5,
+     "votes": 10,
+     "url": null
+    }
+   ]
+  },
+  "variants": [
+   "banho em pet",
+   "banho no pet",
+   "banho para pet",
+   "banho pet",
+   "pet banho",
+   "pet banhos"
+  ]
  },
  {
   "keyword": "tapeçaria em são paulo",
@@ -41559,7 +43181,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 70,
   "cpc": 1.36,
@@ -41591,7 +43214,7 @@
    110
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "group": "odonto veterinaria",
   "components": {
    "demand": 0.06,
@@ -41601,7 +43224,7 @@
   },
   "score": 7.9,
   "pre_score": 26.5,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-13",
@@ -41968,6 +43591,216 @@
   "variants": []
  },
  {
+  "keyword": "hospedagem pet",
+  "category": "4_pets",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-13",
+   "2026-12-21"
+  ],
+  "volume": 170,
+  "cpc": 0.87,
+  "competition_index": 53,
+  "monthly": [
+   320,
+   260,
+   170,
+   110,
+   170,
+   170,
+   170,
+   140,
+   140,
+   140,
+   170,
+   210,
+   480,
+   210,
+   90,
+   210,
+   170,
+   140,
+   140,
+   170,
+   140,
+   210,
+   140,
+   170
+  ],
+  "growth": 1.0,
+  "last_seen": "2026-12-21",
+  "group": "hospedagem pet",
+  "components": {
+   "demand": 0.2,
+   "value": 0.14,
+   "growth": 0.5,
+   "gap": 0.33
+  },
+  "score": 7.7,
+  "pre_score": 23.3,
+  "weeks_seen": 2,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-21",
+   "results": 20,
+   "strong": 6,
+   "avg_rating": 4.84,
+   "median_votes": 64,
+   "top": [
+    {
+     "title": "Apê Auê - Hospedagem Pet Domiciliar",
+     "category": "Babá de animais de estimação",
+     "rating": 5,
+     "votes": 65,
+     "url": "https://www.instagram.com/apeaue.pet?igsh=OWhsd29yNnJ6YTN3"
+    },
+    {
+     "title": "PetVitallity",
+     "category": "Hotel para animais de estimação",
+     "rating": 4.6,
+     "votes": 37,
+     "url": null
+    },
+    {
+     "title": "Buddies Daycare & Hotel - JARDINS",
+     "category": "Hotel para animais de estimação",
+     "rating": 5,
+     "votes": 45,
+     "url": "https://www.buddiesdaycare.com.br/"
+    },
+    {
+     "title": "Ponto Dog Creche e Hotel para Cães - Jardins",
+     "category": "Hotel para animais de estimação",
+     "rating": 4.9,
+     "votes": 94,
+     "url": null
+    },
+    {
+     "title": "Hospedaria de Cães",
+     "category": "Hotel para animais de estimação",
+     "rating": 4.7,
+     "votes": 140,
+     "url": "http://hospedariadecaes.com.br/"
+    },
+    {
+     "title": "Guardião das patinhas - hospedagem pet, passeios para cachorro, daycare e pet sitter.",
+     "category": "Hotel para animais de estimação",
+     "rating": 5,
+     "votes": 74,
+     "url": "https://www.guardiaodaspatinhas.com/"
+    }
+   ]
+  },
+  "variants": []
+ },
+ {
+  "keyword": "ração hipoalergênica royal canin",
+  "category": "4_pets",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-13",
+   "2026-12-21"
+  ],
+  "volume": 170,
+  "cpc": 0.78,
+  "competition_index": 100,
+  "monthly": [
+   210,
+   210,
+   170,
+   260,
+   210,
+   210,
+   170,
+   170,
+   170,
+   170,
+   210,
+   140,
+   140,
+   210,
+   140,
+   210,
+   170,
+   210,
+   170,
+   170,
+   170,
+   170,
+   210,
+   210
+  ],
+  "growth": 1.13,
+  "last_seen": "2026-12-21",
+  "group": "canin hipoalergenica racao royal",
+  "components": {
+   "demand": 0.2,
+   "value": 0.1,
+   "growth": 0.59,
+   "gap": 0.33
+  },
+  "score": 7.7,
+  "pre_score": 23.3,
+  "weeks_seen": 2,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-21",
+   "results": 14,
+   "strong": 6,
+   "avg_rating": 4.52,
+   "median_votes": 852,
+   "top": [
+    {
+     "title": "Cobasi Augusta - São Paulo",
+     "category": "Loja de suprimentos para animais de estimação",
+     "rating": 4.6,
+     "votes": 5583,
+     "url": "https://www.cobasi.com.br/"
+    },
+    {
+     "title": "Mercearia do Animal",
+     "category": "Pet Shop",
+     "rating": 4.6,
+     "votes": 411,
+     "url": "http://www.merceariadoanimal.com.br/"
+    },
+    {
+     "title": "Petz Itaim",
+     "category": "Loja de suprimentos para animais de estimação",
+     "rating": 4.5,
+     "votes": 5124,
+     "url": null
+    },
+    {
+     "title": "Cobasi Tutóia - São Paulo",
+     "category": "Loja de suprimentos para animais de estimação",
+     "rating": 4.5,
+     "votes": 657,
+     "url": "https://www.cobasi.com.br/"
+    },
+    {
+     "title": "Petz Angélica",
+     "category": "Pet Shop",
+     "rating": 4.4,
+     "votes": 262,
+     "url": "https://www.petz.com.br/loja/petz-angelica"
+    },
+    {
+     "title": "Cobasi Eldorado - São Paulo",
+     "category": "Loja de suprimentos para animais de estimação",
+     "rating": 4.5,
+     "votes": 525,
+     "url": "https://www.cobasi.com.br/"
+    }
+   ]
+  },
+  "variants": [
+   "ração hipoalergenica royal canin"
+  ]
+ },
+ {
   "keyword": "buffet para eventos corporativos",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
@@ -42181,7 +44014,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 50,
   "cpc": 2.78,
@@ -42213,7 +44047,7 @@
    50
   ],
   "growth": 0.79,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "group": "cremacao pet valor",
   "components": {
    "demand": 0.0,
@@ -42223,7 +44057,7 @@
   },
   "score": 7.6,
   "pre_score": 33.1,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -42492,6 +44326,322 @@
    "curso inglês presencial",
    "cursos ingles presencial"
   ]
+ },
+ {
+  "keyword": "creche para cães",
+  "category": "4_pets",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-13",
+   "2026-12-21"
+  ],
+  "volume": 390,
+  "cpc": 0.7,
+  "competition_index": 53,
+  "monthly": [
+   590,
+   590,
+   720,
+   720,
+   480,
+   590,
+   390,
+   480,
+   480,
+   390,
+   590,
+   480,
+   260,
+   480,
+   320,
+   480,
+   480,
+   480,
+   260,
+   320,
+   390,
+   390,
+   320,
+   390
+  ],
+  "growth": 0.75,
+  "last_seen": "2026-12-21",
+  "group": "cae creche",
+  "components": {
+   "demand": 0.34,
+   "value": 0.06,
+   "growth": 0.29,
+   "gap": 0.37
+  },
+  "score": 7.5,
+  "pre_score": 20.4,
+  "weeks_seen": 2,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-21",
+   "results": 20,
+   "strong": 5,
+   "avg_rating": 4.75,
+   "median_votes": 62,
+   "top": [
+    {
+     "title": "Ponto Dog Creche e Hotel para Cães - Jardins",
+     "category": "Hotel para animais de estimação",
+     "rating": 4.9,
+     "votes": 94,
+     "url": null
+    },
+    {
+     "title": "Buddies Daycare & Hotel - JARDINS",
+     "category": "Hotel para animais de estimação",
+     "rating": 5,
+     "votes": 45,
+     "url": "https://www.buddiesdaycare.com.br/"
+    },
+    {
+     "title": "PET STAY Creche e Hotel para Cães - Jardins",
+     "category": "Serviço de creche",
+     "rating": 4.7,
+     "votes": 14,
+     "url": null
+    },
+    {
+     "title": "Hotel E Day Care/ Creche Para Cães Capim Limão",
+     "category": "Hotel para animais de estimação",
+     "rating": 4.5,
+     "votes": 48,
+     "url": "http://www.capimlimaorecreacao.com.br/"
+    },
+    {
+     "title": "Quintal do Toddy Hotelzinho Domiciliar & Creche Pet",
+     "category": "Hotel para animais de estimação",
+     "rating": 5,
+     "votes": 11,
+     "url": "https://www.instagram.com/quintaldotoddy?cplk=NWYyZDlrYTJsbnZv&utm_source=qr"
+    },
+    {
+     "title": "Vila Dog Creche e Hotel para Cães",
+     "category": "Hotel para animais de estimação",
+     "rating": 4.9,
+     "votes": 101,
+     "url": null
+    }
+   ]
+  },
+  "variants": [
+   "creche caes",
+   "creche cães",
+   "creche para caes"
+  ]
+ },
+ {
+  "keyword": "hospital 24h",
+  "category": "4_pets",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-13",
+   "2026-12-21"
+  ],
+  "volume": 110,
+  "cpc": 0.98,
+  "competition_index": 60,
+  "monthly": [
+   90,
+   90,
+   110,
+   140,
+   110,
+   90,
+   90,
+   110,
+   90,
+   110,
+   140,
+   140,
+   140,
+   110,
+   140,
+   110,
+   110,
+   90,
+   110,
+   140,
+   140,
+   90,
+   140,
+   90
+  ],
+  "growth": 0.82,
+  "last_seen": "2026-12-21",
+  "group": "24h hospital",
+  "components": {
+   "demand": 0.13,
+   "value": 0.19,
+   "growth": 0.36,
+   "gap": 0.37
+  },
+  "score": 7.5,
+  "pre_score": 20.3,
+  "weeks_seen": 2,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-21",
+   "results": 20,
+   "strong": 5,
+   "avg_rating": 3.97,
+   "median_votes": 389,
+   "top": [
+    {
+     "title": "Pronto Atendimento - Hospital Santa Catarina Paulista",
+     "category": "Pronto-socorro",
+     "rating": 2.8,
+     "votes": 252,
+     "url": "https://redesantacatarina.org.br/hospital/santacatarina-paulista/SitePages/default.aspx"
+    },
+    {
+     "title": "Hospital Vila Nova Star: Emergência Pediátrica, Pronto Atendimento Pediátrico, Urgência Pediátrica",
+     "category": "Hospital",
+     "rating": 4.6,
+     "votes": 1277,
+     "url": "https://www.rededorsaoluiz.com.br/star/vilanovastar"
+    },
+    {
+     "title": "Pronto Socorro Hospital Nove de Julho",
+     "category": "Hospital",
+     "rating": 3.3,
+     "votes": 213,
+     "url": "https://www.h9j.com.br/"
+    },
+    {
+     "title": "Hospital Veterinário 24 horas",
+     "category": "Hospital",
+     "rating": 4.6,
+     "votes": 5,
+     "url": null
+    },
+    {
+     "title": "Nouvet Centro Veterinário 24h",
+     "category": "Hospital Veterinário",
+     "rating": 4.5,
+     "votes": 345,
+     "url": "http://www.nouvet.com.br/"
+    },
+    {
+     "title": "Pronto Socorro 24 horas",
+     "category": "Dentista",
+     "rating": 3.6,
+     "votes": 71,
+     "url": "http://www.24hsdentista.com.br/"
+    }
+   ]
+  },
+  "variants": []
+ },
+ {
+  "keyword": "banho e tosa perto de mim barato",
+  "category": "4_pets",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-13",
+   "2026-12-21"
+  ],
+  "volume": 70,
+  "cpc": 0.83,
+  "competition_index": 84,
+  "monthly": [
+   70,
+   50,
+   50,
+   70,
+   50,
+   40,
+   50,
+   40,
+   50,
+   50,
+   40,
+   40,
+   40,
+   50,
+   70,
+   70,
+   90,
+   90,
+   70,
+   70,
+   70,
+   50,
+   90,
+   70
+  ],
+  "growth": 1.62,
+  "last_seen": "2026-12-21",
+  "group": "banho barato tosa",
+  "components": {
+   "demand": 0.06,
+   "value": 0.13,
+   "growth": 0.85,
+   "gap": 0.3
+  },
+  "score": 7.5,
+  "pre_score": 24.9,
+  "weeks_seen": 2,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-21",
+   "results": 20,
+   "strong": 7,
+   "avg_rating": 4.5,
+   "median_votes": 173,
+   "top": [
+    {
+     "title": "Lilu App",
+     "category": "Banho e tosa",
+     "rating": 3.6,
+     "votes": 19,
+     "url": null
+    },
+    {
+     "title": "Vilati Clínica & Petshop",
+     "category": "Banho e tosa",
+     "rating": 4.9,
+     "votes": 96,
+     "url": "https://linktr.ee/VilatiPetshop"
+    },
+    {
+     "title": "Pet Anjo Augusta",
+     "category": "Banho e tosa",
+     "rating": 4.5,
+     "votes": 74,
+     "url": "https://www.petanjo.com/"
+    },
+    {
+     "title": "Sampa Pet shop e clínica",
+     "category": "Banho e tosa",
+     "rating": 4.7,
+     "votes": 112,
+     "url": "https://www.instagram.com/sampa.pet/"
+    },
+    {
+     "title": "Encrenquinha's Pet Shop - Unidade Jd. América",
+     "category": "Pet Shop",
+     "rating": 4.7,
+     "votes": 247,
+     "url": "http://www.encrenquinhas.com.br/"
+    },
+    {
+     "title": "Centro de Saúde Animal Jardins",
+     "category": "Pet Shop",
+     "rating": 4.4,
+     "votes": 329,
+     "url": "https://petcare.com.br/o-csa-jardins-agora-e-pet-care-jardins/"
+    }
+   ]
+  },
+  "variants": []
  },
  {
   "keyword": "chaveiro fechadura eletronica",
@@ -42926,7 +45076,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 110,
   "cpc": 1.75,
@@ -42958,7 +45109,7 @@
    110
   ],
   "growth": 1.1,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "group": "dentista veterinario",
   "components": {
    "demand": 0.13,
@@ -42968,7 +45119,7 @@
   },
   "score": 7.2,
   "pre_score": 34.4,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -43024,6 +45175,214 @@
   "variants": [
    "veterinario dentista"
   ]
+ },
+ {
+  "keyword": "ração vet life hypoallergenic",
+  "category": "4_pets",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-13",
+   "2026-12-21"
+  ],
+  "volume": 110,
+  "cpc": 0.8,
+  "competition_index": 100,
+  "monthly": [
+   110,
+   140,
+   140,
+   110,
+   110,
+   110,
+   210,
+   170,
+   140,
+   140,
+   110,
+   110,
+   140,
+   170,
+   110,
+   90,
+   140,
+   140,
+   90,
+   110,
+   110,
+   110,
+   110,
+   140
+  ],
+  "growth": 1.0,
+  "last_seen": "2026-12-21",
+  "group": "hypoallergenic life racao vet",
+  "components": {
+   "demand": 0.13,
+   "value": 0.11,
+   "growth": 0.5,
+   "gap": 0.37
+  },
+  "score": 7.2,
+  "pre_score": 19.5,
+  "weeks_seen": 2,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-21",
+   "results": 20,
+   "strong": 5,
+   "avg_rating": 4.56,
+   "median_votes": 468,
+   "top": [
+    {
+     "title": "Cobasi Augusta - São Paulo",
+     "category": "Loja de suprimentos para animais de estimação",
+     "rating": 4.6,
+     "votes": 5583,
+     "url": "https://www.cobasi.com.br/"
+    },
+    {
+     "title": "Botica Pets Suplementos Alimentares para cães e gatos",
+     "category": "Loja de vitaminas e suplementos",
+     "rating": 5,
+     "votes": 24,
+     "url": "https://www.boticapets.com.br/"
+    },
+    {
+     "title": "Petz Itaim",
+     "category": "Pet Shop",
+     "rating": 4.5,
+     "votes": 5124,
+     "url": null
+    },
+    {
+     "title": "Mercearia do Animal",
+     "category": "Pet Shop",
+     "rating": 4.6,
+     "votes": 411,
+     "url": "http://www.merceariadoanimal.com.br/"
+    },
+    {
+     "title": "Cobasi Tutóia - São Paulo",
+     "category": "Loja de suprimentos para animais de estimação",
+     "rating": 4.5,
+     "votes": 657,
+     "url": "https://www.cobasi.com.br/"
+    },
+    {
+     "title": "Petz Angélica",
+     "category": "Pet Shop",
+     "rating": 4.4,
+     "votes": 262,
+     "url": "https://www.petz.com.br/loja/petz-angelica"
+    }
+   ]
+  },
+  "variants": []
+ },
+ {
+  "keyword": "fisioterapia canina",
+  "category": "4_pets",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-13",
+   "2026-12-21"
+  ],
+  "volume": 50,
+  "cpc": 1.66,
+  "competition_index": 97,
+  "monthly": [
+   50,
+   90,
+   50,
+   50,
+   70,
+   90,
+   50,
+   50,
+   90,
+   70,
+   70,
+   50,
+   30,
+   70,
+   40,
+   40,
+   90,
+   70,
+   50,
+   50,
+   30,
+   40,
+   40,
+   70
+  ],
+  "growth": 0.79,
+  "last_seen": "2026-12-21",
+  "group": "canina fisioterapia",
+  "components": {
+   "demand": 0.0,
+   "value": 0.39,
+   "growth": 0.33,
+   "gap": 0.3
+  },
+  "score": 7.2,
+  "pre_score": 24.2,
+  "weeks_seen": 2,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-21",
+   "results": 20,
+   "strong": 7,
+   "avg_rating": 4.84,
+   "median_votes": 92,
+   "top": [
+    {
+     "title": "Vet Therapy Reabilitação Animal Rebouças. Clínica de Fisioterapia Veterinária em Pinheiros",
+     "category": "Veterinário",
+     "rating": 4.8,
+     "votes": 132,
+     "url": "https://www.vetherapy.com.br/"
+    },
+    {
+     "title": "Fisio Care Pet Vila Mariana - Fisioterapia, Ortopedia, Neurologia, Ozonioterapia e Acupuntura Veterinária",
+     "category": "Veterinário",
+     "rating": 5,
+     "votes": 141,
+     "url": "https://fisiocarepet.com.br/unidades/vila-mariana-sp/?utm_source=gmn&utm_medium=unidade_vilamariana&utm_campaign=clin_reab"
+    },
+    {
+     "title": "Pet Care Hospital Veterinário - Unidade Jardins",
+     "category": "Hospital Veterinário",
+     "rating": 4.4,
+     "votes": 116,
+     "url": "https://petcare.com.br/unidades/sao-paulo/pet-care-jardins/"
+    },
+    {
+     "title": "CORA - Centro de Ortopedia e Reabilitação Animal",
+     "category": "Veterinário",
+     "rating": 4.8,
+     "votes": 131,
+     "url": "https://coraortopediaveterinaria.com.br/"
+    },
+    {
+     "title": "Pet care Ibirapuera",
+     "category": "Hospital Veterinário",
+     "rating": 4.1,
+     "votes": 430,
+     "url": "http://www.petcare.com.br/"
+    },
+    {
+     "title": "Ikigai Centro de Reabilitação Veterinária - Unidade Moema",
+     "category": "Veterinário",
+     "rating": 5,
+     "votes": 41,
+     "url": null
+    }
+   ]
+  },
+  "variants": []
  },
  {
   "keyword": "sofá pronta entrega",
@@ -43443,7 +45802,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 170,
   "cpc": 1.23,
@@ -43475,7 +45835,7 @@
    210
   ],
   "growth": 0.78,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "group": "odontologia veterinaria",
   "components": {
    "demand": 0.2,
@@ -43485,7 +45845,7 @@
   },
   "score": 7.0,
   "pre_score": 26.0,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "brand": false,
   "supply": {
    "checked": "2026-12-13",
@@ -43858,6 +46218,112 @@
    "buffet infantil zona norte sao paulo",
    "buffet na zona norte infantil",
    "buffet zona norte infantil"
+  ]
+ },
+ {
+  "keyword": "hospedagem para cachorro",
+  "category": "4_pets",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-13",
+   "2026-12-21"
+  ],
+  "volume": 70,
+  "cpc": 0.75,
+  "brand": false,
+  "competition_index": 72,
+  "monthly": [
+   210,
+   70,
+   90,
+   110,
+   110,
+   40,
+   50,
+   40,
+   50,
+   40,
+   50,
+   70,
+   170,
+   50,
+   50,
+   50,
+   50,
+   20,
+   70,
+   50,
+   50,
+   70,
+   40,
+   140
+  ],
+  "growth": 1.56,
+  "last_seen": "2026-12-21",
+  "group": "cachorro hospedagem",
+  "components": {
+   "demand": 0.06,
+   "value": 0.09,
+   "growth": 0.82,
+   "gap": 0.3
+  },
+  "score": 6.8,
+  "pre_score": 22.6,
+  "weeks_seen": 2,
+  "supply": {
+   "checked": "2026-12-21",
+   "results": 20,
+   "strong": 7,
+   "avg_rating": 4.84,
+   "median_votes": 65,
+   "top": [
+    {
+     "title": "Ponto Dog Creche e Hotel para Cães - Jardins",
+     "category": "Hotel para animais de estimação",
+     "rating": 4.9,
+     "votes": 94,
+     "url": null
+    },
+    {
+     "title": "Buddies Daycare & Hotel - JARDINS",
+     "category": "Hotel para animais de estimação",
+     "rating": 5,
+     "votes": 45,
+     "url": "https://www.buddiesdaycare.com.br/"
+    },
+    {
+     "title": "PetVitallity",
+     "category": "Hotel para animais de estimação",
+     "rating": 4.6,
+     "votes": 37,
+     "url": null
+    },
+    {
+     "title": "Quintal do Toddy Hotelzinho Domiciliar & Creche Pet",
+     "category": "Hotel para animais de estimação",
+     "rating": 5,
+     "votes": 11,
+     "url": "https://www.instagram.com/quintaldotoddy?cplk=NWYyZDlrYTJsbnZv&utm_source=qr"
+    },
+    {
+     "title": "Guardião das patinhas - hospedagem pet, passeios para cachorro, daycare e pet sitter.",
+     "category": "Hotel para animais de estimação",
+     "rating": 5,
+     "votes": 74,
+     "url": "https://www.guardiaodaspatinhas.com/"
+    },
+    {
+     "title": "Hospedaria de Cães",
+     "category": "Hotel para animais de estimação",
+     "rating": 4.7,
+     "votes": 140,
+     "url": "http://hospedariadecaes.com.br/"
+    }
+   ]
+  },
+  "variants": [
+   "hospedagem cachorro"
   ]
  },
  {
@@ -44721,7 +47187,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-21"
   ],
   "volume": 50,
   "cpc": 0.83,
@@ -44754,7 +47221,7 @@
    50
   ],
   "growth": 1.91,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "group": "cobasi spet",
   "components": {
    "demand": 0.0,
@@ -44764,7 +47231,7 @@
   },
   "score": 6.3,
   "pre_score": 25.2,
-  "weeks_seen": 1,
+  "weeks_seen": 2,
   "supply": {
    "checked": "2026-12-13",
    "results": 20,
@@ -45974,6 +48441,110 @@
   "variants": [
    "barbeiro perto de mim"
   ]
+ },
+ {
+  "keyword": "bicho amigo pet shop",
+  "category": "4_pets",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-13",
+   "2026-12-21"
+  ],
+  "volume": 170,
+  "cpc": 0.84,
+  "competition_index": 6,
+  "monthly": [
+   40,
+   40,
+   40,
+   90,
+   90,
+   70,
+   110,
+   110,
+   90,
+   140,
+   210,
+   170,
+   320,
+   210,
+   140,
+   140,
+   140,
+   170,
+   170,
+   210,
+   170,
+   170,
+   170,
+   210
+  ],
+  "growth": 1.06,
+  "last_seen": "2026-12-21",
+  "group": "amigo bicho pet shop",
+  "components": {
+   "demand": 0.2,
+   "value": 0.13,
+   "growth": 0.54,
+   "gap": 0.23
+  },
+  "score": 5.4,
+  "pre_score": 23.7,
+  "weeks_seen": 2,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-21",
+   "results": 20,
+   "strong": 10,
+   "avg_rating": 4.58,
+   "median_votes": 155,
+   "top": [
+    {
+     "title": "Bicho Chic Pet Shop",
+     "category": "Pet Shop",
+     "rating": 4.4,
+     "votes": 56,
+     "url": "http://www.bichochic.com.br/"
+    },
+    {
+     "title": "Ratti Vet Ipiranga",
+     "category": "Veterinário",
+     "rating": 5,
+     "votes": 103,
+     "url": "https://rattivet.my.canva.site/"
+    },
+    {
+     "title": "Bicho de Cidade",
+     "category": "Pet Shop",
+     "rating": 4.5,
+     "votes": 87,
+     "url": null
+    },
+    {
+     "title": "Amigos Pet da Vila",
+     "category": "Pet Shop",
+     "rating": 4.7,
+     "votes": 139,
+     "url": "https://amigospetdavila.com.br/"
+    },
+    {
+     "title": "Bon´s de Bicho - Pet Shop, Atendimento Veterinário, Hotel e Day Care",
+     "category": "Banho e tosa",
+     "rating": 4.5,
+     "votes": 129,
+     "url": "https://www.petbomdebicho.com.br/"
+    },
+    {
+     "title": "PET SHOP DOS AMIGOS",
+     "category": "Pet Shop",
+     "rating": 5,
+     "votes": 22,
+     "url": "https://www.facebook.com/petdosamigos/"
+    }
+   ]
+  },
+  "variants": []
  },
  {
   "keyword": "melhor colchao de solteiro",

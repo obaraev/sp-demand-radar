@@ -413,6 +413,13 @@
   "growth": 1.08
  },
  {
+  "keyword": "tosa spitz alemão",
+  "category": "4_pets",
+  "volume": 260,
+  "cpc": 0.62,
+  "growth": 1.08
+ },
+ {
   "keyword": "concierge bradesco",
   "category": "7_auto_servicos",
   "volume": 260,
@@ -460,6 +467,13 @@
   "volume": 210,
   "cpc": 0.95,
   "growth": 1.31
+ },
+ {
+  "keyword": "pet popular vila alpina",
+  "category": "4_pets",
+  "volume": 210,
+  "cpc": 0.71,
+  "growth": 0.94
  },
  {
   "keyword": "cart blindagens",
@@ -623,6 +637,13 @@
   "growth": 3.55
  },
  {
+  "keyword": "vet pet center",
+  "category": "4_pets",
+  "volume": 110,
+  "cpc": 0.96,
+  "growth": 0.88
+ },
+ {
   "keyword": "rb blindagem",
   "category": "7_auto_servicos",
   "volume": 110,
@@ -691,6 +712,13 @@
   "volume": 90,
   "cpc": 1.34,
   "growth": 0.92
+ },
+ {
+  "keyword": "veterinária anchieta 24 horas",
+  "category": "4_pets",
+  "volume": 90,
+  "cpc": 0.99,
+  "growth": 1.11
  },
  {
   "keyword": "espaço buffet são paulo",
@@ -791,6 +819,13 @@
   "growth": 0.79
  },
  {
+  "keyword": "pet shop rebelo",
+  "category": "4_pets",
+  "volume": 50,
+  "cpc": 1.29,
+  "growth": 0.82
+ },
+ {
   "keyword": "truffi blindagem",
   "category": "7_auto_servicos",
   "volume": 50,
@@ -831,5 +866,12 @@
   "volume": 50,
   "cpc": 3.37,
   "growth": 0.93
+ },
+ {
+  "keyword": "ração guabi obesos",
+  "category": "4_pets",
+  "volume": 50,
+  "cpc": 0.78,
+  "growth": 1.31
  }
 ]

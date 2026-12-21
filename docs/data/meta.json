@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-20T15:18Z",
+ "updated": "2026-12-21T19:12Z",
  "mock": false,
- "category_today": "3_educacao_criancas",
+ "category_today": "4_pets",
  "status": "ok",
  "keywords_tracked": 3688,
- "supply_checked": 1539,
- "spend_month": 3.46,
+ "supply_checked": 1585,
+ "spend_month": 3.61,
  "budget_month": 15,
  "spend_by_month": {
-  "2026-12": 3.456
+  "2026-12": 3.606
  },
  "categories": [
   "1_casa_reforma",
@@ -184,6 +184,17 @@
     "3_educacao_criancas: 7527 suggestions, 400 kept after filters, 0 unadvertised",
     "supply check failed for 'recreação infantil para festas': Task error 40102: No Search Results.",
     "3_educacao_criancas: supply checks done: 29"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "category": "4_pets",
+   "status": "ok",
+   "cost": 0.15,
+   "log": [
+    "run 2026-12-21T19:09:53Z",
+    "4_pets: 8744 suggestions, 264 kept after filters, 3 unadvertised",
+    "4_pets: supply checks done: 30"
    ]
   }
  ]
