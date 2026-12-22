@@ -175,10 +175,22 @@
     "4_pets: 8744 suggestions, 264 kept after filters, 3 unadvertised",
     "4_pets: supply checks done: 30"
    ]
+  },
+  {
+   "date": "2026-12-22",
+   "category": "5_comida_eventos",
+   "status": "ok",
+   "cost": 0.19,
+   "log": [
+    "run 2026-12-22T16:56:16Z",
+    "5_comida_eventos: 14154 suggestions, 400 kept after filters, 182 unadvertised",
+    "supply check failed for 'buffet para eventos': Task error 40102: No Search Results.",
+    "5_comida_eventos: supply checks done: 29"
+   ]
   }
  ],
  "spend": {
-  "2026-12": 3.606
+  "2026-12": 3.796
  },
  "location_code": 1001773
 }

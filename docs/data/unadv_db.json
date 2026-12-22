@@ -866,7 +866,8 @@
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 60500,
   "cpc": 0.06,
@@ -898,14 +899,66 @@
    60500
   ],
   "growth": 1.14,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22",
+  "supply": {
+   "checked": "2026-12-22",
+   "results": 20,
+   "strong": 5,
+   "avg_rating": 4.45,
+   "median_votes": 5187,
+   "top": [
+    {
+     "title": "Outback Steakhouse",
+     "category": "Restaurante de carne",
+     "rating": 4.6,
+     "votes": 15094,
+     "url": "https://www.outback.com.br/"
+    },
+    {
+     "title": "Restaurante Outback Steakhouse",
+     "category": "Restaurante de carne",
+     "rating": 4.4,
+     "votes": 911,
+     "url": "https://www.outback.com.br/"
+    },
+    {
+     "title": "Restaurante Outback Steakhouse",
+     "category": "Restaurante de carne",
+     "rating": 4.2,
+     "votes": 1085,
+     "url": "https://www.outback.com.br/"
+    },
+    {
+     "title": "Outback Steakhouse",
+     "category": "Restaurante de carne",
+     "rating": 4.4,
+     "votes": 5994,
+     "url": "https://www.outback.com.br/"
+    },
+    {
+     "title": "Shopping Eldorado Outback",
+     "category": "Restaurante de carne",
+     "rating": 4.5,
+     "votes": 9446,
+     "url": "https://www.outback.com.br/"
+    },
+    {
+     "title": "Outback Steakhouse Shopping Frei Caneca",
+     "category": "Restaurante de carne",
+     "rating": 4.5,
+     "votes": 4380,
+     "url": "https://www.outback.com.br/"
+    }
+   ]
+  }
  },
  "restaurante da fazenda": {
   "keyword": "restaurante da fazenda",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 33100,
   "cpc": 0.18,
@@ -937,14 +990,66 @@
    33100
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22",
+  "supply": {
+   "checked": "2026-12-22",
+   "results": 10,
+   "strong": 3,
+   "avg_rating": 4.37,
+   "median_votes": 1264,
+   "top": [
+    {
+     "title": "Restaurante da Fazenda",
+     "category": "Restaurante brasileiro",
+     "rating": 4.5,
+     "votes": 9673,
+     "url": "https://www.instagram.com/restaurantefazendasaopaulo/"
+    },
+    {
+     "title": "Restaurante da Fazenda",
+     "category": "Restaurante self-service",
+     "rating": 4.4,
+     "votes": 5679,
+     "url": "https://instagram.com/restaurantedafazendavp?igshid=YmMyMTA2M2Y="
+    },
+    {
+     "title": "Fazenda Churrascada Água Branca",
+     "category": "Churrascaria",
+     "rating": 4.7,
+     "votes": 1692,
+     "url": "https://www.fazendachurrascada.com.br/"
+    },
+    {
+     "title": "Fazenda Churrascada",
+     "category": "Restaurante de carne",
+     "rating": 4.6,
+     "votes": 8798,
+     "url": "https://www.fazendachurrascada.com.br/"
+    },
+    {
+     "title": "A Fazenda Grill",
+     "category": "Restaurante",
+     "rating": 4.3,
+     "votes": 42,
+     "url": null
+    },
+    {
+     "title": "Fazenda Steakhouse",
+     "category": "Restaurante brasileiro",
+     "rating": 3.7,
+     "votes": 3,
+     "url": "https://fazendasteakhouse.com.br/"
+    }
+   ]
+  }
  },
  "bosco restaurante": {
   "keyword": "bosco restaurante",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 18100,
   "cpc": 0.21,
@@ -976,14 +1081,31 @@
    14800
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22",
+  "supply": {
+   "checked": "2026-12-22",
+   "results": 1,
+   "strong": 0,
+   "avg_rating": 4.5,
+   "median_votes": 1964,
+   "top": [
+    {
+     "title": "Bosco Restaurante",
+     "category": "Restaurante italiano",
+     "rating": 4.5,
+     "votes": 1964,
+     "url": "https://instagram.com/bosco.restaurante?utm_medium=copy_link"
+    }
+   ]
+  }
  },
  "point do gordao": {
   "keyword": "point do gordao",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 18100,
   "cpc": 0.11,
@@ -1015,14 +1137,66 @@
    22200
   ],
   "growth": 1.41,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22",
+  "supply": {
+   "checked": "2026-12-22",
+   "results": 6,
+   "strong": 0,
+   "avg_rating": 4.47,
+   "median_votes": 2632,
+   "top": [
+    {
+     "title": "Point do Gordão - Jabaquara",
+     "category": "Restaurante",
+     "rating": 4.5,
+     "votes": 3089,
+     "url": null
+    },
+    {
+     "title": "Point do Gordão Unid. Mooca",
+     "category": "Restaurante",
+     "rating": 4.1,
+     "votes": 5234,
+     "url": null
+    },
+    {
+     "title": "Point do Gordão - Ipiranga",
+     "category": "Churrascaria",
+     "rating": 4.4,
+     "votes": 4631,
+     "url": null
+    },
+    {
+     "title": "Point do Gordão",
+     "category": "Restaurante",
+     "rating": 4.3,
+     "votes": 2099,
+     "url": null
+    },
+    {
+     "title": "Point do Gordão - São Caetano",
+     "category": "Restaurante brasileiro",
+     "rating": 4.5,
+     "votes": 2175,
+     "url": "http://instagram.com/pointdogordaosp"
+    },
+    {
+     "title": "GORDAO",
+     "category": "Restaurante",
+     "rating": 5,
+     "votes": 3,
+     "url": null
+    }
+   ]
+  }
  },
  "a casa do porco bar": {
   "keyword": "a casa do porco bar",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 14800,
   "cpc": 0.19,
@@ -1054,14 +1228,31 @@
    14800
   ],
   "growth": 0.87,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22",
+  "supply": {
+   "checked": "2026-12-22",
+   "results": 1,
+   "strong": 0,
+   "avg_rating": 4.4,
+   "median_votes": 15330,
+   "top": [
+    {
+     "title": "A Casa do Porco Bar",
+     "category": "Restaurante brasileiro",
+     "rating": 4.4,
+     "votes": 15330,
+     "url": "https://reservation-widget.tagme.com.br/smartlink/616efc96ffe80e0011e599d8"
+    }
+   ]
+  }
  },
  "paparoto cucina": {
   "keyword": "paparoto cucina",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 14800,
   "cpc": 0.23,
@@ -1093,14 +1284,38 @@
    14800
   ],
   "growth": 0.94,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22",
+  "supply": {
+   "checked": "2026-12-22",
+   "results": 2,
+   "strong": 2,
+   "avg_rating": 4.8,
+   "median_votes": 4153,
+   "top": [
+    {
+     "title": "Paparoto Cucina",
+     "category": "Restaurante italiano",
+     "rating": 4.7,
+     "votes": 3721,
+     "url": "https://www.instagram.com/paparotocucina/"
+    },
+    {
+     "title": "Paparoto Cucina - Pinheiros",
+     "category": "Restaurante italiano",
+     "rating": 4.9,
+     "votes": 4585,
+     "url": "https://linktr.ee/paparotocucina?utm_source=linktree_profile_share&ltsid=b01e2114-ff09-424b-96c9-fba87c9ed612"
+    }
+   ]
+  }
  },
  "cardapio outback": {
   "keyword": "cardapio outback",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 12100,
   "cpc": 0.08,
@@ -1132,14 +1347,66 @@
    9900
   ],
   "growth": 0.82,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22",
+  "supply": {
+   "checked": "2026-12-22",
+   "results": 20,
+   "strong": 5,
+   "avg_rating": 4.45,
+   "median_votes": 5187,
+   "top": [
+    {
+     "title": "Outback Steakhouse",
+     "category": "Restaurante de carne",
+     "rating": 4.6,
+     "votes": 15094,
+     "url": "https://www.outback.com.br/"
+    },
+    {
+     "title": "Restaurante Outback Steakhouse",
+     "category": "Restaurante de carne",
+     "rating": 4.4,
+     "votes": 911,
+     "url": "https://www.outback.com.br/"
+    },
+    {
+     "title": "Shopping Eldorado Outback",
+     "category": "Restaurante de carne",
+     "rating": 4.5,
+     "votes": 9446,
+     "url": "https://www.outback.com.br/"
+    },
+    {
+     "title": "Outback Steakhouse Shopping Frei Caneca",
+     "category": "Restaurante de carne",
+     "rating": 4.5,
+     "votes": 4380,
+     "url": "https://www.outback.com.br/"
+    },
+    {
+     "title": "Outback Steakhouse",
+     "category": "Restaurante de carne",
+     "rating": 4.4,
+     "votes": 5994,
+     "url": "https://www.outback.com.br/"
+    },
+    {
+     "title": "Restaurante Outback Steakhouse",
+     "category": "Restaurante de carne",
+     "rating": 4.2,
+     "votes": 1085,
+     "url": "https://www.outback.com.br/"
+    }
+   ]
+  }
  },
  "cardápio outback": {
   "keyword": "cardápio outback",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 12100,
   "cpc": 0.08,
@@ -1171,14 +1438,66 @@
    9900
   ],
   "growth": 0.82,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22",
+  "supply": {
+   "checked": "2026-12-22",
+   "results": 20,
+   "strong": 5,
+   "avg_rating": 4.45,
+   "median_votes": 5187,
+   "top": [
+    {
+     "title": "Outback Steakhouse",
+     "category": "Restaurante de carne",
+     "rating": 4.6,
+     "votes": 15094,
+     "url": "https://www.outback.com.br/"
+    },
+    {
+     "title": "Restaurante Outback Steakhouse",
+     "category": "Restaurante de carne",
+     "rating": 4.4,
+     "votes": 911,
+     "url": "https://www.outback.com.br/"
+    },
+    {
+     "title": "Shopping Eldorado Outback",
+     "category": "Restaurante de carne",
+     "rating": 4.5,
+     "votes": 9446,
+     "url": "https://www.outback.com.br/"
+    },
+    {
+     "title": "Outback Steakhouse Shopping Frei Caneca",
+     "category": "Restaurante de carne",
+     "rating": 4.5,
+     "votes": 4380,
+     "url": "https://www.outback.com.br/"
+    },
+    {
+     "title": "Outback Steakhouse",
+     "category": "Restaurante de carne",
+     "rating": 4.4,
+     "votes": 5994,
+     "url": "https://www.outback.com.br/"
+    },
+    {
+     "title": "Restaurante Outback Steakhouse",
+     "category": "Restaurante de carne",
+     "rating": 4.2,
+     "votes": 1085,
+     "url": "https://www.outback.com.br/"
+    }
+   ]
+  }
  },
  "restaurantes shopping morumbi": {
   "keyword": "restaurantes shopping morumbi",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 12100,
   "cpc": 0.22,
@@ -1210,14 +1529,66 @@
    12100
   ],
   "growth": 1.7,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22",
+  "supply": {
+   "checked": "2026-12-22",
+   "results": 20,
+   "strong": 7,
+   "avg_rating": 4.47,
+   "median_votes": 1014,
+   "top": [
+    {
+     "title": "Fogo de Chão Morumbi",
+     "category": "Churrascaria",
+     "rating": 4.9,
+     "votes": 29283,
+     "url": "https://fogodechao.com.br/"
+    },
+    {
+     "title": "Zucco Cucina",
+     "category": "Restaurante italiano",
+     "rating": 4.8,
+     "votes": 8975,
+     "url": "https://cucina.zucco.com.br/"
+    },
+    {
+     "title": "Da Marino - Morumbi",
+     "category": "Restaurante italiano",
+     "rating": 4.8,
+     "votes": 1362,
+     "url": "https://www.alifenino.com.br/restaurante-da-marino/"
+    },
+    {
+     "title": "Fuoco e Farina",
+     "category": "Restaurante italiano",
+     "rating": 4.5,
+     "votes": 256,
+     "url": null
+    },
+    {
+     "title": "Pobre Juan Morumbi Shopping",
+     "category": "Restaurante",
+     "rating": 4.5,
+     "votes": 2349,
+     "url": "http://www.pobrejuan.com.br/"
+    },
+    {
+     "title": "Olive Garden",
+     "category": "Restaurante italiano",
+     "rating": 4.6,
+     "votes": 15908,
+     "url": "http://www.olivegardenbr.com.br/"
+    }
+   ]
+  }
  },
  "shopping morumbi restaurantes": {
   "keyword": "shopping morumbi restaurantes",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 12100,
   "cpc": 0.22,
@@ -1249,14 +1620,66 @@
    12100
   ],
   "growth": 1.7,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22",
+  "supply": {
+   "checked": "2026-12-22",
+   "results": 20,
+   "strong": 7,
+   "avg_rating": 4.47,
+   "median_votes": 1014,
+   "top": [
+    {
+     "title": "Fogo de Chão Morumbi",
+     "category": "Churrascaria",
+     "rating": 4.9,
+     "votes": 29283,
+     "url": "https://fogodechao.com.br/"
+    },
+    {
+     "title": "Zucco Cucina",
+     "category": "Restaurante italiano",
+     "rating": 4.8,
+     "votes": 8975,
+     "url": "https://cucina.zucco.com.br/"
+    },
+    {
+     "title": "Da Marino - Morumbi",
+     "category": "Restaurante italiano",
+     "rating": 4.8,
+     "votes": 1362,
+     "url": "https://www.alifenino.com.br/restaurante-da-marino/"
+    },
+    {
+     "title": "Fuoco e Farina",
+     "category": "Restaurante italiano",
+     "rating": 4.5,
+     "votes": 256,
+     "url": null
+    },
+    {
+     "title": "Pobre Juan Morumbi Shopping",
+     "category": "Restaurante",
+     "rating": 4.5,
+     "votes": 2349,
+     "url": "http://www.pobrejuan.com.br/"
+    },
+    {
+     "title": "Olive Garden",
+     "category": "Restaurante italiano",
+     "rating": 4.6,
+     "votes": 15908,
+     "url": "http://www.olivegardenbr.com.br/"
+    }
+   ]
+  }
  },
  "outback cardápio": {
   "keyword": "outback cardápio",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 9900,
   "cpc": 0.05,
@@ -1288,14 +1711,66 @@
    8100
   ],
   "growth": 0.88,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22",
+  "supply": {
+   "checked": "2026-12-22",
+   "results": 20,
+   "strong": 5,
+   "avg_rating": 4.45,
+   "median_votes": 5187,
+   "top": [
+    {
+     "title": "Outback Steakhouse",
+     "category": "Restaurante de carne",
+     "rating": 4.6,
+     "votes": 15094,
+     "url": "https://www.outback.com.br/"
+    },
+    {
+     "title": "Restaurante Outback Steakhouse",
+     "category": "Restaurante de carne",
+     "rating": 4.4,
+     "votes": 911,
+     "url": "https://www.outback.com.br/"
+    },
+    {
+     "title": "Shopping Eldorado Outback",
+     "category": "Restaurante de carne",
+     "rating": 4.5,
+     "votes": 9446,
+     "url": "https://www.outback.com.br/"
+    },
+    {
+     "title": "Outback Steakhouse Shopping Frei Caneca",
+     "category": "Restaurante de carne",
+     "rating": 4.5,
+     "votes": 4380,
+     "url": "https://www.outback.com.br/"
+    },
+    {
+     "title": "Outback Steakhouse",
+     "category": "Restaurante de carne",
+     "rating": 4.4,
+     "votes": 5994,
+     "url": "https://www.outback.com.br/"
+    },
+    {
+     "title": "Restaurante Outback Steakhouse",
+     "category": "Restaurante de carne",
+     "rating": 4.2,
+     "votes": 1085,
+     "url": "https://www.outback.com.br/"
+    }
+   ]
+  }
  },
  "cardápio do outback": {
   "keyword": "cardápio do outback",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 9900,
   "cpc": 0.05,
@@ -1327,14 +1802,66 @@
    8100
   ],
   "growth": 0.88,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22",
+  "supply": {
+   "checked": "2026-12-22",
+   "results": 20,
+   "strong": 5,
+   "avg_rating": 4.45,
+   "median_votes": 5187,
+   "top": [
+    {
+     "title": "Outback Steakhouse",
+     "category": "Restaurante de carne",
+     "rating": 4.6,
+     "votes": 15094,
+     "url": "https://www.outback.com.br/"
+    },
+    {
+     "title": "Restaurante Outback Steakhouse",
+     "category": "Restaurante de carne",
+     "rating": 4.4,
+     "votes": 911,
+     "url": "https://www.outback.com.br/"
+    },
+    {
+     "title": "Shopping Eldorado Outback",
+     "category": "Restaurante de carne",
+     "rating": 4.5,
+     "votes": 9446,
+     "url": "https://www.outback.com.br/"
+    },
+    {
+     "title": "Outback Steakhouse Shopping Frei Caneca",
+     "category": "Restaurante de carne",
+     "rating": 4.5,
+     "votes": 4380,
+     "url": "https://www.outback.com.br/"
+    },
+    {
+     "title": "Outback Steakhouse",
+     "category": "Restaurante de carne",
+     "rating": 4.4,
+     "votes": 5994,
+     "url": "https://www.outback.com.br/"
+    },
+    {
+     "title": "Restaurante Outback Steakhouse",
+     "category": "Restaurante de carne",
+     "rating": 4.2,
+     "votes": 1085,
+     "url": "https://www.outback.com.br/"
+    }
+   ]
+  }
  },
  "casa do porco": {
   "keyword": "casa do porco",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 9900,
   "cpc": 0.23,
@@ -1366,14 +1893,38 @@
    9900
   ],
   "growth": 0.77,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22",
+  "supply": {
+   "checked": "2026-12-22",
+   "results": 2,
+   "strong": 0,
+   "avg_rating": 4.55,
+   "median_votes": 7702,
+   "top": [
+    {
+     "title": "A Casa do Porco Bar",
+     "category": "Restaurante brasileiro",
+     "rating": 4.4,
+     "votes": 15330,
+     "url": "https://reservation-widget.tagme.com.br/smartlink/616efc96ffe80e0011e599d8"
+    },
+    {
+     "title": "A Casa do Porco Lab",
+     "category": "Restaurante brasileiro",
+     "rating": 4.7,
+     "votes": 75,
+     "url": "https://acasadoporco.com.br/"
+    }
+   ]
+  }
  },
  "a casa do porco": {
   "keyword": "a casa do porco",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 9900,
   "cpc": 0.23,
@@ -1405,14 +1956,38 @@
    9900
   ],
   "growth": 0.77,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22",
+  "supply": {
+   "checked": "2026-12-22",
+   "results": 2,
+   "strong": 0,
+   "avg_rating": 4.55,
+   "median_votes": 7702,
+   "top": [
+    {
+     "title": "A Casa do Porco Bar",
+     "category": "Restaurante brasileiro",
+     "rating": 4.4,
+     "votes": 15330,
+     "url": "https://reservation-widget.tagme.com.br/smartlink/616efc96ffe80e0011e599d8"
+    },
+    {
+     "title": "A Casa do Porco Lab",
+     "category": "Restaurante brasileiro",
+     "rating": 4.7,
+     "votes": 75,
+     "url": "https://acasadoporco.com.br/"
+    }
+   ]
+  }
  },
  "restaurante casa do porco": {
   "keyword": "restaurante casa do porco",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 9900,
   "cpc": 0.23,
@@ -1444,14 +2019,31 @@
    9900
   ],
   "growth": 0.77,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22",
+  "supply": {
+   "checked": "2026-12-22",
+   "results": 1,
+   "strong": 0,
+   "avg_rating": 4.4,
+   "median_votes": 15330,
+   "top": [
+    {
+     "title": "A Casa do Porco Bar",
+     "category": "Restaurante brasileiro",
+     "rating": 4.4,
+     "votes": 15330,
+     "url": "https://reservation-widget.tagme.com.br/smartlink/616efc96ffe80e0011e599d8"
+    }
+   ]
+  }
  },
  "abbraccio restaurante": {
   "keyword": "abbraccio restaurante",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 8100,
   "cpc": 0.08,
@@ -1483,14 +2075,59 @@
    22200
   ],
   "growth": 3.55,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22",
+  "supply": {
+   "checked": "2026-12-22",
+   "results": 5,
+   "strong": 1,
+   "avg_rating": 4.46,
+   "median_votes": 3316,
+   "top": [
+    {
+     "title": "Restaurante Abbraccio",
+     "category": "Restaurante italiano",
+     "rating": 4.4,
+     "votes": 3316,
+     "url": "https://www.abbraccio.com.br/"
+    },
+    {
+     "title": "Abbraccio Restaurante",
+     "category": "Restaurante",
+     "rating": 4.6,
+     "votes": 766,
+     "url": "https://www.abbracciorestaurante.com.br/"
+    },
+    {
+     "title": "Restaurante Abbraccio",
+     "category": "Restaurante italiano",
+     "rating": 4.5,
+     "votes": 4346,
+     "url": "https://www.abbraccio.com.br/"
+    },
+    {
+     "title": "Abbraccio Restaurante",
+     "category": "Restaurante",
+     "rating": 4.3,
+     "votes": 662,
+     "url": "http://www.abbracciorestaurante.com.br/"
+    },
+    {
+     "title": "Abbraccio",
+     "category": "Restaurante italiano",
+     "rating": 4.5,
+     "votes": 5045,
+     "url": "https://www.abbraccio.com.br/"
+    }
+   ]
+  }
  },
  "restaurante fazenda": {
   "keyword": "restaurante fazenda",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 6600,
   "cpc": 0.17,
@@ -1522,14 +2159,66 @@
    6600
   ],
   "growth": 0.93,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22",
+  "supply": {
+   "checked": "2026-12-22",
+   "results": 10,
+   "strong": 3,
+   "avg_rating": 4.37,
+   "median_votes": 1264,
+   "top": [
+    {
+     "title": "Restaurante da Fazenda",
+     "category": "Restaurante brasileiro",
+     "rating": 4.5,
+     "votes": 9673,
+     "url": "https://www.instagram.com/restaurantefazendasaopaulo/"
+    },
+    {
+     "title": "Restaurante da Fazenda",
+     "category": "Restaurante self-service",
+     "rating": 4.4,
+     "votes": 5679,
+     "url": "https://instagram.com/restaurantedafazendavp?igshid=YmMyMTA2M2Y="
+    },
+    {
+     "title": "Fazenda Churrascada Água Branca",
+     "category": "Churrascaria",
+     "rating": 4.7,
+     "votes": 1692,
+     "url": "https://www.fazendachurrascada.com.br/"
+    },
+    {
+     "title": "Fazenda Churrascada",
+     "category": "Restaurante de carne",
+     "rating": 4.6,
+     "votes": 8798,
+     "url": "https://www.fazendachurrascada.com.br/"
+    },
+    {
+     "title": "A Fazenda Grill",
+     "category": "Restaurante",
+     "rating": 4.3,
+     "votes": 42,
+     "url": null
+    },
+    {
+     "title": "Fazenda Steakhouse",
+     "category": "Restaurante brasileiro",
+     "rating": 3.7,
+     "votes": 3,
+     "url": "https://fazendasteakhouse.com.br/"
+    }
+   ]
+  }
  },
  "restaurantes shopping eldorado": {
   "keyword": "restaurantes shopping eldorado",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 6600,
   "cpc": 0.1,
@@ -1561,14 +2250,66 @@
    6600
   ],
   "growth": 0.87,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22",
+  "supply": {
+   "checked": "2026-12-22",
+   "results": 20,
+   "strong": 7,
+   "avg_rating": 4.51,
+   "median_votes": 1629,
+   "top": [
+    {
+     "title": "Ninetto Trattoria",
+     "category": "Restaurante italiano",
+     "rating": 4.9,
+     "votes": 6738,
+     "url": "https://www.alifenino.com.br/resturante-ninetto-cucina/"
+    },
+    {
+     "title": "Coco Bambu - Eldorado",
+     "category": "Restaurante",
+     "rating": 4.8,
+     "votes": 12459,
+     "url": "http://www.cocobambu.com/"
+    },
+    {
+     "title": "Restaurante Ibiza",
+     "category": "Restaurante brasileiro",
+     "rating": 4.4,
+     "votes": 1508,
+     "url": "https://institucional.shoppingeldorado.com.br/lojas/ibiza.htm"
+    },
+    {
+     "title": "Pecorino Bar & Trattoria Eldorado: Massas, Risoto, Pizza, Vinho, Delivery SP",
+     "category": "Restaurante italiano",
+     "rating": 4.3,
+     "votes": 1895,
+     "url": "https://www.pecorino.com.br/"
+    },
+    {
+     "title": "Almanara - Shopping Eldorado",
+     "category": "Restaurante do Oriente Médio",
+     "rating": 4.5,
+     "votes": 2330,
+     "url": "http://www.almanara.com.br/"
+    },
+    {
+     "title": "La guapa",
+     "category": "Restaurante",
+     "rating": 4.6,
+     "votes": 375,
+     "url": "https://www.laguapa.com.br/"
+    }
+   ]
+  }
  },
  "shopping eldorado restaurantes": {
   "keyword": "shopping eldorado restaurantes",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 6600,
   "cpc": 0.1,
@@ -1600,14 +2341,66 @@
    6600
   ],
   "growth": 0.87,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22",
+  "supply": {
+   "checked": "2026-12-22",
+   "results": 20,
+   "strong": 7,
+   "avg_rating": 4.51,
+   "median_votes": 1629,
+   "top": [
+    {
+     "title": "Ninetto Trattoria",
+     "category": "Restaurante italiano",
+     "rating": 4.9,
+     "votes": 6738,
+     "url": "https://www.alifenino.com.br/resturante-ninetto-cucina/"
+    },
+    {
+     "title": "Coco Bambu - Eldorado",
+     "category": "Restaurante",
+     "rating": 4.8,
+     "votes": 12459,
+     "url": "http://www.cocobambu.com/"
+    },
+    {
+     "title": "Restaurante Ibiza",
+     "category": "Restaurante brasileiro",
+     "rating": 4.4,
+     "votes": 1508,
+     "url": "https://institucional.shoppingeldorado.com.br/lojas/ibiza.htm"
+    },
+    {
+     "title": "Pecorino Bar & Trattoria Eldorado: Massas, Risoto, Pizza, Vinho, Delivery SP",
+     "category": "Restaurante italiano",
+     "rating": 4.3,
+     "votes": 1895,
+     "url": "https://www.pecorino.com.br/"
+    },
+    {
+     "title": "Almanara - Shopping Eldorado",
+     "category": "Restaurante do Oriente Médio",
+     "rating": 4.5,
+     "votes": 2330,
+     "url": "http://www.almanara.com.br/"
+    },
+    {
+     "title": "La guapa",
+     "category": "Restaurante",
+     "rating": 4.6,
+     "votes": 375,
+     "url": "https://www.laguapa.com.br/"
+    }
+   ]
+  }
  },
  "nou restaurante": {
   "keyword": "nou restaurante",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 6600,
   "cpc": 0.19,
@@ -1639,14 +2432,45 @@
    5400
   ],
   "growth": 0.76,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22",
+  "supply": {
+   "checked": "2026-12-22",
+   "results": 3,
+   "strong": 0,
+   "avg_rating": 4.5,
+   "median_votes": 1113,
+   "top": [
+    {
+     "title": "Nou restaurante",
+     "category": "Restaurante",
+     "rating": 4.5,
+     "votes": 3621,
+     "url": "http://www.nou.com.br/"
+    },
+    {
+     "title": "Nou Pinheiros",
+     "category": "Restaurante",
+     "rating": 4.5,
+     "votes": 1113,
+     "url": "http://www.nou.com.br/"
+    },
+    {
+     "title": "Nou Vilaboim",
+     "category": "Restaurante especializado em gastronomia de fusão",
+     "rating": 4.5,
+     "votes": 847,
+     "url": "https://nou.com.br/"
+    }
+   ]
+  }
  },
  "moah restaurante": {
   "keyword": "moah restaurante",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 6600,
   "cpc": 0.2,
@@ -1678,14 +2502,31 @@
    6600
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22",
+  "supply": {
+   "checked": "2026-12-22",
+   "results": 1,
+   "strong": 1,
+   "avg_rating": 4.7,
+   "median_votes": 1354,
+   "top": [
+    {
+     "title": "Moah Restaurante",
+     "category": "Restaurante coreano",
+     "rating": 4.7,
+     "votes": 1354,
+     "url": "http://www.moahrestaurante.com.br/"
+    }
+   ]
+  }
  },
  "galeteria": {
   "keyword": "galeteria",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 5400,
   "cpc": 0.15,
@@ -1717,14 +2558,66 @@
    5400
   ],
   "growth": 0.87,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22",
+  "supply": {
+   "checked": "2026-12-22",
+   "results": 20,
+   "strong": 3,
+   "avg_rating": 4.45,
+   "median_votes": 1233,
+   "top": [
+    {
+     "title": "Galeteria Dona Galô",
+     "category": "Restaurante de frango",
+     "rating": 4.4,
+     "votes": 1553,
+     "url": null
+    },
+    {
+     "title": "Galeto’s Jardins | Salão e Delivery",
+     "category": "Restaurante",
+     "rating": 4.1,
+     "votes": 327,
+     "url": "https://www.galetos.com.br/"
+    },
+    {
+     "title": "Di Paolo Pinheiros",
+     "category": "Restaurante italiano",
+     "rating": 4.6,
+     "votes": 2333,
+     "url": "http://www.dipaolo.com.br/"
+    },
+    {
+     "title": "A GALETERIA ASSADOS - Restaurante em Moema",
+     "category": "Restaurante de frango",
+     "rating": 4.4,
+     "votes": 2788,
+     "url": "https://www.agaleteriaassados.com.br/"
+    },
+    {
+     "title": "Di Paolo Vila Olímpia",
+     "category": "Restaurante italiano",
+     "rating": 4.6,
+     "votes": 4943,
+     "url": "https://dipaolo.com.br/"
+    },
+    {
+     "title": "Galeteria do Carlão",
+     "category": "Restaurante de frango",
+     "rating": 4.3,
+     "votes": 314,
+     "url": "https://criareeditardigital.com.br/cardapios/galeteriadocarlao/cardapio/mobile/index.html"
+    }
+   ]
+  }
  },
  "bar do alemão": {
   "keyword": "bar do alemão",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 5400,
   "cpc": 0.21,
@@ -1756,14 +2649,66 @@
    6600
   ],
   "growth": 1.07,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22",
+  "supply": {
+   "checked": "2026-12-22",
+   "results": 20,
+   "strong": 8,
+   "avg_rating": 4.45,
+   "median_votes": 492,
+   "top": [
+    {
+     "title": "Alemão SP no Itaim Bibi",
+     "category": "Restaurante alemão",
+     "rating": 4.4,
+     "votes": 1459,
+     "url": "https://alemaosp.com.br/"
+    },
+    {
+     "title": "Bar do Alemão",
+     "category": "Restaurante",
+     "rating": 4.7,
+     "votes": 86,
+     "url": null
+    },
+    {
+     "title": "Bar do Alemão Vila Olímpia: Parmegiana, Buffet, Massas, Delivery, SP",
+     "category": "Restaurante",
+     "rating": 4.6,
+     "votes": 577,
+     "url": "https://www.instagram.com/bardoalemao_vilaolimpia/"
+    },
+    {
+     "title": "Alemão SP em Moema",
+     "category": "Restaurante",
+     "rating": 4.4,
+     "votes": 3335,
+     "url": "https://www.alemaosp.com.br/"
+    },
+    {
+     "title": "Bar do Alemão Vila Mariana",
+     "category": "Restaurante",
+     "rating": 4.6,
+     "votes": 22,
+     "url": "https://www.instagram.com/bardoalemao_vilamariana/"
+    },
+    {
+     "title": "Bar do Alemão Shopping Metrô Tatuapé: Parmegiana, Buffet, Massas, Delivery, SP",
+     "category": "Restaurante",
+     "rating": 4.9,
+     "votes": 4614,
+     "url": "https://www.instagram.com/bardoalemao_tatuape/"
+    }
+   ]
+  }
  },
  "churrascaria marginal tiete": {
   "keyword": "churrascaria marginal tiete",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 5400,
   "cpc": 0.08,
@@ -1795,14 +2740,66 @@
    5400
   ],
   "growth": 0.87,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22",
+  "supply": {
+   "checked": "2026-12-22",
+   "results": 15,
+   "strong": 6,
+   "avg_rating": 4.47,
+   "median_votes": 8873,
+   "top": [
+    {
+     "title": "D`Brescia Churrascaria | Marginal Tietê",
+     "category": "Churrascaria",
+     "rating": 4.4,
+     "votes": 8873,
+     "url": "https://dbrescia.com.br/tree/"
+    },
+    {
+     "title": "Marginal Grill",
+     "category": "Churrascaria",
+     "rating": 4.1,
+     "votes": 9526,
+     "url": "http://www.marginalgrill.com.br/"
+    },
+    {
+     "title": "Churrascaria Estância São Paulo",
+     "category": "Churrascaria",
+     "rating": 4.7,
+     "votes": 8341,
+     "url": "https://estanciachurrascariaeventos.com/"
+    },
+    {
+     "title": "Boizão Grill",
+     "category": "Churrascaria",
+     "rating": 4.3,
+     "votes": 13226,
+     "url": null
+    },
+    {
+     "title": "Maninho's Steak House | Churrascaria Rodizio",
+     "category": "Churrascaria",
+     "rating": 4.1,
+     "votes": 2326,
+     "url": "https://www.instagram.com/churrascaria.maninhos"
+    },
+    {
+     "title": "Churrascaria Bela Rio",
+     "category": "Churrascaria",
+     "rating": 4.4,
+     "votes": 10789,
+     "url": "https://www.instagram.com/churrascariabelario/"
+    }
+   ]
+  }
  },
  "sushi sao mateus": {
   "keyword": "sushi sao mateus",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 5400,
   "cpc": 0.11,
@@ -1834,14 +2831,66 @@
    4400
   ],
   "growth": 0.88,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22",
+  "supply": {
+   "checked": "2026-12-22",
+   "results": 16,
+   "strong": 9,
+   "avg_rating": 4.61,
+   "median_votes": 3794,
+   "top": [
+    {
+     "title": "OGURU Sushi & Bar - Itaim",
+     "category": "Restaurante japonês",
+     "rating": 4.4,
+     "votes": 1932,
+     "url": "https://www.ogurusushibar.com.br/"
+    },
+    {
+     "title": "Mirú Sushi Vila Matilde",
+     "category": "Restaurante japonês",
+     "rating": 4.8,
+     "votes": 2485,
+     "url": null
+    },
+    {
+     "title": "Hao Sushi",
+     "category": "Restaurante japonês",
+     "rating": 4.4,
+     "votes": 2696,
+     "url": null
+    },
+    {
+     "title": "Otera sushi Prime",
+     "category": "Restaurante japonês",
+     "rating": 4.7,
+     "votes": 6093,
+     "url": "https://www.instagram.com/kiyomisushimariana?igsh=cDNxYThzOGtoY21p"
+    },
+    {
+     "title": "Osaka Nikkei São Paulo",
+     "category": "Restaurante japonês",
+     "rating": 4.6,
+     "votes": 1279,
+     "url": "https://osakanikkei.com/sao-paulo/"
+    },
+    {
+     "title": "Sun Sushi",
+     "category": "Restaurante japonês",
+     "rating": 4.9,
+     "votes": 73,
+     "url": "https://sunsushi.com.br/"
+    }
+   ]
+  }
  },
  "churrascaria na marginal tiete": {
   "keyword": "churrascaria na marginal tiete",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 5400,
   "cpc": 0.08,
@@ -1873,14 +2922,66 @@
    5400
   ],
   "growth": 0.87,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22",
+  "supply": {
+   "checked": "2026-12-22",
+   "results": 15,
+   "strong": 6,
+   "avg_rating": 4.47,
+   "median_votes": 8873,
+   "top": [
+    {
+     "title": "D`Brescia Churrascaria | Marginal Tietê",
+     "category": "Churrascaria",
+     "rating": 4.4,
+     "votes": 8873,
+     "url": "https://dbrescia.com.br/tree/"
+    },
+    {
+     "title": "Marginal Grill",
+     "category": "Churrascaria",
+     "rating": 4.1,
+     "votes": 9526,
+     "url": "http://www.marginalgrill.com.br/"
+    },
+    {
+     "title": "Churrascaria Estância São Paulo",
+     "category": "Churrascaria",
+     "rating": 4.7,
+     "votes": 8341,
+     "url": "https://estanciachurrascariaeventos.com/"
+    },
+    {
+     "title": "Boizão Grill",
+     "category": "Churrascaria",
+     "rating": 4.3,
+     "votes": 13226,
+     "url": null
+    },
+    {
+     "title": "Maninho's Steak House | Churrascaria Rodizio",
+     "category": "Churrascaria",
+     "rating": 4.1,
+     "votes": 2326,
+     "url": "https://www.instagram.com/churrascaria.maninhos"
+    },
+    {
+     "title": "Churrascaria Bela Rio",
+     "category": "Churrascaria",
+     "rating": 4.4,
+     "votes": 10789,
+     "url": "https://www.instagram.com/churrascariabelario/"
+    }
+   ]
+  }
  },
  "churrascaria boi na brasa": {
   "keyword": "churrascaria boi na brasa",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 5400,
   "cpc": 0.16,
@@ -1912,14 +3013,52 @@
    5400
   ],
   "growth": 0.93,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22",
+  "supply": {
+   "checked": "2026-12-22",
+   "results": 4,
+   "strong": 0,
+   "avg_rating": 4.4,
+   "median_votes": 192,
+   "top": [
+    {
+     "title": "Churrascaria Boi Na Brasa",
+     "category": "Churrascaria",
+     "rating": 4.4,
+     "votes": 5410,
+     "url": null
+    },
+    {
+     "title": "Boi na Brasa Prime",
+     "category": "Churrascaria",
+     "rating": 4.4,
+     "votes": 302,
+     "url": "https://www.instagram.com/boinabrasaprime?igsh=MTBzZWlla3V4M3FhYw=="
+    },
+    {
+     "title": "Boi Na Brasa Tatuapé",
+     "category": "Restaurante",
+     "rating": 4.3,
+     "votes": 83,
+     "url": "https://www.instagram.com/boinabrasatatuape/"
+    },
+    {
+     "title": "Churrasco Grego Boi na Brasa",
+     "category": "Churrascaria",
+     "rating": 4.5,
+     "votes": 21,
+     "url": null
+    }
+   ]
+  }
  },
  "fazemos pão padaria artesanal": {
   "keyword": "fazemos pão padaria artesanal",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 5400,
   "cpc": 0.12,
@@ -1951,14 +3090,31 @@
    5400
   ],
   "growth": 0.94,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22",
+  "supply": {
+   "checked": "2026-12-22",
+   "results": 1,
+   "strong": 1,
+   "avg_rating": 4.7,
+   "median_votes": 1232,
+   "top": [
+    {
+     "title": "Fazemos Pão - Padaria Artesanal",
+     "category": "Padaria",
+     "rating": 4.7,
+     "votes": 1232,
+     "url": null
+    }
+   ]
+  }
  },
  "feito à mão padaria artesanal": {
   "keyword": "feito à mão padaria artesanal",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 5400,
   "cpc": 0,
@@ -1990,14 +3146,15 @@
    170
   ],
   "growth": 0.22,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "o pao padaria artesanal": {
   "keyword": "o pao padaria artesanal",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 5400,
   "cpc": 0.11,
@@ -2029,14 +3186,15 @@
    5400
   ],
   "growth": 1.07,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "hanami confeitaria": {
   "keyword": "hanami confeitaria",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 4400,
   "cpc": 0.22,
@@ -2068,14 +3226,15 @@
    3600
   ],
   "growth": 0.47,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "mediterrain padaria artesanal": {
   "keyword": "mediterrain padaria artesanal",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 4400,
   "cpc": 0.15,
@@ -2107,14 +3266,15 @@
    4400
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "pao padaria artesanal orgânica": {
   "keyword": "pao padaria artesanal orgânica",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 4400,
   "cpc": 0.17,
@@ -2146,14 +3306,15 @@
    2400
   ],
   "growth": 0.51,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "sainte marie gastronomia": {
   "keyword": "sainte marie gastronomia",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 4400,
   "cpc": 0.18,
@@ -2185,14 +3346,15 @@
    3600
   ],
   "growth": 0.79,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante jacquin": {
   "keyword": "restaurante jacquin",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 3600,
   "cpc": 0.14,
@@ -2224,14 +3386,15 @@
    2900
   ],
   "growth": 0.5,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "bodogami": {
   "keyword": "bodogami",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 3600,
   "cpc": 0.02,
@@ -2263,14 +3426,15 @@
    2900
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "cais restaurante": {
   "keyword": "cais restaurante",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 3600,
   "cpc": 0.22,
@@ -2302,14 +3466,15 @@
    2900
   ],
   "growth": 0.71,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "cocobambu cardápio": {
   "keyword": "cocobambu cardápio",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 3600,
   "cpc": 0.03,
@@ -2341,14 +3506,15 @@
    2900
   ],
   "growth": 0.57,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante cais": {
   "keyword": "restaurante cais",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 3600,
   "cpc": 0.22,
@@ -2380,14 +3546,15 @@
    2900
   ],
   "growth": 0.71,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "santiago padaria artesanal": {
   "keyword": "santiago padaria artesanal",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 3600,
   "cpc": 0.22,
@@ -2419,14 +3586,15 @@
    3600
   ],
   "growth": 1.45,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "cardapio cocobambu": {
   "keyword": "cardapio cocobambu",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 2900,
   "cpc": 0.03,
@@ -2458,14 +3626,15 @@
    2900
   ],
   "growth": 0.75,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "futuro refeitorio": {
   "keyword": "futuro refeitorio",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 2900,
   "cpc": 0,
@@ -2497,14 +3666,15 @@
    2900
   ],
   "growth": 1.06,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "floresta negra bolo": {
   "keyword": "floresta negra bolo",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 2900,
   "cpc": 0.07,
@@ -2536,14 +3706,15 @@
    2400
   ],
   "growth": 0.82,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "hira ramen": {
   "keyword": "hira ramen",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 2900,
   "cpc": 0,
@@ -2575,14 +3746,15 @@
    1600
   ],
   "growth": 0.74,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "imakay": {
   "keyword": "imakay",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 2900,
   "cpc": 0.23,
@@ -2614,14 +3786,15 @@
    1600
   ],
   "growth": 0.74,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante serra da cantareira": {
   "keyword": "restaurante serra da cantareira",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 2900,
   "cpc": 0.05,
@@ -2653,14 +3826,15 @@
    2400
   ],
   "growth": 0.62,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "zestzing padaria artesanal": {
   "keyword": "zestzing padaria artesanal",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 2900,
   "cpc": 0.13,
@@ -2692,14 +3866,15 @@
    2900
   ],
   "growth": 0.93,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante indiano": {
   "keyword": "restaurante indiano",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 2400,
   "cpc": 0.11,
@@ -2731,14 +3906,15 @@
    1900
   ],
   "growth": 0.93,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "paris 6 cardapio": {
   "keyword": "paris 6 cardapio",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 2400,
   "cpc": 0.04,
@@ -2770,14 +3946,15 @@
    1600
   ],
   "growth": 0.66,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "cardapio paris 6": {
   "keyword": "cardapio paris 6",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 2400,
   "cpc": 0.04,
@@ -2809,14 +3986,15 @@
    1600
   ],
   "growth": 0.66,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante nordestino": {
   "keyword": "restaurante nordestino",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 2400,
   "cpc": 0.05,
@@ -2848,14 +4026,15 @@
    1900
   ],
   "growth": 0.93,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "tasca da esquina": {
   "keyword": "tasca da esquina",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 2400,
   "cpc": 0.1,
@@ -2887,14 +4066,15 @@
    1900
   ],
   "growth": 0.66,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante america": {
   "keyword": "restaurante america",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 2400,
   "cpc": 0.03,
@@ -2926,14 +4106,15 @@
    1900
   ],
   "growth": 0.71,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "estancia churrascaria": {
   "keyword": "estancia churrascaria",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 2400,
   "cpc": 0.1,
@@ -2965,14 +4146,15 @@
    2900
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante a fazenda": {
   "keyword": "restaurante a fazenda",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 2400,
   "cpc": 0.18,
@@ -3004,14 +4186,66 @@
    2400
   ],
   "growth": 0.82,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22",
+  "supply": {
+   "checked": "2026-12-22",
+   "results": 10,
+   "strong": 3,
+   "avg_rating": 4.37,
+   "median_votes": 1264,
+   "top": [
+    {
+     "title": "Restaurante da Fazenda",
+     "category": "Restaurante brasileiro",
+     "rating": 4.5,
+     "votes": 9673,
+     "url": "https://www.instagram.com/restaurantefazendasaopaulo/"
+    },
+    {
+     "title": "Restaurante da Fazenda",
+     "category": "Restaurante self-service",
+     "rating": 4.4,
+     "votes": 5679,
+     "url": "https://instagram.com/restaurantedafazendavp?igshid=YmMyMTA2M2Y="
+    },
+    {
+     "title": "Fazenda Churrascada Água Branca",
+     "category": "Churrascaria",
+     "rating": 4.7,
+     "votes": 1692,
+     "url": "https://www.fazendachurrascada.com.br/"
+    },
+    {
+     "title": "Fazenda Churrascada",
+     "category": "Restaurante de carne",
+     "rating": 4.6,
+     "votes": 8798,
+     "url": "https://www.fazendachurrascada.com.br/"
+    },
+    {
+     "title": "A Fazenda Grill",
+     "category": "Restaurante",
+     "rating": 4.3,
+     "votes": 42,
+     "url": null
+    },
+    {
+     "title": "Fazenda Steakhouse",
+     "category": "Restaurante brasileiro",
+     "rating": 3.7,
+     "votes": 3,
+     "url": "https://fazendasteakhouse.com.br/"
+    }
+   ]
+  }
  },
  "boi na brasa": {
   "keyword": "boi na brasa",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 2400,
   "cpc": 0.15,
@@ -3043,14 +4277,15 @@
    1900
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "churrascaria estancia": {
   "keyword": "churrascaria estancia",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 2400,
   "cpc": 0.12,
@@ -3082,14 +4317,15 @@
    2900
   ],
   "growth": 1.4,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante cabana": {
   "keyword": "restaurante cabana",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 2400,
   "cpc": 0.22,
@@ -3121,14 +4357,15 @@
    1900
   ],
   "growth": 0.76,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante cantareira": {
   "keyword": "restaurante cantareira",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 2400,
   "cpc": 0.09,
@@ -3160,14 +4397,15 @@
    2400
   ],
   "growth": 0.58,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante varanda": {
   "keyword": "restaurante varanda",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 2400,
   "cpc": 0.2,
@@ -3199,14 +4437,15 @@
    2400
   ],
   "growth": 0.88,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "sushi alvim": {
   "keyword": "sushi alvim",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 2400,
   "cpc": 0.16,
@@ -3238,14 +4477,15 @@
    2400
   ],
   "growth": 0.94,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "tu és pão padaria artesanal": {
   "keyword": "tu és pão padaria artesanal",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 2400,
   "cpc": 0.17,
@@ -3277,14 +4517,15 @@
    2900
   ],
   "growth": 1.38,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "varanda restaurante": {
   "keyword": "varanda restaurante",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 2400,
   "cpc": 0.2,
@@ -3316,14 +4557,15 @@
    2400
   ],
   "growth": 0.88,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "rodizio mexicano": {
   "keyword": "rodizio mexicano",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1900,
   "cpc": 0.06,
@@ -3355,14 +4597,15 @@
    1900
   ],
   "growth": 0.81,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante em são roque": {
   "keyword": "restaurante em são roque",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1900,
   "cpc": 0.05,
@@ -3394,14 +4637,15 @@
    1300
   ],
   "growth": 0.68,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante do jacquin": {
   "keyword": "restaurante do jacquin",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1900,
   "cpc": 0.19,
@@ -3433,14 +4677,15 @@
    1600
   ],
   "growth": 0.62,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante sao roque": {
   "keyword": "restaurante sao roque",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1900,
   "cpc": 0.05,
@@ -3472,14 +4717,15 @@
    1300
   ],
   "growth": 0.68,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "fogaça restaurante": {
   "keyword": "fogaça restaurante",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1900,
   "cpc": 0.2,
@@ -3511,14 +4757,15 @@
    1900
   ],
   "growth": 0.2,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "fuji restaurante": {
   "keyword": "fuji restaurante",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1900,
   "cpc": 0.08,
@@ -3550,14 +4797,15 @@
    1900
   ],
   "growth": 1.06,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "mirante restaurante": {
   "keyword": "mirante restaurante",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1900,
   "cpc": 0.12,
@@ -3589,14 +4837,15 @@
    2400
   ],
   "growth": 0.9,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante do fogaça": {
   "keyword": "restaurante do fogaça",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1900,
   "cpc": 0.2,
@@ -3628,14 +4877,15 @@
    1900
   ],
   "growth": 0.2,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante fogaça": {
   "keyword": "restaurante fogaça",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1900,
   "cpc": 0.2,
@@ -3667,14 +4917,15 @@
    1900
   ],
   "growth": 0.2,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante mirante": {
   "keyword": "restaurante mirante",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1900,
   "cpc": 0.12,
@@ -3706,14 +4957,15 @@
    2400
   ],
   "growth": 0.9,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurantes iguatemi": {
   "keyword": "restaurantes iguatemi",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1900,
   "cpc": 0.23,
@@ -3745,14 +4997,15 @@
    1900
   ],
   "growth": 0.62,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "outback cardápio preços": {
   "keyword": "outback cardápio preços",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1600,
   "cpc": 0.14,
@@ -3784,14 +5037,15 @@
    1300
   ],
   "growth": 0.75,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "churrascada do mar": {
   "keyword": "churrascada do mar",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1600,
   "cpc": 0.17,
@@ -3823,14 +5077,15 @@
    1000
   ],
   "growth": 0.34,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "entrecote de paris": {
   "keyword": "entrecote de paris",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1600,
   "cpc": 0.03,
@@ -3862,14 +5117,15 @@
    1600
   ],
   "growth": 1.06,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "salvatore restaurante": {
   "keyword": "salvatore restaurante",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1600,
   "cpc": 0,
@@ -3901,14 +5157,15 @@
    1300
   ],
   "growth": 0.66,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "fazenda restaurante": {
   "keyword": "fazenda restaurante",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1600,
   "cpc": 0.13,
@@ -3940,14 +5197,66 @@
    1900
   ],
   "growth": 0.97,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22",
+  "supply": {
+   "checked": "2026-12-22",
+   "results": 10,
+   "strong": 3,
+   "avg_rating": 4.37,
+   "median_votes": 1264,
+   "top": [
+    {
+     "title": "Restaurante da Fazenda",
+     "category": "Restaurante brasileiro",
+     "rating": 4.5,
+     "votes": 9673,
+     "url": "https://www.instagram.com/restaurantefazendasaopaulo/"
+    },
+    {
+     "title": "Restaurante da Fazenda",
+     "category": "Restaurante self-service",
+     "rating": 4.4,
+     "votes": 5679,
+     "url": "https://instagram.com/restaurantedafazendavp?igshid=YmMyMTA2M2Y="
+    },
+    {
+     "title": "Fazenda Churrascada Água Branca",
+     "category": "Churrascaria",
+     "rating": 4.7,
+     "votes": 1692,
+     "url": "https://www.fazendachurrascada.com.br/"
+    },
+    {
+     "title": "Fazenda Churrascada",
+     "category": "Restaurante de carne",
+     "rating": 4.6,
+     "votes": 8798,
+     "url": "https://www.fazendachurrascada.com.br/"
+    },
+    {
+     "title": "A Fazenda Grill",
+     "category": "Restaurante",
+     "rating": 4.3,
+     "votes": 42,
+     "url": null
+    },
+    {
+     "title": "Fazenda Steakhouse",
+     "category": "Restaurante brasileiro",
+     "rating": 3.7,
+     "votes": 3,
+     "url": "https://fazendasteakhouse.com.br/"
+    }
+   ]
+  }
  },
  "alecrim restaurante": {
   "keyword": "alecrim restaurante",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1600,
   "cpc": 0.14,
@@ -3979,14 +5288,15 @@
    1600
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "a fazenda restaurante": {
   "keyword": "a fazenda restaurante",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1600,
   "cpc": 0.1,
@@ -4018,14 +5328,66 @@
    1300
   ],
   "growth": 1.07,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22",
+  "supply": {
+   "checked": "2026-12-22",
+   "results": 10,
+   "strong": 3,
+   "avg_rating": 4.37,
+   "median_votes": 1264,
+   "top": [
+    {
+     "title": "Restaurante da Fazenda",
+     "category": "Restaurante brasileiro",
+     "rating": 4.5,
+     "votes": 9673,
+     "url": "https://www.instagram.com/restaurantefazendasaopaulo/"
+    },
+    {
+     "title": "Restaurante da Fazenda",
+     "category": "Restaurante self-service",
+     "rating": 4.4,
+     "votes": 5679,
+     "url": "https://instagram.com/restaurantedafazendavp?igshid=YmMyMTA2M2Y="
+    },
+    {
+     "title": "Fazenda Churrascada Água Branca",
+     "category": "Churrascaria",
+     "rating": 4.7,
+     "votes": 1692,
+     "url": "https://www.fazendachurrascada.com.br/"
+    },
+    {
+     "title": "Fazenda Churrascada",
+     "category": "Restaurante de carne",
+     "rating": 4.6,
+     "votes": 8798,
+     "url": "https://www.fazendachurrascada.com.br/"
+    },
+    {
+     "title": "A Fazenda Grill",
+     "category": "Restaurante",
+     "rating": 4.3,
+     "votes": 42,
+     "url": null
+    },
+    {
+     "title": "Fazenda Steakhouse",
+     "category": "Restaurante brasileiro",
+     "rating": 3.7,
+     "votes": 3,
+     "url": "https://fazendasteakhouse.com.br/"
+    }
+   ]
+  }
  },
  "churrascaria barbacoa": {
   "keyword": "churrascaria barbacoa",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1600,
   "cpc": 0.23,
@@ -4057,14 +5419,15 @@
    1600
   ],
   "growth": 0.76,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "churrascaria marginal": {
   "keyword": "churrascaria marginal",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1600,
   "cpc": 0.05,
@@ -4096,14 +5459,15 @@
    1300
   ],
   "growth": 0.87,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "estrela michelin": {
   "keyword": "estrela michelin",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1600,
   "cpc": 0.06,
@@ -4135,14 +5499,15 @@
    1300
   ],
   "growth": 0.72,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "estrelas michelin": {
   "keyword": "estrelas michelin",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1600,
   "cpc": 0.06,
@@ -4174,14 +5539,15 @@
    1300
   ],
   "growth": 0.72,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "forno restaurante": {
   "keyword": "forno restaurante",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1600,
   "cpc": 0.2,
@@ -4213,14 +5579,15 @@
    1900
   ],
   "growth": 0.95,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "miado restaurante": {
   "keyword": "miado restaurante",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1600,
   "cpc": 0.18,
@@ -4252,14 +5619,15 @@
    1900
   ],
   "growth": 1.21,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "quintal restaurante": {
   "keyword": "quintal restaurante",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1600,
   "cpc": 0.13,
@@ -4291,14 +5659,15 @@
    1000
   ],
   "growth": 0.56,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "recanto mineiro": {
   "keyword": "recanto mineiro",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1600,
   "cpc": 0.18,
@@ -4330,14 +5699,15 @@
    1600
   ],
   "growth": 0.89,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "republica grao padaria artesanal": {
   "keyword": "republica grao padaria artesanal",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1600,
   "cpc": 0.05,
@@ -4369,14 +5739,15 @@
    1300
   ],
   "growth": 0.81,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante alecrim": {
   "keyword": "restaurante alecrim",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1600,
   "cpc": 0.14,
@@ -4408,14 +5779,15 @@
    1600
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante moma": {
   "keyword": "restaurante moma",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1600,
   "cpc": 0.15,
@@ -4447,14 +5819,15 @@
    1600
   ],
   "growth": 0.75,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante quintal": {
   "keyword": "restaurante quintal",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1600,
   "cpc": 0.13,
@@ -4486,14 +5859,15 @@
    1000
   ],
   "growth": 0.56,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "sushi itaim": {
   "keyword": "sushi itaim",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1600,
   "cpc": 0.09,
@@ -4525,14 +5899,15 @@
    1600
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "um rooftop espaço para eventos": {
   "keyword": "um rooftop espaço para eventos",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1600,
   "cpc": 0.19,
@@ -4564,14 +5939,15 @@
    1600
   ],
   "growth": 0.62,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "ypeaman": {
   "keyword": "ypeaman",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1600,
   "cpc": 0.11,
@@ -4603,14 +5979,15 @@
    1600
   ],
   "growth": 1.23,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "eat asia": {
   "keyword": "eat asia",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1300,
   "cpc": 0.16,
@@ -4642,14 +6019,15 @@
    1000
   ],
   "growth": 0.65,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante tailandes": {
   "keyword": "restaurante tailandes",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1300,
   "cpc": 0.08,
@@ -4681,14 +6059,15 @@
    1300
   ],
   "growth": 0.93,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "habib's cardápio": {
   "keyword": "habib's cardápio",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1300,
   "cpc": 0.01,
@@ -4720,14 +6099,15 @@
    1000
   ],
   "growth": 0.59,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "cardapio habibs": {
   "keyword": "cardapio habibs",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1300,
   "cpc": 0.01,
@@ -4759,14 +6139,15 @@
    1000
   ],
   "growth": 0.59,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "almanara cardapio": {
   "keyword": "almanara cardapio",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1300,
   "cpc": 0.22,
@@ -4798,14 +6179,15 @@
    1000
   ],
   "growth": 0.77,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "mineiro restaurante": {
   "keyword": "mineiro restaurante",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1300,
   "cpc": 0.17,
@@ -4837,14 +6219,15 @@
    1600
   ],
   "growth": 1.08,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante garden": {
   "keyword": "restaurante garden",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1300,
   "cpc": 0.23,
@@ -4876,14 +6259,15 @@
    1300
   ],
   "growth": 1.09,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "animus restaurante": {
   "keyword": "animus restaurante",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1300,
   "cpc": 0,
@@ -4915,14 +6299,15 @@
    390
   ],
   "growth": 0.15,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "costelaria radial": {
   "keyword": "costelaria radial",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1300,
   "cpc": 0,
@@ -4954,14 +6339,15 @@
    1000
   ],
   "growth": 0.92,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "eco espaco eventos": {
   "keyword": "eco espaco eventos",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1300,
   "cpc": 0.22,
@@ -4993,14 +6379,15 @@
    1600
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "kome moema": {
   "keyword": "kome moema",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1300,
   "cpc": 0,
@@ -5032,14 +6419,15 @@
    1000
   ],
   "growth": 1.04,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "mica restaurante": {
   "keyword": "mica restaurante",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1300,
   "cpc": 0.13,
@@ -5071,14 +6459,15 @@
    1600
   ],
   "growth": 1.4,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "padoca do bairro": {
   "keyword": "padoca do bairro",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1300,
   "cpc": 0,
@@ -5110,14 +6499,15 @@
    1300
   ],
   "growth": 1.3,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "varanda mineira": {
   "keyword": "varanda mineira",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1300,
   "cpc": 0,
@@ -5149,14 +6539,15 @@
    1300
   ],
   "growth": 1.08,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "vista restaurante": {
   "keyword": "vista restaurante",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1300,
   "cpc": 0.22,
@@ -5188,14 +6579,15 @@
    720
   ],
   "growth": 0.45,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "fila outback": {
   "keyword": "fila outback",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1000,
   "cpc": 0.02,
@@ -5227,14 +6619,15 @@
    1000
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "nectar restaurante": {
   "keyword": "nectar restaurante",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1000,
   "cpc": 0.19,
@@ -5266,14 +6659,15 @@
    720
   ],
   "growth": 0.59,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "sabor nordestino": {
   "keyword": "sabor nordestino",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1000,
   "cpc": 0.16,
@@ -5305,14 +6699,15 @@
    1000
   ],
   "growth": 1.14,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "rufinos restaurante": {
   "keyword": "rufinos restaurante",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1000,
   "cpc": 0.08,
@@ -5344,14 +6739,15 @@
    880
   ],
   "growth": 0.81,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "churrascaria zona norte": {
   "keyword": "churrascaria zona norte",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1000,
   "cpc": 0.07,
@@ -5383,14 +6779,15 @@
    880
   ],
   "growth": 0.84,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "gula doces": {
   "keyword": "gula doces",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1000,
   "cpc": 0,
@@ -5422,14 +6819,15 @@
    880
   ],
   "growth": 0.64,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "mil confeitaria": {
   "keyword": "mil confeitaria",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1000,
   "cpc": 0.11,
@@ -5461,14 +6859,15 @@
    260
   ],
   "growth": 0.12,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "padaria vitória": {
   "keyword": "padaria vitória",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1000,
   "cpc": 0.16,
@@ -5500,14 +6899,15 @@
    1000
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante do mineiro": {
   "keyword": "restaurante do mineiro",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1000,
   "cpc": 0.2,
@@ -5539,14 +6939,15 @@
    1000
   ],
   "growth": 0.91,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante praça são lourenço": {
   "keyword": "restaurante praça são lourenço",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1000,
   "cpc": 0.21,
@@ -5578,14 +6979,15 @@
    1000
   ],
   "growth": 0.86,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "rico pão padaria artesanal": {
   "keyword": "rico pão padaria artesanal",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1000,
   "cpc": 0.06,
@@ -5617,14 +7019,15 @@
    1000
   ],
   "growth": 1.1,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "venancio bar": {
   "keyword": "venancio bar",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 1000,
   "cpc": 0,
@@ -5656,14 +7059,15 @@
    1300
   ],
   "growth": 0.87,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "sabor peruano": {
   "keyword": "sabor peruano",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 880,
   "cpc": 0.17,
@@ -5695,14 +7099,15 @@
    880
   ],
   "growth": 1.14,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "churrasquinho": {
   "keyword": "churrasquinho",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 880,
   "cpc": 0.13,
@@ -5734,14 +7139,15 @@
    720
   ],
   "growth": 0.91,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "cardápio do mcdonald's": {
   "keyword": "cardápio do mcdonald's",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 880,
   "cpc": 0.19,
@@ -5773,14 +7179,15 @@
    1300
   ],
   "growth": 1.37,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante praia grande": {
   "keyword": "restaurante praia grande",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 880,
   "cpc": 0.06,
@@ -5812,14 +7219,15 @@
    720
   ],
   "growth": 0.72,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "taberna": {
   "keyword": "taberna",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 880,
   "cpc": 0.07,
@@ -5851,14 +7259,15 @@
    720
   ],
   "growth": 0.9,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante boa vista": {
   "keyword": "restaurante boa vista",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 880,
   "cpc": 0.18,
@@ -5890,14 +7299,15 @@
    880
   ],
   "growth": 0.88,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante ribeirao preto": {
   "keyword": "restaurante ribeirao preto",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 880,
   "cpc": 0.05,
@@ -5929,14 +7339,15 @@
    590
   ],
   "growth": 0.63,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante em ribeirão preto": {
   "keyword": "restaurante em ribeirão preto",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 880,
   "cpc": 0.05,
@@ -5968,14 +7379,15 @@
    590
   ],
   "growth": 0.63,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "charco restaurante": {
   "keyword": "charco restaurante",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 880,
   "cpc": 0,
@@ -6007,14 +7419,15 @@
    590
   ],
   "growth": 0.45,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurantes praia grande": {
   "keyword": "restaurantes praia grande",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 880,
   "cpc": 0.06,
@@ -6046,14 +7459,15 @@
    720
   ],
   "growth": 0.72,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "botanikafe jardins": {
   "keyword": "botanikafe jardins",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 880,
   "cpc": 0,
@@ -6085,14 +7499,15 @@
    720
   ],
   "growth": 0.48,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "churrascaria boi gaucho": {
   "keyword": "churrascaria boi gaucho",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 880,
   "cpc": 0.18,
@@ -6124,14 +7539,15 @@
    590
   ],
   "growth": 0.7,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "churrascaria estrela dos pampas": {
   "keyword": "churrascaria estrela dos pampas",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 880,
   "cpc": 0.05,
@@ -6163,14 +7579,15 @@
    880
   ],
   "growth": 1.71,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "fazemospao": {
   "keyword": "fazemospao",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 880,
   "cpc": 0,
@@ -6202,14 +7619,15 @@
    880
   ],
   "growth": 0.75,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "magdalena padaria artesanal": {
   "keyword": "magdalena padaria artesanal",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 880,
   "cpc": 0,
@@ -6241,14 +7659,15 @@
    880
   ],
   "growth": 0.96,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "michelin restaurantes": {
   "keyword": "michelin restaurantes",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 880,
   "cpc": 0.08,
@@ -6280,14 +7699,15 @@
    720
   ],
   "growth": 0.78,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante casa branca": {
   "keyword": "restaurante casa branca",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 880,
   "cpc": 0.1,
@@ -6319,14 +7739,15 @@
    480
   ],
   "growth": 0.72,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante dino": {
   "keyword": "restaurante dino",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 880,
   "cpc": 0.07,
@@ -6358,14 +7779,15 @@
    590
   ],
   "growth": 0.71,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante do gaucho": {
   "keyword": "restaurante do gaucho",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 880,
   "cpc": 0.24,
@@ -6397,14 +7819,15 @@
    720
   ],
   "growth": 0.45,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante do gaúcho": {
   "keyword": "restaurante do gaúcho",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 880,
   "cpc": 0.24,
@@ -6436,14 +7859,15 @@
    720
   ],
   "growth": 0.45,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante michelin": {
   "keyword": "restaurante michelin",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 880,
   "cpc": 0.08,
@@ -6475,14 +7899,15 @@
    720
   ],
   "growth": 0.78,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante recanto": {
   "keyword": "restaurante recanto",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 880,
   "cpc": 0.18,
@@ -6514,14 +7939,15 @@
    1000
   ],
   "growth": 2.42,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante hello kitty": {
   "keyword": "restaurante hello kitty",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 720,
   "cpc": 0.17,
@@ -6553,14 +7979,15 @@
    480
   ],
   "growth": 0.68,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante comida caseira": {
   "keyword": "restaurante comida caseira",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 720,
   "cpc": 0.1,
@@ -6592,14 +8019,15 @@
    720
   ],
   "growth": 1.22,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante bragança paulista": {
   "keyword": "restaurante bragança paulista",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 720,
   "cpc": 0.08,
@@ -6631,14 +8059,15 @@
    720
   ],
   "growth": 0.87,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante gaucho": {
   "keyword": "restaurante gaucho",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 720,
   "cpc": 0.14,
@@ -6670,14 +8099,15 @@
    590
   ],
   "growth": 0.94,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "bolos quadrado": {
   "keyword": "bolos quadrado",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 720,
   "cpc": 0.11,
@@ -6709,14 +8139,15 @@
    590
   ],
   "growth": 0.79,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "churrascaria do bosque": {
   "keyword": "churrascaria do bosque",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 720,
   "cpc": 0,
@@ -6748,14 +8179,15 @@
    720
   ],
   "growth": 0.77,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "churrascaria gaucho": {
   "keyword": "churrascaria gaucho",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 720,
   "cpc": 0.12,
@@ -6787,14 +8219,15 @@
    880
   ],
   "growth": 0.89,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "paty albuquerque confeitaria": {
   "keyword": "paty albuquerque confeitaria",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 720,
   "cpc": 0.05,
@@ -6826,14 +8259,15 @@
    1300
   ],
   "growth": 2.18,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "picchi restaurante": {
   "keyword": "picchi restaurante",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 720,
   "cpc": 0,
@@ -6865,14 +8299,15 @@
    320
   ],
   "growth": 0.5,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "recanto do sabor": {
   "keyword": "recanto do sabor",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 720,
   "cpc": 0.08,
@@ -6904,14 +8339,15 @@
    590
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante central": {
   "keyword": "restaurante central",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 720,
   "cpc": 0.09,
@@ -6943,14 +8379,15 @@
    590
   ],
   "growth": 0.74,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante e": {
   "keyword": "restaurante e",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 720,
   "cpc": 0,
@@ -6982,14 +8419,15 @@
    90
   ],
   "growth": 0.46,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante erick jacquin": {
   "keyword": "restaurante erick jacquin",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 720,
   "cpc": 0.08,
@@ -7021,14 +8459,15 @@
    480
   ],
   "growth": 0.55,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante gael": {
   "keyword": "restaurante gael",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 720,
   "cpc": 0,
@@ -7060,14 +8499,15 @@
    720
   ],
   "growth": 0.77,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "roi restaurante": {
   "keyword": "roi restaurante",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 720,
   "cpc": 0,
@@ -7099,14 +8539,15 @@
    320
   ],
   "growth": 0.34,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "si senor rodizio": {
   "keyword": "si senor rodizio",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 720,
   "cpc": 0.12,
@@ -7138,14 +8579,15 @@
    590
   ],
   "growth": 0.55,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "pizza nostra": {
   "keyword": "pizza nostra",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 590,
   "cpc": 0.18,
@@ -7177,14 +8619,15 @@
    590
   ],
   "growth": 0.87,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "cardápio burger king": {
   "keyword": "cardápio burger king",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 590,
   "cpc": 0.22,
@@ -7216,14 +8659,15 @@
    720
   ],
   "growth": 0.88,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "burger king cardápio": {
   "keyword": "burger king cardápio",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 590,
   "cpc": 0.21,
@@ -7255,14 +8699,15 @@
    590
   ],
   "growth": 0.87,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "gaucho restaurante": {
   "keyword": "gaucho restaurante",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 590,
   "cpc": 0.19,
@@ -7294,14 +8739,15 @@
    720
   ],
   "growth": 1.23,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "aizome restaurante": {
   "keyword": "aizome restaurante",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 590,
   "cpc": 0.14,
@@ -7333,14 +8779,15 @@
    590
   ],
   "growth": 1.04,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "cardapio giraffas": {
   "keyword": "cardapio giraffas",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 590,
   "cpc": 0.23,
@@ -7372,14 +8819,15 @@
    480
   ],
   "growth": 0.87,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "churrascaria vivano": {
   "keyword": "churrascaria vivano",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 590,
   "cpc": 0,
@@ -7411,14 +8859,15 @@
    480
   ],
   "growth": 0.58,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "clementino padaria artesanal": {
   "keyword": "clementino padaria artesanal",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 590,
   "cpc": 0,
@@ -7450,14 +8899,15 @@
    590
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "com c alma padaria artesanal": {
   "keyword": "com c alma padaria artesanal",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 590,
   "cpc": 0.06,
@@ -7489,14 +8939,15 @@
    590
   ],
   "growth": 1.07,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "filone padaria artesanal": {
   "keyword": "filone padaria artesanal",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 590,
   "cpc": 0,
@@ -7528,14 +8979,15 @@
    1000
   ],
   "growth": 3.38,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "garoupa restaurante": {
   "keyword": "garoupa restaurante",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 590,
   "cpc": 0,
@@ -7567,14 +9019,15 @@
    590
   ],
   "growth": 0.67,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "helena rizzo restaurante": {
   "keyword": "helena rizzo restaurante",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 590,
   "cpc": 0.05,
@@ -7606,14 +9059,15 @@
    880
   ],
   "growth": 1.03,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "itoya sushi vila maria": {
   "keyword": "itoya sushi vila maria",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 590,
   "cpc": 0,
@@ -7645,14 +9099,15 @@
    110
   ],
   "growth": 0.3,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "mandacaru restaurante": {
   "keyword": "mandacaru restaurante",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 590,
   "cpc": 0.08,
@@ -7684,14 +9139,15 @@
    590
   ],
   "growth": 1.14,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "manjericão restaurante": {
   "keyword": "manjericão restaurante",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 590,
   "cpc": 0,
@@ -7723,14 +9179,15 @@
    590
   ],
   "growth": 1.98,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "padaria delícia": {
   "keyword": "padaria delícia",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 590,
   "cpc": 0.18,
@@ -7762,14 +9219,15 @@
    590
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante colonial": {
   "keyword": "restaurante colonial",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 590,
   "cpc": 0.19,
@@ -7801,14 +9259,15 @@
    590
   ],
   "growth": 0.71,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante cruzeiro": {
   "keyword": "restaurante cruzeiro",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 590,
   "cpc": 0.08,
@@ -7840,14 +9299,15 @@
    480
   ],
   "growth": 0.76,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante da maria": {
   "keyword": "restaurante da maria",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 590,
   "cpc": 0,
@@ -7879,14 +9339,15 @@
    720
   ],
   "growth": 0.94,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante guanabara": {
   "keyword": "restaurante guanabara",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 590,
   "cpc": 0.08,
@@ -7918,14 +9379,15 @@
    480
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "restaurante o farol": {
   "keyword": "restaurante o farol",
   "category": "5_comida_eventos",
   "first_seen": "2026-12-12",
   "seen": [
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-22"
   ],
   "volume": 590,
   "cpc": 0.18,
@@ -7957,7 +9419,7 @@
    880
   ],
   "growth": 3.61,
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-22"
  },
  "sapateiro": {
   "keyword": "sapateiro",

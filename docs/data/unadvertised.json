@@ -1,5 +1,388 @@
 [
  {
+  "keyword": "restaurante outback",
+  "category": "5_comida_eventos",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-22"
+  ],
+  "volume": 60500,
+  "cpc": 0.06,
+  "competition_index": 11,
+  "monthly": [
+   33100,
+   27100,
+   33100,
+   49500,
+   49500,
+   49500,
+   49500,
+   49500,
+   60500,
+   49500,
+   49500,
+   60500,
+   74000,
+   60500,
+   60500,
+   74000,
+   60500,
+   74000,
+   74000,
+   74000,
+   60500,
+   60500,
+   60500,
+   60500
+  ],
+  "growth": 1.14,
+  "last_seen": "2026-12-22",
+  "supply": {
+   "checked": "2026-12-22",
+   "results": 20,
+   "strong": 5,
+   "avg_rating": 4.45,
+   "median_votes": 5187,
+   "top": [
+    {
+     "title": "Outback Steakhouse",
+     "category": "Restaurante de carne",
+     "rating": 4.6,
+     "votes": 15094,
+     "url": "https://www.outback.com.br/"
+    },
+    {
+     "title": "Restaurante Outback Steakhouse",
+     "category": "Restaurante de carne",
+     "rating": 4.4,
+     "votes": 911,
+     "url": "https://www.outback.com.br/"
+    },
+    {
+     "title": "Restaurante Outback Steakhouse",
+     "category": "Restaurante de carne",
+     "rating": 4.2,
+     "votes": 1085,
+     "url": "https://www.outback.com.br/"
+    },
+    {
+     "title": "Outback Steakhouse",
+     "category": "Restaurante de carne",
+     "rating": 4.4,
+     "votes": 5994,
+     "url": "https://www.outback.com.br/"
+    },
+    {
+     "title": "Shopping Eldorado Outback",
+     "category": "Restaurante de carne",
+     "rating": 4.5,
+     "votes": 9446,
+     "url": "https://www.outback.com.br/"
+    },
+    {
+     "title": "Outback Steakhouse Shopping Frei Caneca",
+     "category": "Restaurante de carne",
+     "rating": 4.5,
+     "votes": 4380,
+     "url": "https://www.outback.com.br/"
+    }
+   ]
+  },
+  "variants": [],
+  "weeks_seen": 2
+ },
+ {
+  "keyword": "restaurante da fazenda",
+  "category": "5_comida_eventos",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-22"
+  ],
+  "volume": 33100,
+  "cpc": 0.18,
+  "competition_index": 11,
+  "monthly": [
+   22200,
+   18100,
+   22200,
+   33100,
+   33100,
+   40500,
+   33100,
+   33100,
+   33100,
+   33100,
+   33100,
+   33100,
+   33100,
+   27100,
+   27100,
+   33100,
+   27100,
+   33100,
+   27100,
+   33100,
+   33100,
+   33100,
+   33100,
+   33100
+  ],
+  "growth": 1.0,
+  "last_seen": "2026-12-22",
+  "supply": {
+   "checked": "2026-12-22",
+   "results": 10,
+   "strong": 3,
+   "avg_rating": 4.37,
+   "median_votes": 1264,
+   "top": [
+    {
+     "title": "Restaurante da Fazenda",
+     "category": "Restaurante brasileiro",
+     "rating": 4.5,
+     "votes": 9673,
+     "url": "https://www.instagram.com/restaurantefazendasaopaulo/"
+    },
+    {
+     "title": "Restaurante da Fazenda",
+     "category": "Restaurante self-service",
+     "rating": 4.4,
+     "votes": 5679,
+     "url": "https://instagram.com/restaurantedafazendavp?igshid=YmMyMTA2M2Y="
+    },
+    {
+     "title": "Fazenda Churrascada Água Branca",
+     "category": "Churrascaria",
+     "rating": 4.7,
+     "votes": 1692,
+     "url": "https://www.fazendachurrascada.com.br/"
+    },
+    {
+     "title": "Fazenda Churrascada",
+     "category": "Restaurante de carne",
+     "rating": 4.6,
+     "votes": 8798,
+     "url": "https://www.fazendachurrascada.com.br/"
+    },
+    {
+     "title": "A Fazenda Grill",
+     "category": "Restaurante",
+     "rating": 4.3,
+     "votes": 42,
+     "url": null
+    },
+    {
+     "title": "Fazenda Steakhouse",
+     "category": "Restaurante brasileiro",
+     "rating": 3.7,
+     "votes": 3,
+     "url": "https://fazendasteakhouse.com.br/"
+    }
+   ]
+  },
+  "variants": [
+   "a fazenda restaurante",
+   "fazenda restaurante",
+   "restaurante a fazenda",
+   "restaurante fazenda"
+  ],
+  "weeks_seen": 2
+ },
+ {
+  "keyword": "cardapio outback",
+  "category": "5_comida_eventos",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-22"
+  ],
+  "volume": 12100,
+  "cpc": 0.08,
+  "competition_index": 7,
+  "monthly": [
+   14800,
+   12100,
+   12100,
+   12100,
+   12100,
+   12100,
+   12100,
+   12100,
+   12100,
+   12100,
+   12100,
+   12100,
+   14800,
+   12100,
+   9900,
+   12100,
+   9900,
+   14800,
+   12100,
+   9900,
+   9900,
+   9900,
+   9900,
+   9900
+  ],
+  "growth": 0.82,
+  "last_seen": "2026-12-22",
+  "supply": {
+   "checked": "2026-12-22",
+   "results": 20,
+   "strong": 5,
+   "avg_rating": 4.45,
+   "median_votes": 5187,
+   "top": [
+    {
+     "title": "Outback Steakhouse",
+     "category": "Restaurante de carne",
+     "rating": 4.6,
+     "votes": 15094,
+     "url": "https://www.outback.com.br/"
+    },
+    {
+     "title": "Restaurante Outback Steakhouse",
+     "category": "Restaurante de carne",
+     "rating": 4.4,
+     "votes": 911,
+     "url": "https://www.outback.com.br/"
+    },
+    {
+     "title": "Shopping Eldorado Outback",
+     "category": "Restaurante de carne",
+     "rating": 4.5,
+     "votes": 9446,
+     "url": "https://www.outback.com.br/"
+    },
+    {
+     "title": "Outback Steakhouse Shopping Frei Caneca",
+     "category": "Restaurante de carne",
+     "rating": 4.5,
+     "votes": 4380,
+     "url": "https://www.outback.com.br/"
+    },
+    {
+     "title": "Outback Steakhouse",
+     "category": "Restaurante de carne",
+     "rating": 4.4,
+     "votes": 5994,
+     "url": "https://www.outback.com.br/"
+    },
+    {
+     "title": "Restaurante Outback Steakhouse",
+     "category": "Restaurante de carne",
+     "rating": 4.2,
+     "votes": 1085,
+     "url": "https://www.outback.com.br/"
+    }
+   ]
+  },
+  "variants": [
+   "cardápio do outback",
+   "cardápio outback",
+   "outback cardápio"
+  ],
+  "weeks_seen": 2
+ },
+ {
+  "keyword": "restaurantes shopping morumbi",
+  "category": "5_comida_eventos",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-22"
+  ],
+  "volume": 12100,
+  "cpc": 0.22,
+  "competition_index": 13,
+  "monthly": [
+   6600,
+   6600,
+   6600,
+   8100,
+   8100,
+   6600,
+   6600,
+   6600,
+   8100,
+   6600,
+   6600,
+   8100,
+   12100,
+   9900,
+   8100,
+   14800,
+   14800,
+   14800,
+   9900,
+   9900,
+   12100,
+   12100,
+   12100,
+   12100
+  ],
+  "growth": 1.7,
+  "last_seen": "2026-12-22",
+  "supply": {
+   "checked": "2026-12-22",
+   "results": 20,
+   "strong": 7,
+   "avg_rating": 4.47,
+   "median_votes": 1014,
+   "top": [
+    {
+     "title": "Fogo de Chão Morumbi",
+     "category": "Churrascaria",
+     "rating": 4.9,
+     "votes": 29283,
+     "url": "https://fogodechao.com.br/"
+    },
+    {
+     "title": "Zucco Cucina",
+     "category": "Restaurante italiano",
+     "rating": 4.8,
+     "votes": 8975,
+     "url": "https://cucina.zucco.com.br/"
+    },
+    {
+     "title": "Da Marino - Morumbi",
+     "category": "Restaurante italiano",
+     "rating": 4.8,
+     "votes": 1362,
+     "url": "https://www.alifenino.com.br/restaurante-da-marino/"
+    },
+    {
+     "title": "Fuoco e Farina",
+     "category": "Restaurante italiano",
+     "rating": 4.5,
+     "votes": 256,
+     "url": null
+    },
+    {
+     "title": "Pobre Juan Morumbi Shopping",
+     "category": "Restaurante",
+     "rating": 4.5,
+     "votes": 2349,
+     "url": "http://www.pobrejuan.com.br/"
+    },
+    {
+     "title": "Olive Garden",
+     "category": "Restaurante italiano",
+     "rating": 4.6,
+     "votes": 15908,
+     "url": "http://www.olivegardenbr.com.br/"
+    }
+   ]
+  },
+  "variants": [
+   "shopping morumbi restaurantes"
+  ],
+  "weeks_seen": 2
+ },
+ {
   "keyword": "sapateiro",
   "category": "6_bens_reparos",
   "first_seen": "2026-12-12",
@@ -183,6 +566,475 @@
      "rating": 4.7,
      "votes": 80,
      "url": "http://www.sapatariacometa.com.br/"
+    }
+   ]
+  },
+  "variants": [],
+  "weeks_seen": 2
+ },
+ {
+  "keyword": "restaurantes shopping eldorado",
+  "category": "5_comida_eventos",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-22"
+  ],
+  "volume": 6600,
+  "cpc": 0.1,
+  "competition_index": 9,
+  "monthly": [
+   6600,
+   6600,
+   6600,
+   8100,
+   8100,
+   8100,
+   6600,
+   8100,
+   6600,
+   6600,
+   8100,
+   8100,
+   8100,
+   8100,
+   6600,
+   6600,
+   6600,
+   8100,
+   5400,
+   8100,
+   6600,
+   6600,
+   6600,
+   6600
+  ],
+  "growth": 0.87,
+  "last_seen": "2026-12-22",
+  "supply": {
+   "checked": "2026-12-22",
+   "results": 20,
+   "strong": 7,
+   "avg_rating": 4.51,
+   "median_votes": 1629,
+   "top": [
+    {
+     "title": "Ninetto Trattoria",
+     "category": "Restaurante italiano",
+     "rating": 4.9,
+     "votes": 6738,
+     "url": "https://www.alifenino.com.br/resturante-ninetto-cucina/"
+    },
+    {
+     "title": "Coco Bambu - Eldorado",
+     "category": "Restaurante",
+     "rating": 4.8,
+     "votes": 12459,
+     "url": "http://www.cocobambu.com/"
+    },
+    {
+     "title": "Restaurante Ibiza",
+     "category": "Restaurante brasileiro",
+     "rating": 4.4,
+     "votes": 1508,
+     "url": "https://institucional.shoppingeldorado.com.br/lojas/ibiza.htm"
+    },
+    {
+     "title": "Pecorino Bar & Trattoria Eldorado: Massas, Risoto, Pizza, Vinho, Delivery SP",
+     "category": "Restaurante italiano",
+     "rating": 4.3,
+     "votes": 1895,
+     "url": "https://www.pecorino.com.br/"
+    },
+    {
+     "title": "Almanara - Shopping Eldorado",
+     "category": "Restaurante do Oriente Médio",
+     "rating": 4.5,
+     "votes": 2330,
+     "url": "http://www.almanara.com.br/"
+    },
+    {
+     "title": "La guapa",
+     "category": "Restaurante",
+     "rating": 4.6,
+     "votes": 375,
+     "url": "https://www.laguapa.com.br/"
+    }
+   ]
+  },
+  "variants": [
+   "shopping eldorado restaurantes"
+  ],
+  "weeks_seen": 2
+ },
+ {
+  "keyword": "galeteria",
+  "category": "5_comida_eventos",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-22"
+  ],
+  "volume": 5400,
+  "cpc": 0.15,
+  "competition_index": 20,
+  "monthly": [
+   5400,
+   5400,
+   4400,
+   5400,
+   5400,
+   5400,
+   5400,
+   5400,
+   5400,
+   5400,
+   6600,
+   5400,
+   5400,
+   5400,
+   4400,
+   5400,
+   5400,
+   5400,
+   4400,
+   4400,
+   5400,
+   5400,
+   4400,
+   5400
+  ],
+  "growth": 0.87,
+  "last_seen": "2026-12-22",
+  "supply": {
+   "checked": "2026-12-22",
+   "results": 20,
+   "strong": 3,
+   "avg_rating": 4.45,
+   "median_votes": 1233,
+   "top": [
+    {
+     "title": "Galeteria Dona Galô",
+     "category": "Restaurante de frango",
+     "rating": 4.4,
+     "votes": 1553,
+     "url": null
+    },
+    {
+     "title": "Galeto’s Jardins | Salão e Delivery",
+     "category": "Restaurante",
+     "rating": 4.1,
+     "votes": 327,
+     "url": "https://www.galetos.com.br/"
+    },
+    {
+     "title": "Di Paolo Pinheiros",
+     "category": "Restaurante italiano",
+     "rating": 4.6,
+     "votes": 2333,
+     "url": "http://www.dipaolo.com.br/"
+    },
+    {
+     "title": "A GALETERIA ASSADOS - Restaurante em Moema",
+     "category": "Restaurante de frango",
+     "rating": 4.4,
+     "votes": 2788,
+     "url": "https://www.agaleteriaassados.com.br/"
+    },
+    {
+     "title": "Di Paolo Vila Olímpia",
+     "category": "Restaurante italiano",
+     "rating": 4.6,
+     "votes": 4943,
+     "url": "https://dipaolo.com.br/"
+    },
+    {
+     "title": "Galeteria do Carlão",
+     "category": "Restaurante de frango",
+     "rating": 4.3,
+     "votes": 314,
+     "url": "https://criareeditardigital.com.br/cardapios/galeteriadocarlao/cardapio/mobile/index.html"
+    }
+   ]
+  },
+  "variants": [],
+  "weeks_seen": 2
+ },
+ {
+  "keyword": "bar do alemão",
+  "category": "5_comida_eventos",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-22"
+  ],
+  "volume": 5400,
+  "cpc": 0.21,
+  "competition_index": 7,
+  "monthly": [
+   3600,
+   3600,
+   3600,
+   5400,
+   5400,
+   5400,
+   4400,
+   5400,
+   5400,
+   5400,
+   5400,
+   5400,
+   5400,
+   5400,
+   4400,
+   5400,
+   5400,
+   5400,
+   5400,
+   5400,
+   6600,
+   5400,
+   5400,
+   6600
+  ],
+  "growth": 1.07,
+  "last_seen": "2026-12-22",
+  "supply": {
+   "checked": "2026-12-22",
+   "results": 20,
+   "strong": 8,
+   "avg_rating": 4.45,
+   "median_votes": 492,
+   "top": [
+    {
+     "title": "Alemão SP no Itaim Bibi",
+     "category": "Restaurante alemão",
+     "rating": 4.4,
+     "votes": 1459,
+     "url": "https://alemaosp.com.br/"
+    },
+    {
+     "title": "Bar do Alemão",
+     "category": "Restaurante",
+     "rating": 4.7,
+     "votes": 86,
+     "url": null
+    },
+    {
+     "title": "Bar do Alemão Vila Olímpia: Parmegiana, Buffet, Massas, Delivery, SP",
+     "category": "Restaurante",
+     "rating": 4.6,
+     "votes": 577,
+     "url": "https://www.instagram.com/bardoalemao_vilaolimpia/"
+    },
+    {
+     "title": "Alemão SP em Moema",
+     "category": "Restaurante",
+     "rating": 4.4,
+     "votes": 3335,
+     "url": "https://www.alemaosp.com.br/"
+    },
+    {
+     "title": "Bar do Alemão Vila Mariana",
+     "category": "Restaurante",
+     "rating": 4.6,
+     "votes": 22,
+     "url": "https://www.instagram.com/bardoalemao_vilamariana/"
+    },
+    {
+     "title": "Bar do Alemão Shopping Metrô Tatuapé: Parmegiana, Buffet, Massas, Delivery, SP",
+     "category": "Restaurante",
+     "rating": 4.9,
+     "votes": 4614,
+     "url": "https://www.instagram.com/bardoalemao_tatuape/"
+    }
+   ]
+  },
+  "variants": [],
+  "weeks_seen": 2
+ },
+ {
+  "keyword": "churrascaria marginal tiete",
+  "category": "5_comida_eventos",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-22"
+  ],
+  "volume": 5400,
+  "cpc": 0.08,
+  "competition_index": 18,
+  "monthly": [
+   9900,
+   5400,
+   5400,
+   8100,
+   6600,
+   8100,
+   6600,
+   6600,
+   6600,
+   5400,
+   6600,
+   6600,
+   6600,
+   4400,
+   4400,
+   5400,
+   4400,
+   5400,
+   4400,
+   5400,
+   6600,
+   5400,
+   5400,
+   5400
+  ],
+  "growth": 0.87,
+  "last_seen": "2026-12-22",
+  "supply": {
+   "checked": "2026-12-22",
+   "results": 15,
+   "strong": 6,
+   "avg_rating": 4.47,
+   "median_votes": 8873,
+   "top": [
+    {
+     "title": "D`Brescia Churrascaria | Marginal Tietê",
+     "category": "Churrascaria",
+     "rating": 4.4,
+     "votes": 8873,
+     "url": "https://dbrescia.com.br/tree/"
+    },
+    {
+     "title": "Marginal Grill",
+     "category": "Churrascaria",
+     "rating": 4.1,
+     "votes": 9526,
+     "url": "http://www.marginalgrill.com.br/"
+    },
+    {
+     "title": "Churrascaria Estância São Paulo",
+     "category": "Churrascaria",
+     "rating": 4.7,
+     "votes": 8341,
+     "url": "https://estanciachurrascariaeventos.com/"
+    },
+    {
+     "title": "Boizão Grill",
+     "category": "Churrascaria",
+     "rating": 4.3,
+     "votes": 13226,
+     "url": null
+    },
+    {
+     "title": "Maninho's Steak House | Churrascaria Rodizio",
+     "category": "Churrascaria",
+     "rating": 4.1,
+     "votes": 2326,
+     "url": "https://www.instagram.com/churrascaria.maninhos"
+    },
+    {
+     "title": "Churrascaria Bela Rio",
+     "category": "Churrascaria",
+     "rating": 4.4,
+     "votes": 10789,
+     "url": "https://www.instagram.com/churrascariabelario/"
+    }
+   ]
+  },
+  "variants": [
+   "churrascaria na marginal tiete"
+  ],
+  "weeks_seen": 2
+ },
+ {
+  "keyword": "sushi sao mateus",
+  "category": "5_comida_eventos",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-22"
+  ],
+  "volume": 5400,
+  "cpc": 0.11,
+  "competition_index": 7,
+  "monthly": [
+   5400,
+   4400,
+   4400,
+   5400,
+   5400,
+   5400,
+   5400,
+   6600,
+   6600,
+   5400,
+   5400,
+   5400,
+   6600,
+   6600,
+   8100,
+   6600,
+   5400,
+   5400,
+   5400,
+   5400,
+   5400,
+   5400,
+   4400,
+   4400
+  ],
+  "growth": 0.88,
+  "last_seen": "2026-12-22",
+  "supply": {
+   "checked": "2026-12-22",
+   "results": 16,
+   "strong": 9,
+   "avg_rating": 4.61,
+   "median_votes": 3794,
+   "top": [
+    {
+     "title": "OGURU Sushi & Bar - Itaim",
+     "category": "Restaurante japonês",
+     "rating": 4.4,
+     "votes": 1932,
+     "url": "https://www.ogurusushibar.com.br/"
+    },
+    {
+     "title": "Mirú Sushi Vila Matilde",
+     "category": "Restaurante japonês",
+     "rating": 4.8,
+     "votes": 2485,
+     "url": null
+    },
+    {
+     "title": "Hao Sushi",
+     "category": "Restaurante japonês",
+     "rating": 4.4,
+     "votes": 2696,
+     "url": null
+    },
+    {
+     "title": "Otera sushi Prime",
+     "category": "Restaurante japonês",
+     "rating": 4.7,
+     "votes": 6093,
+     "url": "https://www.instagram.com/kiyomisushimariana?igsh=cDNxYThzOGtoY21p"
+    },
+    {
+     "title": "Osaka Nikkei São Paulo",
+     "category": "Restaurante japonês",
+     "rating": 4.6,
+     "votes": 1279,
+     "url": "https://osakanikkei.com/sao-paulo/"
+    },
+    {
+     "title": "Sun Sushi",
+     "category": "Restaurante japonês",
+     "rating": 4.9,
+     "votes": 73,
+     "url": "https://sunsushi.com.br/"
     }
    ]
   },

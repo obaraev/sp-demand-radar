@@ -112,11 +112,25 @@
   "growth": 1.0
  },
  {
+  "keyword": "loup restaurante",
+  "category": "5_comida_eventos",
+  "volume": 2400,
+  "cpc": 0.81,
+  "growth": 0.81
+ },
+ {
   "keyword": "urbã cozinha vegana",
   "category": "5_comida_eventos",
   "volume": 1900,
   "cpc": 0.94,
   "growth": 0.89
+ },
+ {
+  "keyword": "seen restaurante",
+  "category": "5_comida_eventos",
+  "volume": 1900,
+  "cpc": 0.62,
+  "growth": 1.02
  },
  {
   "keyword": "joalheria paulista",
@@ -166,6 +180,20 @@
   "volume": 1000,
   "cpc": 0.87,
   "growth": 2.29
+ },
+ {
+  "keyword": "nelita restaurante",
+  "category": "5_comida_eventos",
+  "volume": 1000,
+  "cpc": 0.97,
+  "growth": 0.79
+ },
+ {
+  "keyword": "família ayala buffet e eventos",
+  "category": "5_comida_eventos",
+  "volume": 1000,
+  "cpc": 0.67,
+  "growth": 1.23
  },
  {
   "keyword": "guldi colchões",
@@ -273,6 +301,13 @@
   "growth": 1.74
  },
  {
+  "keyword": "restaurante seen",
+  "category": "5_comida_eventos",
+  "volume": 480,
+  "cpc": 0.53,
+  "growth": 0.71
+ },
+ {
   "keyword": "la vitta massagem",
   "category": "2_saude_beleza",
   "volume": 390,
@@ -299,6 +334,20 @@
   "volume": 390,
   "cpc": 0.87,
   "growth": 1.12
+ },
+ {
+  "keyword": "espaço moriah eventos",
+  "category": "5_comida_eventos",
+  "volume": 390,
+  "cpc": 1.1,
+  "growth": 1.02
+ },
+ {
+  "keyword": "buffet maria eventos",
+  "category": "5_comida_eventos",
+  "volume": 390,
+  "cpc": 0.81,
+  "growth": 1.85
  },
  {
   "keyword": "sistema omie",
@@ -728,6 +777,13 @@
   "growth": 1.62
  },
  {
+  "keyword": "itahy espaço de eventos",
+  "category": "5_comida_eventos",
+  "volume": 90,
+  "cpc": 3.57,
+  "growth": 0.52
+ },
+ {
   "keyword": "fenix funilaria e pintura",
   "category": "7_auto_servicos",
   "volume": 90,
@@ -761,6 +817,20 @@
   "volume": 70,
   "cpc": 2.82,
   "growth": 0.92
+ },
+ {
+  "keyword": "espaço hakka eventos",
+  "category": "5_comida_eventos",
+  "volume": 70,
+  "cpc": 1.3,
+  "growth": 4.9
+ },
+ {
+  "keyword": "omakase jun sakamoto",
+  "category": "5_comida_eventos",
+  "volume": 70,
+  "cpc": 1.08,
+  "growth": 2.27
  },
  {
   "keyword": "buffet espaco",
