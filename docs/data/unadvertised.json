@@ -388,7 +388,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-15"
+   "2026-12-15",
+   "2026-12-23"
   ],
   "volume": 8100,
   "cpc": 0.09,
@@ -420,7 +421,7 @@
    6600
   ],
   "growth": 0.94,
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-23",
   "supply": {
    "checked": "2026-12-15",
    "results": 20,
@@ -477,7 +478,7 @@
    "sapateiro sao paulo",
    "sapateiro são paulo"
   ],
-  "weeks_seen": 2
+  "weeks_seen": 3
  },
  {
   "keyword": "sapataria perto de mim",
@@ -485,7 +486,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-15"
+   "2026-12-15",
+   "2026-12-23"
   ],
   "volume": 8100,
   "cpc": 0.12,
@@ -517,7 +519,7 @@
    8100
   ],
   "growth": 1.15,
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-23",
   "supply": {
    "checked": "2026-12-15",
    "results": 20,
@@ -570,7 +572,7 @@
    ]
   },
   "variants": [],
-  "weeks_seen": 2
+  "weeks_seen": 3
  },
  {
   "keyword": "restaurantes shopping eldorado",
@@ -1514,7 +1516,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-15"
+   "2026-12-15",
+   "2026-12-23"
   ],
   "volume": 720,
   "cpc": 0.06,
@@ -1546,7 +1549,7 @@
    720
   ],
   "growth": 1.06,
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-23",
   "supply": {
    "checked": "2026-12-15",
    "results": 20,
@@ -1599,7 +1602,7 @@
    ]
   },
   "variants": [],
-  "weeks_seen": 2
+  "weeks_seen": 3
  },
  {
   "keyword": "kuka cabeleireiro",

@@ -553,6 +553,13 @@
   "growth": 1.74
  },
  {
+  "keyword": "mix moveis shopping d",
+  "category": "6_bens_reparos",
+  "volume": 170,
+  "cpc": 1.21,
+  "growth": 0.79
+ },
+ {
   "keyword": "preferida colchoes",
   "category": "6_bens_reparos",
   "volume": 170,
@@ -679,6 +686,13 @@
   "growth": 1.07
  },
  {
+  "keyword": "colchão casal guldi",
+  "category": "6_bens_reparos",
+  "volume": 110,
+  "cpc": 1.38,
+  "growth": 0.91
+ },
+ {
   "keyword": "novissa joias shopping d",
   "category": "6_bens_reparos",
   "volume": 110,
@@ -726,6 +740,20 @@
   "volume": 110,
   "cpc": 1.19,
   "growth": 2.82
+ },
+ {
+  "keyword": "colchao guldi solteiro",
+  "category": "6_bens_reparos",
+  "volume": 110,
+  "cpc": 0.83,
+  "growth": 1.53
+ },
+ {
+  "keyword": "colchão solteiro guldi",
+  "category": "6_bens_reparos",
+  "volume": 110,
+  "cpc": 0.79,
+  "growth": 1.19
  },
  {
   "keyword": "dddrin dedetização",
@@ -789,6 +817,13 @@
   "volume": 90,
   "cpc": 1.57,
   "growth": 1.17
+ },
+ {
+  "keyword": "joalheria van cleef",
+  "category": "6_bens_reparos",
+  "volume": 70,
+  "cpc": 2.48,
+  "growth": 0.55
  },
  {
   "keyword": "quick massage para empresas",
