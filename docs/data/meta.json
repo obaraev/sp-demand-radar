@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-23T16:44Z",
+ "updated": "2026-12-24T16:37Z",
  "mock": false,
- "category_today": "6_bens_reparos",
+ "category_today": "7_auto_servicos",
  "status": "ok",
  "keywords_tracked": 3688,
- "supply_checked": 1697,
- "spend_month": 3.95,
+ "supply_checked": 1742,
+ "spend_month": 4.1,
  "budget_month": 15,
  "spend_by_month": {
-  "2026-12": 3.946
+  "2026-12": 4.098
  },
  "categories": [
   "1_casa_reforma",
@@ -21,18 +21,6 @@
   "8_b2b_empresas"
  ],
  "recent_runs": [
-  {
-   "date": "2026-12-12",
-   "category": "6_bens_reparos",
-   "status": "ok",
-   "cost": 0.12,
-   "log": [
-    "run 2026-12-12T15:27:34Z",
-    "location resolved: Sao Paulo,State of Sao Paulo,Brazil = 1001773",
-    "6_bens_reparos: 15176 suggestions, 400 kept after filters",
-    "supply checks done: 15"
-   ]
-  },
   {
    "date": "2026-12-12",
    "category": "all",
@@ -210,6 +198,18 @@
     "supply check failed for 'ouro branco joia': Task error 40102: No Search Results.",
     "supply check failed for 'colchao a vacuo': Task error 40102: No Search Results.",
     "6_bens_reparos: supply checks done: 28"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "category": "7_auto_servicos",
+   "status": "ok",
+   "cost": 0.152,
+   "log": [
+    "run 2026-12-24T16:36:21Z",
+    "7_auto_servicos: 9083 suggestions, 400 kept after filters, 4 unadvertised",
+    "supply check failed for 'blindagem nivel 3a': Task error 40102: No Search Results.",
+    "7_auto_servicos: supply checks done: 29"
    ]
   }
  ]

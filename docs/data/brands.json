@@ -553,6 +553,13 @@
   "growth": 1.74
  },
  {
+  "keyword": "chaveiro jaragua",
+  "category": "7_auto_servicos",
+  "volume": 210,
+  "cpc": 0.77,
+  "growth": 1.33
+ },
+ {
   "keyword": "mix moveis shopping d",
   "category": "6_bens_reparos",
   "volume": 170,
@@ -600,6 +607,13 @@
   "volume": 170,
   "cpc": 1.15,
   "growth": 1.85
+ },
+ {
+  "keyword": "lucas envelopamento",
+  "category": "7_auto_servicos",
+  "volume": 170,
+  "cpc": 0.7,
+  "growth": 1.67
  },
  {
   "keyword": "jóias brasil",
@@ -663,6 +677,20 @@
   "volume": 140,
   "cpc": 1.07,
   "growth": 1.33
+ },
+ {
+  "keyword": "tuco chaveiro",
+  "category": "7_auto_servicos",
+  "volume": 140,
+  "cpc": 0.97,
+  "growth": 1.27
+ },
+ {
+  "keyword": "hipervision envelopamento",
+  "category": "7_auto_servicos",
+  "volume": 140,
+  "cpc": 0.69,
+  "growth": 1.79
  },
  {
   "keyword": "mz lume brindes corporativos",
@@ -740,6 +768,13 @@
   "volume": 110,
   "cpc": 1.19,
   "growth": 2.82
+ },
+ {
+  "keyword": "brr blindagens",
+  "category": "7_auto_servicos",
+  "volume": 110,
+  "cpc": 0.74,
+  "growth": 2.07
  },
  {
   "keyword": "colchao guldi solteiro",
@@ -950,6 +985,13 @@
   "volume": 50,
   "cpc": 5.19,
   "growth": 1.21
+ },
+ {
+  "keyword": "renov funilaria e pintura",
+  "category": "7_auto_servicos",
+  "volume": 50,
+  "cpc": 2.19,
+  "growth": 0.72
  },
  {
   "keyword": "vrz blindagem",

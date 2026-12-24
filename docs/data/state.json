@@ -200,10 +200,22 @@
     "supply check failed for 'colchao a vacuo': Task error 40102: No Search Results.",
     "6_bens_reparos: supply checks done: 28"
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "category": "7_auto_servicos",
+   "status": "ok",
+   "cost": 0.152,
+   "log": [
+    "run 2026-12-24T16:36:21Z",
+    "7_auto_servicos: 9083 suggestions, 400 kept after filters, 4 unadvertised",
+    "supply check failed for 'blindagem nivel 3a': Task error 40102: No Search Results.",
+    "7_auto_servicos: supply checks done: 29"
+   ]
   }
  ],
  "spend": {
-  "2026-12": 3.946
+  "2026-12": 4.098
  },
  "location_code": 1001773
 }

@@ -9979,7 +9979,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-16"
+   "2026-12-16",
+   "2026-12-24"
   ],
   "volume": 5400,
   "cpc": 0,
@@ -10011,7 +10012,7 @@
    4400
   ],
   "growth": 0.88,
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-24",
   "supply": {
    "checked": "2026-12-16",
    "results": 20,
@@ -10070,7 +10071,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-16"
+   "2026-12-16",
+   "2026-12-24"
   ],
   "volume": 1600,
   "cpc": 0,
@@ -10102,7 +10104,7 @@
    1900
   ],
   "growth": 1.64,
-  "last_seen": "2026-12-16"
+  "last_seen": "2026-12-24"
  },
  "bradesco concierge": {
   "keyword": "bradesco concierge",
@@ -10110,7 +10112,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-16"
+   "2026-12-16",
+   "2026-12-24"
   ],
   "volume": 880,
   "cpc": 0,
@@ -10142,7 +10145,7 @@
    720
   ],
   "growth": 0.94,
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-24",
   "supply": {
    "checked": "2026-12-16",
    "results": 19,
@@ -10201,7 +10204,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-16"
+   "2026-12-16",
+   "2026-12-24"
   ],
   "volume": 720,
   "cpc": 0,
@@ -10233,7 +10237,7 @@
    720
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-16"
+  "last_seen": "2026-12-24"
  },
  "lavoro vita medicina e segurança do trabalho": {
   "keyword": "lavoro vita medicina e segurança do trabalho",
