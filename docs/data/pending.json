@@ -740,7 +740,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-26"
   ],
   "volume": 170,
   "cpc": 4.37,
@@ -772,7 +773,7 @@
    210
   ],
   "growth": 1.02,
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-26",
   "group": "cano desentupidor esgoto",
   "components": {
    "demand": 0.2,
@@ -782,7 +783,7 @@
   },
   "score": null,
   "pre_score": 51.9,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": []
  },
@@ -1741,58 +1742,6 @@
   "variants": []
  },
  {
-  "keyword": "empresa de higienização de estofados",
-  "category": "1_casa_reforma",
-  "first_seen": "2026-12-12",
-  "seen": [
-   "2026-12-12",
-   "2026-12-18"
-  ],
-  "volume": 50,
-  "cpc": 5,
-  "brand": false,
-  "competition_index": 76,
-  "monthly": [
-   70,
-   70,
-   50,
-   90,
-   70,
-   50,
-   70,
-   50,
-   70,
-   50,
-   50,
-   40,
-   40,
-   50,
-   70,
-   50,
-   40,
-   70,
-   70,
-   90,
-   90,
-   50,
-   40,
-   50
-  ],
-  "growth": 1.0,
-  "last_seen": "2026-12-18",
-  "group": "empresa estofado higienizacao",
-  "components": {
-   "demand": 0.0,
-   "value": 0.82,
-   "growth": 0.5,
-   "gap": null
-  },
-  "score": null,
-  "pre_score": 46.9,
-  "weeks_seen": 2,
-  "variants": []
- },
- {
   "keyword": "co working itaim",
   "category": "8_b2b_empresas",
   "first_seen": "2026-12-17",
@@ -1842,270 +1791,6 @@
   "score": null,
   "pre_score": 46.9,
   "weeks_seen": 2,
-  "variants": []
- },
- {
-  "keyword": "assistencia ar condicionado",
-  "category": "1_casa_reforma",
-  "first_seen": "2026-12-12",
-  "seen": [
-   "2026-12-12",
-   "2026-12-18"
-  ],
-  "volume": 170,
-  "cpc": 1.86,
-  "competition_index": 69,
-  "monthly": [
-   210,
-   260,
-   480,
-   170,
-   140,
-   90,
-   40,
-   140,
-   70,
-   50,
-   90,
-   50,
-   390,
-   320,
-   140,
-   90,
-   390,
-   90,
-   70,
-   40,
-   70,
-   70,
-   110,
-   210
-  ],
-  "growth": 2.05,
-  "last_seen": "2026-12-18",
-  "group": "ar assistencia condicionado",
-  "components": {
-   "demand": 0.2,
-   "value": 0.44,
-   "growth": 1.0,
-   "gap": null
-  },
-  "score": null,
-  "pre_score": 46.8,
-  "weeks_seen": 2,
-  "brand": false,
-  "variants": []
- },
- {
-  "keyword": "encanador zona leste",
-  "category": "1_casa_reforma",
-  "first_seen": "2026-12-12",
-  "seen": [
-   "2026-12-12",
-   "2026-12-18"
-  ],
-  "volume": 170,
-  "cpc": 5.01,
-  "competition_index": 80,
-  "monthly": [
-   170,
-   260,
-   260,
-   260,
-   210,
-   210,
-   210,
-   210,
-   170,
-   170,
-   260,
-   210,
-   260,
-   210,
-   170,
-   170,
-   170,
-   140,
-   110,
-   140,
-   140,
-   140,
-   110,
-   140
-  ],
-  "growth": 0.61,
-  "last_seen": "2026-12-18",
-  "group": "encanador leste",
-  "components": {
-   "demand": 0.2,
-   "value": 0.82,
-   "growth": 0.14,
-   "gap": null
-  },
-  "score": null,
-  "pre_score": 46.7,
-  "weeks_seen": 2,
-  "brand": false,
-  "variants": [
-   "encanador na zona leste"
-  ]
- },
- {
-  "keyword": "tecnico geladeira electrolux",
-  "category": "1_casa_reforma",
-  "first_seen": "2026-12-12",
-  "seen": [
-   "2026-12-12",
-   "2026-12-18"
-  ],
-  "volume": 110,
-  "cpc": 4.16,
-  "competition_index": 93,
-  "monthly": [
-   110,
-   110,
-   170,
-   170,
-   170,
-   110,
-   90,
-   90,
-   110,
-   110,
-   70,
-   110,
-   170,
-   140,
-   90,
-   90,
-   110,
-   70,
-   90,
-   110,
-   90,
-   70,
-   50,
-   140
-  ],
-  "growth": 0.9,
-  "last_seen": "2026-12-18",
-  "group": "electrolux geladeira tecnico",
-  "components": {
-   "demand": 0.13,
-   "value": 0.75,
-   "growth": 0.42,
-   "gap": null
-  },
-  "score": null,
-  "pre_score": 46.7,
-  "weeks_seen": 2,
-  "brand": false,
-  "variants": []
- },
- {
-  "keyword": "conserto geladeira electrolux",
-  "category": "1_casa_reforma",
-  "first_seen": "2026-12-12",
-  "seen": [
-   "2026-12-12",
-   "2026-12-18"
-  ],
-  "volume": 90,
-  "cpc": 3.26,
-  "competition_index": 83,
-  "monthly": [
-   110,
-   170,
-   70,
-   210,
-   110,
-   90,
-   70,
-   90,
-   110,
-   90,
-   90,
-   70,
-   140,
-   90,
-   70,
-   90,
-   70,
-   40,
-   50,
-   70,
-   70,
-   110,
-   70,
-   140
-  ],
-  "growth": 1.28,
-  "last_seen": "2026-12-18",
-  "group": "conserto electrolux geladeira",
-  "components": {
-   "demand": 0.1,
-   "value": 0.65,
-   "growth": 0.68,
-   "gap": null
-  },
-  "score": null,
-  "pre_score": 46.4,
-  "weeks_seen": 2,
-  "brand": false,
-  "variants": [
-   "geladeira electrolux conserto"
-  ]
- },
- {
-  "keyword": "loja de cortinas e persianas",
-  "category": "1_casa_reforma",
-  "first_seen": "2026-12-12",
-  "seen": [
-   "2026-12-12",
-   "2026-12-18"
-  ],
-  "volume": 110,
-  "cpc": 3.07,
-  "competition_index": 36,
-  "monthly": [
-   70,
-   90,
-   90,
-   140,
-   110,
-   70,
-   110,
-   110,
-   110,
-   90,
-   70,
-   70,
-   70,
-   90,
-   90,
-   110,
-   110,
-   110,
-   110,
-   90,
-   170,
-   110,
-   90,
-   90
-  ],
-  "growth": 1.26,
-  "last_seen": "2026-12-18",
-  "group": "cortina loja persiana",
-  "components": {
-   "demand": 0.13,
-   "value": 0.63,
-   "growth": 0.67,
-   "gap": null
-  },
-  "score": null,
-  "pre_score": 46.3,
-  "weeks_seen": 2,
-  "brand": false,
   "variants": []
  },
  {
@@ -2161,227 +1846,13 @@
   "variants": []
  },
  {
-  "keyword": "marcenaria sob medida",
-  "category": "1_casa_reforma",
-  "first_seen": "2026-12-12",
-  "seen": [
-   "2026-12-12",
-   "2026-12-18"
-  ],
-  "volume": 170,
-  "cpc": 2.8,
-  "competition_index": 98,
-  "monthly": [
-   90,
-   140,
-   110,
-   140,
-   140,
-   140,
-   170,
-   140,
-   140,
-   210,
-   140,
-   110,
-   110,
-   140,
-   170,
-   140,
-   170,
-   390,
-   210,
-   140,
-   170,
-   170,
-   170,
-   210
-  ],
-  "growth": 1.2,
-  "last_seen": "2026-12-18",
-  "group": "marcenaria medida sob",
-  "components": {
-   "demand": 0.2,
-   "value": 0.59,
-   "growth": 0.63,
-   "gap": null
-  },
-  "score": null,
-  "pre_score": 46.2,
-  "weeks_seen": 2,
-  "brand": false,
-  "variants": []
- },
- {
-  "keyword": "cortinas e persianas",
-  "category": "1_casa_reforma",
-  "first_seen": "2026-12-12",
-  "seen": [
-   "2026-12-12",
-   "2026-12-18"
-  ],
-  "volume": 320,
-  "cpc": 3.88,
-  "competition_index": 100,
-  "monthly": [
-   210,
-   390,
-   210,
-   320,
-   480,
-   260,
-   210,
-   210,
-   390,
-   390,
-   320,
-   210,
-   170,
-   260,
-   210,
-   260,
-   880,
-   720,
-   210,
-   320,
-   210,
-   210,
-   170,
-   170
-  ],
-  "growth": 0.6,
-  "last_seen": "2026-12-18",
-  "group": "cortina persiana",
-  "components": {
-   "demand": 0.31,
-   "value": 0.72,
-   "growth": 0.13,
-   "gap": null
-  },
-  "score": null,
-  "pre_score": 45.9,
-  "weeks_seen": 2,
-  "brand": false,
-  "variants": [
-   "cortina persiana",
-   "cortinas persianas"
-  ]
- },
- {
-  "keyword": "lava sofa",
-  "category": "1_casa_reforma",
-  "first_seen": "2026-12-12",
-  "seen": [
-   "2026-12-12",
-   "2026-12-18"
-  ],
-  "volume": 210,
-  "cpc": 3.69,
-  "competition_index": 100,
-  "monthly": [
-   320,
-   320,
-   260,
-   320,
-   320,
-   210,
-   170,
-   170,
-   140,
-   210,
-   210,
-   260,
-   260,
-   210,
-   210,
-   210,
-   170,
-   170,
-   170,
-   170,
-   170,
-   170,
-   140,
-   210
-  ],
-  "growth": 0.76,
-  "last_seen": "2026-12-18",
-  "group": "lava sofa",
-  "components": {
-   "demand": 0.24,
-   "value": 0.7,
-   "growth": 0.3,
-   "gap": null
-  },
-  "score": null,
-  "pre_score": 45.9,
-  "weeks_seen": 2,
-  "brand": false,
-  "variants": []
- },
- {
-  "keyword": "marcenaria moveis planejados",
-  "category": "1_casa_reforma",
-  "first_seen": "2026-12-12",
-  "seen": [
-   "2026-12-12",
-   "2026-12-18"
-  ],
-  "volume": 140,
-  "cpc": 3.41,
-  "competition_index": 48,
-  "monthly": [
-   140,
-   170,
-   210,
-   210,
-   210,
-   170,
-   170,
-   320,
-   170,
-   210,
-   140,
-   140,
-   110,
-   170,
-   140,
-   170,
-   140,
-   140,
-   210,
-   140,
-   140,
-   140,
-   170,
-   170
-  ],
-  "growth": 0.98,
-  "last_seen": "2026-12-18",
-  "group": "marcenaria movei planejado",
-  "components": {
-   "demand": 0.17,
-   "value": 0.67,
-   "growth": 0.49,
-   "gap": null
-  },
-  "score": null,
-  "pre_score": 45.9,
-  "weeks_seen": 2,
-  "brand": false,
-  "variants": [
-   "marcenaria para moveis planejados",
-   "moveis marcenaria planejados",
-   "moveis planejados marcenaria"
-  ]
- },
- {
   "keyword": "desentupir cano de esgoto",
   "category": "1_casa_reforma",
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-26"
   ],
   "volume": 70,
   "cpc": 6.4,
@@ -2413,7 +1884,7 @@
    50
   ],
   "growth": 0.61,
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-26",
   "group": "cano desentupir esgoto",
   "components": {
    "demand": 0.06,
@@ -2423,7 +1894,7 @@
   },
   "score": null,
   "pre_score": 45.9,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": [
    "desentupir canos de esgoto"
@@ -2698,62 +2169,6 @@
   ]
  },
  {
-  "keyword": "cortina sob medida",
-  "category": "1_casa_reforma",
-  "first_seen": "2026-12-12",
-  "seen": [
-   "2026-12-12",
-   "2026-12-18"
-  ],
-  "volume": 320,
-  "cpc": 3.16,
-  "competition_index": 100,
-  "monthly": [
-   320,
-   390,
-   390,
-   390,
-   390,
-   390,
-   390,
-   480,
-   480,
-   480,
-   480,
-   390,
-   260,
-   390,
-   320,
-   390,
-   390,
-   320,
-   320,
-   260,
-   390,
-   320,
-   320,
-   390
-  ],
-  "growth": 0.76,
-  "last_seen": "2026-12-18",
-  "group": "cortina medida sob",
-  "components": {
-   "demand": 0.31,
-   "value": 0.64,
-   "growth": 0.3,
-   "gap": null
-  },
-  "score": null,
-  "pre_score": 45.6,
-  "weeks_seen": 2,
-  "brand": false,
-  "variants": [
-   "cortina sob medidas",
-   "cortina sobmedida",
-   "cortinas sob medida"
-  ]
- },
- {
   "keyword": "cowork regus",
   "category": "8_b2b_empresas",
   "first_seen": "2026-12-17",
@@ -2966,61 +2381,6 @@
   ]
  },
  {
-  "keyword": "automação residencial",
-  "category": "1_casa_reforma",
-  "first_seen": "2026-12-12",
-  "seen": [
-   "2026-12-12",
-   "2026-12-18"
-  ],
-  "volume": 1000,
-  "cpc": 1.89,
-  "competition_index": 91,
-  "monthly": [
-   880,
-   1900,
-   1900,
-   1300,
-   1000,
-   1000,
-   1300,
-   1300,
-   1600,
-   1300,
-   1000,
-   1000,
-   720,
-   1000,
-   1000,
-   1300,
-   1000,
-   1000,
-   1000,
-   720,
-   1000,
-   1300,
-   880,
-   720
-  ],
-  "growth": 0.88,
-  "last_seen": "2026-12-18",
-  "group": "automacao residencial",
-  "components": {
-   "demand": 0.5,
-   "value": 0.44,
-   "growth": 0.41,
-   "gap": null
-  },
-  "score": null,
-  "pre_score": 45.5,
-  "weeks_seen": 2,
-  "brand": false,
-  "variants": [
-   "automacão residencial",
-   "automaçao residencial"
-  ]
- },
- {
   "keyword": "coworking avenida paulista",
   "category": "8_b2b_empresas",
   "first_seen": "2026-12-17",
@@ -3128,115 +2488,6 @@
   ]
  },
  {
-  "keyword": "reforma apartamento",
-  "category": "1_casa_reforma",
-  "first_seen": "2026-12-12",
-  "seen": [
-   "2026-12-12",
-   "2026-12-18"
-  ],
-  "volume": 170,
-  "cpc": 4.85,
-  "competition_index": 51,
-  "monthly": [
-   390,
-   320,
-   320,
-   320,
-   210,
-   260,
-   210,
-   210,
-   260,
-   320,
-   320,
-   170,
-   170,
-   210,
-   170,
-   210,
-   170,
-   210,
-   170,
-   170,
-   170,
-   170,
-   140,
-   140
-  ],
-  "growth": 0.56,
-  "last_seen": "2026-12-18",
-  "group": "apartamento reforma",
-  "components": {
-   "demand": 0.2,
-   "value": 0.81,
-   "growth": 0.08,
-   "gap": null
-  },
-  "score": null,
-  "pre_score": 45.1,
-  "weeks_seen": 2,
-  "brand": false,
-  "variants": [
-   "reforma apê",
-   "reforma de apartamento",
-   "reforma do apartamento",
-   "reformas de apto"
-  ]
- },
- {
-  "keyword": "assistencia geladeira",
-  "category": "1_casa_reforma",
-  "first_seen": "2026-12-12",
-  "seen": [
-   "2026-12-12",
-   "2026-12-18"
-  ],
-  "volume": 260,
-  "cpc": 2.44,
-  "competition_index": 54,
-  "monthly": [
-   480,
-   480,
-   590,
-   390,
-   260,
-   260,
-   320,
-   260,
-   140,
-   210,
-   170,
-   170,
-   390,
-   320,
-   210,
-   210,
-   320,
-   260,
-   210,
-   210,
-   260,
-   210,
-   170,
-   210
-  ],
-  "growth": 1.07,
-  "last_seen": "2026-12-18",
-  "group": "assistencia geladeira",
-  "components": {
-   "demand": 0.28,
-   "value": 0.54,
-   "growth": 0.55,
-   "gap": null
-  },
-  "score": null,
-  "pre_score": 45.1,
-  "weeks_seen": 2,
-  "brand": false,
-  "variants": []
- },
- {
   "keyword": "contador direto",
   "category": "8_b2b_empresas",
   "first_seen": "2026-12-17",
@@ -3287,60 +2538,6 @@
   "pre_score": 45.1,
   "weeks_seen": 2,
   "variants": []
- },
- {
-  "keyword": "dedetizadora zona sul",
-  "category": "1_casa_reforma",
-  "first_seen": "2026-12-12",
-  "seen": [
-   "2026-12-12",
-   "2026-12-18"
-  ],
-  "volume": 50,
-  "cpc": 10.47,
-  "competition_index": 93,
-  "monthly": [
-   110,
-   90,
-   50,
-   70,
-   140,
-   140,
-   70,
-   110,
-   70,
-   110,
-   70,
-   70,
-   50,
-   70,
-   110,
-   40,
-   30,
-   30,
-   30,
-   90,
-   40,
-   20,
-   20,
-   20
-  ],
-  "growth": 0.24,
-  "last_seen": "2026-12-18",
-  "group": "dedetizadora sul",
-  "components": {
-   "demand": 0.0,
-   "value": 1.0,
-   "growth": 0.0,
-   "gap": null
-  },
-  "score": null,
-  "pre_score": 45.0,
-  "weeks_seen": 2,
-  "brand": false,
-  "variants": [
-   "dedetizadora na zona sul"
-  ]
  },
  {
   "keyword": "d+ saúde medicina e segurança do trabalho",
@@ -3447,60 +2644,6 @@
   "variants": []
  },
  {
-  "keyword": "eletricista residencial",
-  "category": "1_casa_reforma",
-  "first_seen": "2026-12-12",
-  "seen": [
-   "2026-12-12",
-   "2026-12-18"
-  ],
-  "volume": 880,
-  "cpc": 1.57,
-  "competition_index": 65,
-  "monthly": [
-   590,
-   720,
-   720,
-   880,
-   880,
-   1600,
-   1300,
-   1300,
-   1600,
-   1300,
-   1000,
-   590,
-   480,
-   720,
-   590,
-   720,
-   720,
-   880,
-   880,
-   880,
-   880,
-   1300,
-   1000,
-   880
-  ],
-  "growth": 1.1,
-  "last_seen": "2026-12-18",
-  "group": "eletricista residencial",
-  "components": {
-   "demand": 0.48,
-   "value": 0.37,
-   "growth": 0.57,
-   "gap": null
-  },
-  "score": null,
-  "pre_score": 44.9,
-  "weeks_seen": 2,
-  "brand": false,
-  "variants": [
-   "eletricista residencial perto de mim"
-  ]
- },
- {
   "keyword": "software erp",
   "category": "8_b2b_empresas",
   "first_seen": "2026-12-17",
@@ -3551,60 +2694,6 @@
   "pre_score": 44.7,
   "weeks_seen": 2,
   "variants": []
- },
- {
-  "keyword": "assistência técnica brastemp geladeira",
-  "category": "1_casa_reforma",
-  "first_seen": "2026-12-12",
-  "seen": [
-   "2026-12-12",
-   "2026-12-18"
-  ],
-  "volume": 320,
-  "cpc": 3.14,
-  "competition_index": 82,
-  "monthly": [
-   720,
-   590,
-   590,
-   480,
-   480,
-   480,
-   390,
-   320,
-   390,
-   480,
-   390,
-   390,
-   480,
-   480,
-   390,
-   390,
-   390,
-   260,
-   210,
-   320,
-   320,
-   320,
-   260,
-   320
-  ],
-  "growth": 0.71,
-  "last_seen": "2026-12-18",
-  "group": "assistencia brastemp geladeira tecnica",
-  "components": {
-   "demand": 0.31,
-   "value": 0.64,
-   "growth": 0.25,
-   "gap": null
-  },
-  "score": null,
-  "pre_score": 44.6,
-  "weeks_seen": 2,
-  "brand": false,
-  "variants": [
-   "assistencia tecnica geladeira brastemp"
-  ]
  },
  {
   "keyword": "conta azul erp",
@@ -3823,113 +2912,6 @@
   ]
  },
  {
-  "keyword": "paisagismo",
-  "category": "1_casa_reforma",
-  "first_seen": "2026-12-12",
-  "seen": [
-   "2026-12-12",
-   "2026-12-18"
-  ],
-  "volume": 1900,
-  "cpc": 1.63,
-  "competition_index": 46,
-  "monthly": [
-   1900,
-   2400,
-   2400,
-   2900,
-   2900,
-   2400,
-   1900,
-   2400,
-   2400,
-   2400,
-   2400,
-   2400,
-   1600,
-   1900,
-   1900,
-   2400,
-   1900,
-   2400,
-   1600,
-   1600,
-   1900,
-   1900,
-   1600,
-   1600
-  ],
-  "growth": 0.71,
-  "last_seen": "2026-12-18",
-  "group": "paisagismo",
-  "components": {
-   "demand": 0.61,
-   "value": 0.39,
-   "growth": 0.25,
-   "gap": null
-  },
-  "score": null,
-  "pre_score": 43.9,
-  "weeks_seen": 2,
-  "brand": false,
-  "variants": [
-   "paisagismo são paulo",
-   "paisagista"
-  ]
- },
- {
-  "keyword": "empresa de manutenção de ar condicionado",
-  "category": "1_casa_reforma",
-  "first_seen": "2026-12-12",
-  "seen": [
-   "2026-12-12",
-   "2026-12-18"
-  ],
-  "volume": 70,
-  "cpc": 3.36,
-  "brand": false,
-  "competition_index": 95,
-  "monthly": [
-   50,
-   140,
-   170,
-   320,
-   90,
-   110,
-   50,
-   40,
-   70,
-   70,
-   50,
-   50,
-   70,
-   110,
-   70,
-   110,
-   90,
-   50,
-   110,
-   40,
-   70,
-   70,
-   50,
-   70
-  ],
-  "growth": 1.12,
-  "last_seen": "2026-12-18",
-  "group": "ar condicionado empresa manutencao",
-  "components": {
-   "demand": 0.06,
-   "value": 0.67,
-   "growth": 0.58,
-   "gap": null
-  },
-  "score": null,
-  "pre_score": 43.9,
-  "weeks_seen": 2,
-  "variants": []
- },
- {
   "keyword": "saude ocupacional",
   "category": "8_b2b_empresas",
   "first_seen": "2026-12-17",
@@ -3981,112 +2963,6 @@
   "weeks_seen": 2,
   "variants": [
    "saúde ocupacional"
-  ]
- },
- {
-  "keyword": "encanador hidráulico",
-  "category": "1_casa_reforma",
-  "first_seen": "2026-12-12",
-  "seen": [
-   "2026-12-12",
-   "2026-12-18"
-  ],
-  "volume": 90,
-  "cpc": 4.01,
-  "competition_index": 33,
-  "monthly": [
-   140,
-   140,
-   110,
-   170,
-   170,
-   90,
-   90,
-   110,
-   90,
-   90,
-   140,
-   70,
-   90,
-   110,
-   110,
-   90,
-   50,
-   70,
-   110,
-   70,
-   70,
-   70,
-   70,
-   110
-  ],
-  "growth": 0.83,
-  "last_seen": "2026-12-18",
-  "group": "encanador hidraulico",
-  "components": {
-   "demand": 0.1,
-   "value": 0.73,
-   "growth": 0.37,
-   "gap": null
-  },
-  "score": null,
-  "pre_score": 43.8,
-  "weeks_seen": 2,
-  "brand": false,
-  "variants": []
- },
- {
-  "keyword": "tecnico geladeira brastemp",
-  "category": "1_casa_reforma",
-  "first_seen": "2026-12-12",
-  "seen": [
-   "2026-12-12",
-   "2026-12-18"
-  ],
-  "volume": 110,
-  "cpc": 3.25,
-  "competition_index": 79,
-  "monthly": [
-   90,
-   140,
-   170,
-   170,
-   140,
-   110,
-   110,
-   110,
-   110,
-   140,
-   70,
-   90,
-   170,
-   90,
-   110,
-   110,
-   110,
-   70,
-   70,
-   90,
-   90,
-   90,
-   70,
-   140
-  ],
-  "growth": 1.0,
-  "last_seen": "2026-12-18",
-  "group": "brastemp geladeira tecnico",
-  "components": {
-   "demand": 0.13,
-   "value": 0.65,
-   "growth": 0.5,
-   "gap": null
-  },
-  "score": null,
-  "pre_score": 43.8,
-  "weeks_seen": 2,
-  "brand": false,
-  "variants": [
-   "tecnico brastemp geladeira"
   ]
  },
  {
@@ -4197,60 +3073,6 @@
   "variants": []
  },
  {
-  "keyword": "pintor residencial",
-  "category": "1_casa_reforma",
-  "first_seen": "2026-12-12",
-  "seen": [
-   "2026-12-12",
-   "2026-12-18"
-  ],
-  "volume": 590,
-  "cpc": 1.08,
-  "competition_index": 33,
-  "monthly": [
-   480,
-   590,
-   720,
-   880,
-   590,
-   590,
-   590,
-   880,
-   590,
-   480,
-   480,
-   480,
-   320,
-   480,
-   480,
-   590,
-   480,
-   480,
-   720,
-   590,
-   720,
-   720,
-   1300,
-   590
-  ],
-  "growth": 1.81,
-  "last_seen": "2026-12-18",
-  "group": "pintor residencial",
-  "components": {
-   "demand": 0.41,
-   "value": 0.23,
-   "growth": 0.93,
-   "gap": null
-  },
-  "score": null,
-  "pre_score": 43.3,
-  "weeks_seen": 2,
-  "brand": false,
-  "variants": [
-   "pintores residenciais"
-  ]
- },
- {
   "keyword": "brindes personalizados em são paulo",
   "category": "8_b2b_empresas",
   "first_seen": "2026-12-17",
@@ -4359,60 +3181,6 @@
   "variants": []
  },
  {
-  "keyword": "persiana blackout",
-  "category": "1_casa_reforma",
-  "first_seen": "2026-12-12",
-  "seen": [
-   "2026-12-12",
-   "2026-12-18"
-  ],
-  "volume": 6600,
-  "cpc": 0.86,
-  "competition_index": 100,
-  "monthly": [
-   8100,
-   9900,
-   8100,
-   8100,
-   6600,
-   6600,
-   6600,
-   6600,
-   6600,
-   6600,
-   6600,
-   6600,
-   6600,
-   6600,
-   5400,
-   6600,
-   5400,
-   5400,
-   5400,
-   6600,
-   6600,
-   5400,
-   5400,
-   6600
-  ],
-  "growth": 0.88,
-  "last_seen": "2026-12-18",
-  "group": "black out persiana",
-  "components": {
-   "demand": 0.81,
-   "value": 0.14,
-   "growth": 0.41,
-   "gap": null
-  },
-  "score": null,
-  "pre_score": 42.9,
-  "weeks_seen": 2,
-  "brand": false,
-  "variants": [
-   "persiana black out"
-  ]
- },
- {
   "keyword": "contabilidade para dentista",
   "category": "8_b2b_empresas",
   "first_seen": "2026-12-17",
@@ -4470,7 +3238,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-26"
   ],
   "volume": 50,
   "cpc": 5.95,
@@ -4502,7 +3271,7 @@
    70
   ],
   "growth": 0.6,
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-26",
   "group": "dedetizadora santana",
   "components": {
    "demand": 0.0,
@@ -4512,7 +3281,7 @@
   },
   "score": null,
   "pre_score": 42.7,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": []
  },
@@ -4522,7 +3291,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-26"
   ],
   "volume": 210,
   "cpc": 2.78,
@@ -4554,7 +3324,7 @@
    170
   ],
   "growth": 0.83,
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-26",
   "group": "limpeza preco sofa",
   "components": {
    "demand": 0.24,
@@ -4564,7 +3334,7 @@
   },
   "score": null,
   "pre_score": 42.4,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": [
    "preço limpeza de sofa"
@@ -4576,7 +3346,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-26"
   ],
   "volume": 70,
   "cpc": 5.61,
@@ -4608,7 +3379,7 @@
    50
   ],
   "growth": 0.56,
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-26",
   "group": "desinsetizacao desratizacao",
   "components": {
    "demand": 0.06,
@@ -4618,7 +3389,7 @@
   },
   "score": null,
   "pre_score": 42.4,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": [
    "desratização e desinsetização"
@@ -4630,7 +3401,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-26"
   ],
   "volume": 110,
   "cpc": 2.99,
@@ -4662,7 +3434,7 @@
    110
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-26",
   "group": "empresa jardinagem",
   "components": {
    "demand": 0.13,
@@ -4672,7 +3444,7 @@
   },
   "score": null,
   "pre_score": 42.4,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": []
  },
@@ -4734,7 +3506,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-26"
   ],
   "volume": 170,
   "cpc": 3.07,
@@ -4766,7 +3539,7 @@
    170
   ],
   "growth": 0.8,
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-26",
   "group": "casa lavar sofa",
   "components": {
    "demand": 0.2,
@@ -4776,7 +3549,7 @@
   },
   "score": null,
   "pre_score": 42.2,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": []
  },
@@ -5103,7 +3876,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-26"
   ],
   "volume": 110,
   "cpc": 2.13,
@@ -5136,7 +3910,7 @@
    140
   ],
   "growth": 1.33,
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-26",
   "group": "lavagem preco sofa",
   "components": {
    "demand": 0.13,
@@ -5146,7 +3920,7 @@
   },
   "score": null,
   "pre_score": 40.8,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "variants": [
    "lavagem de sofá preço"
   ]
@@ -5376,7 +4150,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-26"
   ],
   "volume": 70,
   "cpc": 3.84,
@@ -5408,7 +4183,7 @@
    70
   ],
   "growth": 0.76,
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-26",
   "group": "empresa limpa que sofa",
   "components": {
    "demand": 0.06,
@@ -5418,7 +4193,7 @@
   },
   "score": null,
   "pre_score": 40.5,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": [
    "empresa limpa sofa",
@@ -5432,7 +4207,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-26"
   ],
   "volume": 90,
   "cpc": 2.81,
@@ -5465,7 +4241,7 @@
    140
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-26",
   "group": "encanador residencial",
   "components": {
    "demand": 0.1,
@@ -5475,7 +4251,7 @@
   },
   "score": null,
   "pre_score": 40.5,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "variants": []
  },
  {
@@ -5484,7 +4260,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-26"
   ],
   "volume": 140,
   "cpc": 4.34,
@@ -5516,7 +4293,7 @@
    70
   ],
   "growth": 0.4,
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-26",
   "group": "dedetizacao norte",
   "components": {
    "demand": 0.17,
@@ -5526,7 +4303,7 @@
   },
   "score": null,
   "pre_score": 40.2,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": [
    "dedetizadora na zona norte",
@@ -5643,7 +4420,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-26"
   ],
   "volume": 260,
   "cpc": 1.82,
@@ -5675,7 +4453,7 @@
    390
   ],
   "growth": 1.03,
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-26",
   "group": "ar condicionado conserto",
   "components": {
    "demand": 0.28,
@@ -5685,7 +4463,7 @@
   },
   "score": null,
   "pre_score": 39.5,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": [
    "conserto de ar condicionado"
@@ -5910,7 +4688,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-26"
   ],
   "volume": 140,
   "cpc": 1.67,
@@ -5943,7 +4722,7 @@
    140
   ],
   "growth": 1.44,
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-26",
   "group": "loja persiana",
   "components": {
    "demand": 0.17,
@@ -5953,7 +4732,7 @@
   },
   "score": null,
   "pre_score": 39.2,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "variants": [
    "loja das persianas",
    "loja de persianas",
@@ -6228,7 +5007,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-26"
   ],
   "volume": 70,
   "cpc": 3.49,
@@ -6261,7 +5041,7 @@
    90
   ],
   "growth": 0.74,
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-26",
   "group": "brastemp conserto geladeira",
   "components": {
    "demand": 0.06,
@@ -6271,7 +5051,7 @@
   },
   "score": null,
   "pre_score": 38.3,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "variants": [
    "brastemp conserto geladeira",
    "brastemp geladeira conserto",
@@ -6606,7 +5386,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-26"
   ],
   "volume": 210,
   "cpc": 2.14,
@@ -6638,7 +5419,7 @@
    210
   ],
   "growth": 0.8,
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-26",
   "group": "instalacao piso vinilico",
   "components": {
    "demand": 0.24,
@@ -6648,7 +5429,7 @@
   },
   "score": null,
   "pre_score": 37.2,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": [
    "instalacao de piso vinílico",
@@ -6981,7 +5762,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-26"
   ],
   "volume": 2400,
   "cpc": 0.81,
@@ -7013,7 +5795,7 @@
    2400
   ],
   "growth": 0.88,
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-26",
   "group": "persiana rolo",
   "components": {
    "demand": 0.65,
@@ -7023,7 +5805,7 @@
   },
   "score": null,
   "pre_score": 36.4,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": [
    "persiana de rolo",
@@ -7140,7 +5922,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-26"
   ],
   "volume": 50,
   "cpc": 4.82,
@@ -7173,7 +5956,7 @@
    30
   ],
   "growth": 0.31,
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-26",
   "group": "controle pombo",
   "components": {
    "demand": 0.0,
@@ -7183,7 +5966,7 @@
   },
   "score": null,
   "pre_score": 36.0,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "variants": []
  },
  {
@@ -7244,7 +6027,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-26"
   ],
   "volume": 720,
   "cpc": 1.25,
@@ -7276,7 +6060,7 @@
    720
   ],
   "growth": 0.82,
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-26",
   "group": "cortina rollon",
   "components": {
    "demand": 0.45,
@@ -7286,7 +6070,7 @@
   },
   "score": null,
   "pre_score": 35.6,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": [
    "cortina de rolo",
@@ -7300,7 +6084,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-26"
   ],
   "volume": 50,
   "cpc": 4.7,
@@ -7333,7 +6118,7 @@
    30
   ],
   "growth": 0.44,
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-26",
   "group": "limpeza sofa sul",
   "components": {
    "demand": 0.0,
@@ -7343,7 +6128,7 @@
   },
   "score": null,
   "pre_score": 35.6,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "variants": []
  },
  {
@@ -7406,7 +6191,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-26"
   ],
   "volume": 320,
   "cpc": 1.75,
@@ -7438,7 +6224,7 @@
    320
   ],
   "growth": 0.76,
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-26",
   "group": "persiana sacada",
   "components": {
    "demand": 0.31,
@@ -7448,7 +6234,7 @@
   },
   "score": null,
   "pre_score": 35.3,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": [
    "persiana sacada"
@@ -7460,7 +6246,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-26"
   ],
   "volume": 140,
   "cpc": 2.47,
@@ -7492,7 +6279,7 @@
    90
   ],
   "growth": 0.69,
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-26",
   "group": "leste limpeza sofa",
   "components": {
    "demand": 0.17,
@@ -7502,7 +6289,7 @@
   },
   "score": null,
   "pre_score": 35.3,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": []
  },
@@ -7512,7 +6299,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-26"
   ],
   "volume": 70,
   "cpc": 3.9,
@@ -7544,7 +6332,7 @@
    40
   ],
   "growth": 0.53,
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-26",
   "group": "luxaflex persiana",
   "components": {
    "demand": 0.06,
@@ -7554,7 +6342,7 @@
   },
   "score": null,
   "pre_score": 35.3,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": [
    "luxaflex persiana",
@@ -7567,7 +6355,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-26"
   ],
   "volume": 720,
   "cpc": 1.03,
@@ -7599,7 +6388,7 @@
    880
   ],
   "growth": 0.99,
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-26",
   "group": "cortina loja",
   "components": {
    "demand": 0.45,
@@ -7609,7 +6398,7 @@
   },
   "score": null,
   "pre_score": 35.0,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": [
    "loja de cortinas"
@@ -7621,7 +6410,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-26"
   ],
   "volume": 140,
   "cpc": 1.94,
@@ -7653,7 +6443,7 @@
    170
   ],
   "growth": 0.92,
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-26",
   "group": "assistencia geladeira panasonic tecnica",
   "components": {
    "demand": 0.17,
@@ -7663,7 +6453,7 @@
   },
   "score": null,
   "pre_score": 35.0,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": []
  },
@@ -7728,7 +6518,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-26"
   ],
   "volume": 1600,
   "cpc": 0.81,
@@ -7760,7 +6551,7 @@
    1600
   ],
   "growth": 0.94,
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-26",
   "group": "persiana romana",
   "components": {
    "demand": 0.58,
@@ -7770,7 +6561,7 @@
   },
   "score": null,
   "pre_score": 34.9,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": []
  },
@@ -7885,7 +6676,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-26"
   ],
   "volume": 210,
   "cpc": 1.59,
@@ -7917,7 +6709,7 @@
    260
   ],
   "growth": 0.95,
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-26",
   "group": "ar assistencia condicionado tecnica",
   "components": {
    "demand": 0.24,
@@ -7927,7 +6719,7 @@
   },
   "score": null,
   "pre_score": 34.7,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": [
    "ar condicionado assistência técnica",
@@ -7987,6 +6779,1233 @@
   "weeks_seen": 2,
   "variants": [
    "controlle contabilidade"
+  ]
+ },
+ {
+  "keyword": "persiana motorizada",
+  "category": "1_casa_reforma",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-18",
+   "2026-12-26"
+  ],
+  "volume": 390,
+  "cpc": 1.55,
+  "competition_index": 100,
+  "monthly": [
+   390,
+   480,
+   480,
+   480,
+   390,
+   390,
+   390,
+   480,
+   480,
+   480,
+   390,
+   390,
+   320,
+   390,
+   320,
+   390,
+   320,
+   390,
+   390,
+   390,
+   320,
+   320,
+   320,
+   320
+  ],
+  "growth": 0.76,
+  "last_seen": "2026-12-26",
+  "group": "motorizada persiana",
+  "components": {
+   "demand": 0.34,
+   "value": 0.37,
+   "growth": 0.3,
+   "gap": null
+  },
+  "score": null,
+  "pre_score": 34.5,
+  "weeks_seen": 3,
+  "brand": false,
+  "variants": []
+ },
+ {
+  "keyword": "tradutor de documentos",
+  "category": "8_b2b_empresas",
+  "first_seen": "2026-12-17",
+  "seen": [
+   "2026-12-17",
+   "2026-12-25"
+  ],
+  "volume": 210,
+  "cpc": 2.7,
+  "brand": false,
+  "competition_index": 76,
+  "monthly": [
+   390,
+   720,
+   480,
+   390,
+   390,
+   320,
+   320,
+   260,
+   260,
+   390,
+   320,
+   260,
+   170,
+   260,
+   260,
+   320,
+   260,
+   260,
+   210,
+   210,
+   210,
+   170,
+   140,
+   110
+  ],
+  "growth": 0.43,
+  "last_seen": "2026-12-25",
+  "group": "documento traducao",
+  "components": {
+   "demand": 0.24,
+   "value": 0.58,
+   "growth": 0.0,
+   "gap": null
+  },
+  "score": null,
+  "pre_score": 34.5,
+  "weeks_seen": 2,
+  "variants": [
+   "traducao documentos",
+   "tradutor documentos",
+   "tradutor para documentos",
+   "tradução de documento"
+  ]
+ },
+ {
+  "keyword": "lavagem a seco sofa",
+  "category": "1_casa_reforma",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-18",
+   "2026-12-26"
+  ],
+  "volume": 70,
+  "cpc": 3.63,
+  "competition_index": 100,
+  "monthly": [
+   170,
+   210,
+   90,
+   140,
+   170,
+   90,
+   90,
+   110,
+   90,
+   70,
+   140,
+   140,
+   90,
+   90,
+   90,
+   90,
+   70,
+   90,
+   70,
+   90,
+   70,
+   70,
+   50,
+   70
+  ],
+  "growth": 0.54,
+  "last_seen": "2026-12-26",
+  "group": "lavagem seco sofa",
+  "components": {
+   "demand": 0.06,
+   "value": 0.69,
+   "growth": 0.06,
+   "gap": null
+  },
+  "score": null,
+  "pre_score": 34.4,
+  "weeks_seen": 3,
+  "brand": false,
+  "variants": [
+   "lavagem a seco de sofá",
+   "lavagem a seco em sofa",
+   "lavagem a seco no sofa",
+   "lavagem a seco no sofá",
+   "lavagem a seco sofá",
+   "lavagem de sofa a seco",
+   "lavagem sofa a seco",
+   "sofa lavagem a seco"
+  ]
+ },
+ {
+  "keyword": "work medicina e segurança do trabalho",
+  "category": "8_b2b_empresas",
+  "first_seen": "2026-12-17",
+  "seen": [
+   "2026-12-17",
+   "2026-12-25"
+  ],
+  "volume": 480,
+  "cpc": 1.05,
+  "brand": false,
+  "competition_index": 13,
+  "monthly": [
+   110,
+   140,
+   260,
+   260,
+   320,
+   320,
+   390,
+   480,
+   480,
+   390,
+   480,
+   480,
+   260,
+   590,
+   590,
+   480,
+   590,
+   390,
+   480,
+   480,
+   590,
+   590,
+   480,
+   390
+  ],
+  "growth": 1.08,
+  "last_seen": "2026-12-25",
+  "group": "medicina seguranca trabalho work",
+  "components": {
+   "demand": 0.38,
+   "value": 0.22,
+   "growth": 0.56,
+   "gap": null
+  },
+  "score": null,
+  "pre_score": 34.4,
+  "weeks_seen": 2,
+  "variants": []
+ },
+ {
+  "keyword": "higienizador de sofa",
+  "category": "1_casa_reforma",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-18",
+   "2026-12-26"
+  ],
+  "volume": 170,
+  "cpc": 1.75,
+  "competition_index": 100,
+  "monthly": [
+   320,
+   260,
+   210,
+   260,
+   210,
+   170,
+   170,
+   140,
+   140,
+   140,
+   140,
+   210,
+   140,
+   170,
+   170,
+   170,
+   210,
+   170,
+   170,
+   210,
+   140,
+   170,
+   140,
+   140
+  ],
+  "growth": 0.92,
+  "last_seen": "2026-12-26",
+  "group": "higienizador sofa",
+  "components": {
+   "demand": 0.2,
+   "value": 0.41,
+   "growth": 0.44,
+   "gap": null
+  },
+  "score": null,
+  "pre_score": 34.2,
+  "weeks_seen": 3,
+  "brand": false,
+  "variants": []
+ },
+ {
+  "keyword": "coworking smart berrini",
+  "category": "8_b2b_empresas",
+  "first_seen": "2026-12-17",
+  "seen": [
+   "2026-12-17",
+   "2026-12-25"
+  ],
+  "volume": 480,
+  "cpc": 1.6,
+  "brand": false,
+  "competition_index": 18,
+  "monthly": [
+   210,
+   210,
+   590,
+   590,
+   480,
+   480,
+   590,
+   720,
+   720,
+   720,
+   590,
+   480,
+   480,
+   480,
+   480,
+   590,
+   590,
+   480,
+   390,
+   390,
+   590,
+   390,
+   390,
+   390
+  ],
+  "growth": 0.65,
+  "last_seen": "2026-12-25",
+  "group": "berrini coworking smart",
+  "components": {
+   "demand": 0.38,
+   "value": 0.38,
+   "growth": 0.19,
+   "gap": null
+  },
+  "score": null,
+  "pre_score": 34.2,
+  "weeks_seen": 2,
+  "variants": []
+ },
+ {
+  "keyword": "coworking barra funda",
+  "category": "8_b2b_empresas",
+  "first_seen": "2026-12-17",
+  "seen": [
+   "2026-12-17",
+   "2026-12-25"
+  ],
+  "volume": 170,
+  "cpc": 2.22,
+  "brand": false,
+  "competition_index": 85,
+  "monthly": [
+   170,
+   320,
+   390,
+   320,
+   170,
+   260,
+   260,
+   170,
+   210,
+   210,
+   210,
+   210,
+   170,
+   210,
+   210,
+   210,
+   210,
+   170,
+   140,
+   140,
+   210,
+   170,
+   140,
+   110
+  ],
+  "growth": 0.67,
+  "last_seen": "2026-12-25",
+  "group": "barra coworking funda",
+  "components": {
+   "demand": 0.2,
+   "value": 0.51,
+   "growth": 0.21,
+   "gap": null
+  },
+  "score": null,
+  "pre_score": 34.1,
+  "weeks_seen": 2,
+  "variants": []
+ },
+ {
+  "keyword": "persiana automatizada",
+  "category": "1_casa_reforma",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-18",
+   "2026-12-26"
+  ],
+  "volume": 480,
+  "cpc": 1.97,
+  "competition_index": 100,
+  "monthly": [
+   720,
+   1000,
+   880,
+   1000,
+   880,
+   880,
+   880,
+   1000,
+   880,
+   880,
+   720,
+   720,
+   590,
+   720,
+   590,
+   590,
+   590,
+   480,
+   480,
+   480,
+   480,
+   390,
+   320,
+   320
+  ],
+  "growth": 0.44,
+  "last_seen": "2026-12-26",
+  "group": "automatizada persiana",
+  "components": {
+   "demand": 0.38,
+   "value": 0.46,
+   "growth": 0.0,
+   "gap": null
+  },
+  "score": null,
+  "pre_score": 34.0,
+  "weeks_seen": 3,
+  "brand": false,
+  "variants": []
+ },
+ {
+  "keyword": "dambros medicina e segurança do trabalho",
+  "category": "8_b2b_empresas",
+  "first_seen": "2026-12-17",
+  "seen": [
+   "2026-12-17",
+   "2026-12-25"
+  ],
+  "volume": 880,
+  "cpc": 0.91,
+  "brand": false,
+  "competition_index": 15,
+  "monthly": [
+   210,
+   480,
+   590,
+   590,
+   880,
+   720,
+   720,
+   590,
+   1000,
+   880,
+   1000,
+   880,
+   590,
+   880,
+   880,
+   1000,
+   880,
+   1000,
+   1000,
+   880,
+   1000,
+   880,
+   1000,
+   880
+  ],
+  "growth": 1.0,
+  "last_seen": "2026-12-25",
+  "group": "dambro medicina seguranca trabalho",
+  "components": {
+   "demand": 0.48,
+   "value": 0.16,
+   "growth": 0.5,
+   "gap": null
+  },
+  "score": null,
+  "pre_score": 34.0,
+  "weeks_seen": 2,
+  "variants": []
+ },
+ {
+  "keyword": "cow coworking",
+  "category": "8_b2b_empresas",
+  "first_seen": "2026-12-17",
+  "seen": [
+   "2026-12-17",
+   "2026-12-25"
+  ],
+  "volume": 210,
+  "cpc": 1.33,
+  "brand": false,
+  "competition_index": 85,
+  "monthly": [
+   170,
+   210,
+   320,
+   260,
+   390,
+   320,
+   210,
+   260,
+   260,
+   260,
+   210,
+   140,
+   140,
+   170,
+   210,
+   320,
+   260,
+   260,
+   210,
+   170,
+   260,
+   210,
+   210,
+   260
+  ],
+  "growth": 1.11,
+  "last_seen": "2026-12-25",
+  "group": "cow coworking",
+  "components": {
+   "demand": 0.24,
+   "value": 0.31,
+   "growth": 0.58,
+   "gap": null
+  },
+  "score": null,
+  "pre_score": 34.0,
+  "weeks_seen": 2,
+  "variants": []
+ },
+ {
+  "keyword": "apx segurança e medicina do trabalho",
+  "category": "8_b2b_empresas",
+  "first_seen": "2026-12-17",
+  "seen": [
+   "2026-12-17",
+   "2026-12-25"
+  ],
+  "volume": 210,
+  "cpc": 0.96,
+  "brand": false,
+  "competition_index": 16,
+  "monthly": [
+   90,
+   90,
+   170,
+   170,
+   140,
+   140,
+   170,
+   210,
+   140,
+   170,
+   140,
+   140,
+   140,
+   170,
+   210,
+   170,
+   210,
+   210,
+   320,
+   210,
+   210,
+   320,
+   260,
+   170
+  ],
+  "growth": 1.67,
+  "last_seen": "2026-12-25",
+  "group": "apx medicina seguranca trabalho",
+  "components": {
+   "demand": 0.24,
+   "value": 0.18,
+   "growth": 0.87,
+   "gap": null
+  },
+  "score": null,
+  "pre_score": 33.9,
+  "weeks_seen": 2,
+  "variants": []
+ },
+ {
+  "keyword": "contabilidade contabilizei",
+  "category": "8_b2b_empresas",
+  "first_seen": "2026-12-17",
+  "seen": [
+   "2026-12-17",
+   "2026-12-25"
+  ],
+  "volume": 70,
+  "cpc": 2.31,
+  "brand": false,
+  "competition_index": 45,
+  "monthly": [
+   30,
+   50,
+   30,
+   30,
+   40,
+   40,
+   30,
+   40,
+   50,
+   50,
+   90,
+   70,
+   40,
+   70,
+   70,
+   90,
+   90,
+   50,
+   50,
+   40,
+   40,
+   50,
+   70,
+   70
+  ],
+  "growth": 0.9,
+  "last_seen": "2026-12-25",
+  "group": "contabilidade contabilizei",
+  "components": {
+   "demand": 0.06,
+   "value": 0.52,
+   "growth": 0.42,
+   "gap": null
+  },
+  "score": null,
+  "pre_score": 33.9,
+  "weeks_seen": 2,
+  "variants": []
+ },
+ {
+  "keyword": "limpar sofa em casa",
+  "category": "1_casa_reforma",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-18",
+   "2026-12-26"
+  ],
+  "volume": 260,
+  "cpc": 1.81,
+  "competition_index": 100,
+  "monthly": [
+   590,
+   590,
+   480,
+   590,
+   390,
+   320,
+   210,
+   210,
+   140,
+   170,
+   260,
+   320,
+   390,
+   320,
+   390,
+   320,
+   320,
+   260,
+   170,
+   210,
+   210,
+   140,
+   170,
+   210
+  ],
+  "growth": 0.69,
+  "last_seen": "2026-12-26",
+  "group": "casa limpar sofa",
+  "components": {
+   "demand": 0.28,
+   "value": 0.43,
+   "growth": 0.23,
+   "gap": null
+  },
+  "score": null,
+  "pre_score": 33.8,
+  "weeks_seen": 3,
+  "brand": false,
+  "variants": [
+   "limpar sofá em casa"
+  ]
+ },
+ {
+  "keyword": "co working vila olimpia",
+  "category": "8_b2b_empresas",
+  "first_seen": "2026-12-17",
+  "seen": [
+   "2026-12-17",
+   "2026-12-25"
+  ],
+  "volume": 170,
+  "cpc": 2.79,
+  "brand": false,
+  "competition_index": 92,
+  "monthly": [
+   210,
+   320,
+   260,
+   320,
+   260,
+   260,
+   320,
+   210,
+   210,
+   210,
+   320,
+   210,
+   170,
+   210,
+   140,
+   210,
+   170,
+   170,
+   210,
+   170,
+   140,
+   110,
+   140,
+   110
+  ],
+  "growth": 0.49,
+  "last_seen": "2026-12-25",
+  "group": "co olimpia vila working",
+  "components": {
+   "demand": 0.2,
+   "value": 0.59,
+   "growth": 0.0,
+   "gap": null
+  },
+  "score": null,
+  "pre_score": 33.6,
+  "weeks_seen": 2,
+  "variants": []
+ },
+ {
+  "keyword": "seg saúde ocupacional",
+  "category": "8_b2b_empresas",
+  "first_seen": "2026-12-17",
+  "seen": [
+   "2026-12-17",
+   "2026-12-25"
+  ],
+  "volume": 260,
+  "cpc": 1.65,
+  "brand": false,
+  "competition_index": 12,
+  "monthly": [
+   170,
+   210,
+   260,
+   320,
+   320,
+   390,
+   320,
+   260,
+   320,
+   320,
+   260,
+   260,
+   170,
+   320,
+   260,
+   320,
+   260,
+   480,
+   320,
+   260,
+   210,
+   170,
+   210,
+   260
+  ],
+  "growth": 0.76,
+  "last_seen": "2026-12-25",
+  "group": "ocupacional saude seg",
+  "components": {
+   "demand": 0.28,
+   "value": 0.39,
+   "growth": 0.3,
+   "gap": null
+  },
+  "score": null,
+  "pre_score": 33.4,
+  "weeks_seen": 2,
+  "variants": []
+ },
+ {
+  "keyword": "ouro branco joia",
+  "category": "6_bens_reparos",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-15",
+   "2026-12-23"
+  ],
+  "volume": 320,
+  "cpc": 1.09,
+  "competition_index": 98,
+  "monthly": [
+   590,
+   590,
+   480,
+   480,
+   480,
+   590,
+   480,
+   480,
+   390,
+   390,
+   320,
+   260,
+   260,
+   260,
+   260,
+   320,
+   390,
+   320,
+   320,
+   260,
+   480,
+   390,
+   320,
+   390
+  ],
+  "growth": 1.13,
+  "last_seen": "2026-12-23",
+  "components": {
+   "demand": 0.31,
+   "value": 0.23,
+   "growth": 0.59,
+   "gap": null
+  },
+  "score": null,
+  "pre_score": 33.0,
+  "weeks_seen": 3,
+  "group": "branco joia ouro",
+  "brand": false,
+  "variants": []
+ },
+ {
+  "keyword": "woba coworking",
+  "category": "8_b2b_empresas",
+  "first_seen": "2026-12-17",
+  "seen": [
+   "2026-12-17",
+   "2026-12-25"
+  ],
+  "volume": 210,
+  "cpc": 1.57,
+  "brand": false,
+  "competition_index": 32,
+  "monthly": [
+   140,
+   170,
+   170,
+   170,
+   110,
+   140,
+   110,
+   140,
+   140,
+   210,
+   210,
+   170,
+   210,
+   210,
+   210,
+   260,
+   210,
+   210,
+   170,
+   170,
+   210,
+   170,
+   170,
+   170
+  ],
+  "growth": 0.86,
+  "last_seen": "2026-12-25",
+  "group": "coworking woba",
+  "components": {
+   "demand": 0.24,
+   "value": 0.37,
+   "growth": 0.39,
+   "gap": null
+  },
+  "score": null,
+  "pre_score": 32.9,
+  "weeks_seen": 2,
+  "variants": []
+ },
+ {
+  "keyword": "supley laboratório",
+  "category": "2_saude_beleza",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-19"
+  ],
+  "volume": 70,
+  "cpc": 1.78,
+  "brand": false,
+  "competition_index": 48,
+  "monthly": [
+   50,
+   70,
+   110,
+   70,
+   90,
+   90,
+   90,
+   50,
+   40,
+   50,
+   50,
+   50,
+   50,
+   70,
+   70,
+   90,
+   70,
+   70,
+   50,
+   50,
+   50,
+   50,
+   50,
+   70
+  ],
+  "growth": 1.13,
+  "last_seen": "2026-12-19",
+  "group": "laboratorio supley",
+  "components": {
+   "demand": 0.06,
+   "value": 0.42,
+   "growth": 0.59,
+   "gap": null
+  },
+  "score": null,
+  "pre_score": 32.8,
+  "weeks_seen": 2,
+  "variants": []
+ },
+ {
+  "keyword": "fácil persianas",
+  "category": "1_casa_reforma",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-18",
+   "2026-12-26"
+  ],
+  "volume": 390,
+  "cpc": 1.23,
+  "competition_index": 100,
+  "monthly": [
+   260,
+   320,
+   390,
+   390,
+   320,
+   390,
+   320,
+   390,
+   480,
+   480,
+   480,
+   590,
+   390,
+   390,
+   390,
+   480,
+   390,
+   390,
+   390,
+   390,
+   390,
+   390,
+   390,
+   590
+  ],
+  "growth": 0.88,
+  "last_seen": "2026-12-26",
+  "group": "facil persiana",
+  "components": {
+   "demand": 0.34,
+   "value": 0.28,
+   "growth": 0.41,
+   "gap": null
+  },
+  "score": null,
+  "pre_score": 32.7,
+  "weeks_seen": 3,
+  "brand": false,
+  "variants": [
+   "facilpersianas"
+  ]
+ },
+ {
+  "keyword": "persiana rolo blackout",
+  "category": "1_casa_reforma",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-18",
+   "2026-12-26"
+  ],
+  "volume": 1000,
+  "cpc": 0.92,
+  "competition_index": 100,
+  "monthly": [
+   1300,
+   1600,
+   1300,
+   1300,
+   1000,
+   1000,
+   1000,
+   1000,
+   1000,
+   1000,
+   1000,
+   1300,
+   1000,
+   1300,
+   880,
+   1000,
+   880,
+   880,
+   880,
+   1000,
+   1000,
+   880,
+   880,
+   1000
+  ],
+  "growth": 0.84,
+  "last_seen": "2026-12-26",
+  "group": "blackout persiana rolo",
+  "components": {
+   "demand": 0.5,
+   "value": 0.17,
+   "growth": 0.37,
+   "gap": null
+  },
+  "score": null,
+  "pre_score": 32.6,
+  "weeks_seen": 3,
+  "brand": false,
+  "variants": [
+   "persiana blackout rolo"
+  ]
+ },
+ {
+  "keyword": "massagem desportiva",
+  "category": "2_saude_beleza",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-19"
+  ],
+  "volume": 1000,
+  "cpc": 0.99,
+  "competition_index": 57,
+  "monthly": [
+   1000,
+   1300,
+   1000,
+   1600,
+   1300,
+   1300,
+   1000,
+   1000,
+   1000,
+   1000,
+   1300,
+   1000,
+   880,
+   1000,
+   1000,
+   1300,
+   1600,
+   1300,
+   1000,
+   1000,
+   1300,
+   1000,
+   880,
+   720
+  ],
+  "growth": 0.79,
+  "last_seen": "2026-12-19",
+  "group": "desportiva massagem",
+  "components": {
+   "demand": 0.5,
+   "value": 0.19,
+   "growth": 0.33,
+   "gap": null
+  },
+  "score": null,
+  "pre_score": 32.6,
+  "weeks_seen": 2,
+  "brand": false,
+  "variants": []
+ },
+ {
+  "keyword": "nutrição enteral",
+  "category": "2_saude_beleza",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-19"
+  ],
+  "volume": 390,
+  "cpc": 1.48,
+  "competition_index": 99,
+  "monthly": [
+   390,
+   480,
+   590,
+   590,
+   590,
+   590,
+   480,
+   480,
+   480,
+   480,
+   590,
+   480,
+   320,
+   320,
+   390,
+   590,
+   480,
+   390,
+   480,
+   320,
+   390,
+   390,
+   390,
+   320
+  ],
+  "growth": 0.71,
+  "last_seen": "2026-12-19",
+  "group": "enteral nutricao",
+  "components": {
+   "demand": 0.34,
+   "value": 0.35,
+   "growth": 0.25,
+   "gap": null
+  },
+  "score": null,
+  "pre_score": 32.6,
+  "weeks_seen": 2,
+  "brand": false,
+  "variants": []
+ },
+ {
+  "keyword": "porto seguro encanador",
+  "category": "1_casa_reforma",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-18",
+   "2026-12-26"
+  ],
+  "volume": 170,
+  "cpc": 1.68,
+  "competition_index": 65,
+  "monthly": [
+   110,
+   170,
+   140,
+   170,
+   140,
+   140,
+   140,
+   170,
+   210,
+   170,
+   210,
+   170,
+   170,
+   170,
+   170,
+   170,
+   210,
+   170,
+   210,
+   210,
+   170,
+   140,
+   140,
+   170
+  ],
+  "growth": 0.82,
+  "last_seen": "2026-12-26",
+  "group": "encanador porto seguro",
+  "components": {
+   "demand": 0.2,
+   "value": 0.4,
+   "growth": 0.36,
+   "gap": null
+  },
+  "score": null,
+  "pre_score": 32.2,
+  "weeks_seen": 3,
+  "brand": false,
+  "variants": [
+   "encanador porto seguro"
   ]
  }
 ]
