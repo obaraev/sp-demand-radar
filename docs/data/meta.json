@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-26T15:45Z",
+ "updated": "2026-12-27T16:21Z",
  "mock": false,
- "category_today": "1_casa_reforma",
+ "category_today": "2_saude_beleza",
  "status": "ok",
  "keywords_tracked": 3688,
- "supply_checked": 1855,
- "spend_month": 4.4,
+ "supply_checked": 1914,
+ "spend_month": 4.55,
  "budget_month": 15,
  "spend_by_month": {
-  "2026-12": 4.398
+  "2026-12": 4.55
  },
  "categories": [
   "1_casa_reforma",
@@ -21,17 +21,6 @@
   "8_b2b_empresas"
  ],
  "recent_runs": [
-  {
-   "date": "2026-12-13",
-   "category": "4_pets",
-   "status": "ok",
-   "cost": 0.156,
-   "log": [
-    "run 2026-12-13T10:44:44Z",
-    "4_pets: 8744 suggestions, 264 kept after filters, 3 unadvertised",
-    "4_pets: supply checks done: 30"
-   ]
-  },
   {
    "date": "2026-12-15",
    "category": "6_bens_reparos",
@@ -185,6 +174,18 @@
     "supply check failed for 'desentupidor de cano de esgoto': Task error 40102: No Search Results.",
     "supply check failed for 'desentupir cano de esgoto': Task error 40102: No Search Results.",
     "1_casa_reforma: supply checks done: 28"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "category": "2_saude_beleza",
+   "status": "ok",
+   "cost": 0.152,
+   "log": [
+    "run 2026-12-27T16:20:04Z",
+    "2_saude_beleza: 12092 suggestions, 400 kept after filters, 8 unadvertised",
+    "supply check failed for 'depilacao mento': Task error 40102: No Search Results.",
+    "2_saude_beleza: supply checks done: 29"
    ]
   }
  ]

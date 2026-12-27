@@ -1143,7 +1143,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-19"
+   "2026-12-19",
+   "2026-12-27"
   ],
   "volume": 1300,
   "cpc": 0.16,
@@ -1175,7 +1176,7 @@
    1000
   ],
   "growth": 0.61,
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-27",
   "supply": {
    "checked": "2026-12-19",
    "results": 20,
@@ -1228,7 +1229,7 @@
    ]
   },
   "variants": [],
-  "weeks_seen": 2
+  "weeks_seen": 3
  },
  {
   "keyword": "bradesco concierge",
@@ -1330,7 +1331,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-19"
+   "2026-12-19",
+   "2026-12-27"
   ],
   "volume": 720,
   "cpc": 0,
@@ -1362,7 +1364,7 @@
    590
   ],
   "growth": 0.75,
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-27",
   "supply": {
    "checked": "2026-12-19",
    "results": 20,
@@ -1417,7 +1419,7 @@
   "variants": [
    "pilates joseph"
   ],
-  "weeks_seen": 2
+  "weeks_seen": 3
  },
  {
   "keyword": "massagista masculino",
@@ -1425,7 +1427,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-19"
+   "2026-12-19",
+   "2026-12-27"
   ],
   "volume": 720,
   "cpc": 0,
@@ -1457,7 +1460,7 @@
    590
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-27",
   "supply": {
    "checked": "2026-12-19",
    "results": 20,
@@ -1510,7 +1513,7 @@
    ]
   },
   "variants": [],
-  "weeks_seen": 2
+  "weeks_seen": 3
  },
  {
   "keyword": "costura da vila",
@@ -1612,7 +1615,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-19"
+   "2026-12-19",
+   "2026-12-27"
   ],
   "volume": 590,
   "cpc": 0,
@@ -1644,7 +1648,7 @@
    590
   ],
   "growth": 1.27,
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-27",
   "supply": {
    "checked": "2026-12-19",
    "results": 6,
@@ -1697,7 +1701,7 @@
    ]
   },
   "variants": [],
-  "weeks_seen": 2
+  "weeks_seen": 3
  },
  {
   "keyword": "hospital veterinário 24 horas covet diagnóstico veterinário",

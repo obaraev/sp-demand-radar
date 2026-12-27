@@ -4530,7 +4530,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-19"
+   "2026-12-19",
+   "2026-12-27"
   ],
   "volume": 50,
   "cpc": 3.39,
@@ -4563,7 +4564,7 @@
    70
   ],
   "growth": 0.94,
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-27",
   "group": "depilacao mento",
   "components": {
    "demand": 0.0,
@@ -4573,7 +4574,7 @@
   },
   "score": null,
   "pre_score": 39.4,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "variants": [
    "mento depilação"
   ]
@@ -7688,58 +7689,6 @@
   "variants": []
  },
  {
-  "keyword": "supley laboratório",
-  "category": "2_saude_beleza",
-  "first_seen": "2026-12-12",
-  "seen": [
-   "2026-12-12",
-   "2026-12-19"
-  ],
-  "volume": 70,
-  "cpc": 1.78,
-  "brand": false,
-  "competition_index": 48,
-  "monthly": [
-   50,
-   70,
-   110,
-   70,
-   90,
-   90,
-   90,
-   50,
-   40,
-   50,
-   50,
-   50,
-   50,
-   70,
-   70,
-   90,
-   70,
-   70,
-   50,
-   50,
-   50,
-   50,
-   50,
-   70
-  ],
-  "growth": 1.13,
-  "last_seen": "2026-12-19",
-  "group": "laboratorio supley",
-  "components": {
-   "demand": 0.06,
-   "value": 0.42,
-   "growth": 0.59,
-   "gap": null
-  },
-  "score": null,
-  "pre_score": 32.8,
-  "weeks_seen": 2,
-  "variants": []
- },
- {
   "keyword": "fácil persianas",
   "category": "1_casa_reforma",
   "first_seen": "2026-12-12",
@@ -7850,110 +7799,6 @@
   ]
  },
  {
-  "keyword": "massagem desportiva",
-  "category": "2_saude_beleza",
-  "first_seen": "2026-12-12",
-  "seen": [
-   "2026-12-12",
-   "2026-12-19"
-  ],
-  "volume": 1000,
-  "cpc": 0.99,
-  "competition_index": 57,
-  "monthly": [
-   1000,
-   1300,
-   1000,
-   1600,
-   1300,
-   1300,
-   1000,
-   1000,
-   1000,
-   1000,
-   1300,
-   1000,
-   880,
-   1000,
-   1000,
-   1300,
-   1600,
-   1300,
-   1000,
-   1000,
-   1300,
-   1000,
-   880,
-   720
-  ],
-  "growth": 0.79,
-  "last_seen": "2026-12-19",
-  "group": "desportiva massagem",
-  "components": {
-   "demand": 0.5,
-   "value": 0.19,
-   "growth": 0.33,
-   "gap": null
-  },
-  "score": null,
-  "pre_score": 32.6,
-  "weeks_seen": 2,
-  "brand": false,
-  "variants": []
- },
- {
-  "keyword": "nutrição enteral",
-  "category": "2_saude_beleza",
-  "first_seen": "2026-12-12",
-  "seen": [
-   "2026-12-12",
-   "2026-12-19"
-  ],
-  "volume": 390,
-  "cpc": 1.48,
-  "competition_index": 99,
-  "monthly": [
-   390,
-   480,
-   590,
-   590,
-   590,
-   590,
-   480,
-   480,
-   480,
-   480,
-   590,
-   480,
-   320,
-   320,
-   390,
-   590,
-   480,
-   390,
-   480,
-   320,
-   390,
-   390,
-   390,
-   320
-  ],
-  "growth": 0.71,
-  "last_seen": "2026-12-19",
-  "group": "enteral nutricao",
-  "components": {
-   "demand": 0.34,
-   "value": 0.35,
-   "growth": 0.25,
-   "gap": null
-  },
-  "score": null,
-  "pre_score": 32.6,
-  "weeks_seen": 2,
-  "brand": false,
-  "variants": []
- },
- {
   "keyword": "porto seguro encanador",
   "category": "1_casa_reforma",
   "first_seen": "2026-12-12",
@@ -8006,6 +7851,168 @@
   "brand": false,
   "variants": [
    "encanador porto seguro"
+  ]
+ },
+ {
+  "keyword": "clinica de saude ocupacional",
+  "category": "8_b2b_empresas",
+  "first_seen": "2026-12-17",
+  "seen": [
+   "2026-12-17",
+   "2026-12-25"
+  ],
+  "volume": 170,
+  "cpc": 2.29,
+  "brand": false,
+  "competition_index": 25,
+  "monthly": [
+   90,
+   170,
+   320,
+   480,
+   320,
+   170,
+   170,
+   320,
+   320,
+   390,
+   260,
+   90,
+   140,
+   260,
+   260,
+   210,
+   210,
+   140,
+   170,
+   210,
+   210,
+   140,
+   110,
+   170
+  ],
+  "growth": 0.57,
+  "last_seen": "2026-12-25",
+  "group": "clinica ocupacional saude",
+  "components": {
+   "demand": 0.2,
+   "value": 0.52,
+   "growth": 0.09,
+   "gap": null
+  },
+  "score": null,
+  "pre_score": 32.2,
+  "weeks_seen": 2,
+  "variants": []
+ },
+ {
+  "keyword": "medico do trabalho",
+  "category": "8_b2b_empresas",
+  "first_seen": "2026-12-17",
+  "seen": [
+   "2026-12-17",
+   "2026-12-25"
+  ],
+  "volume": 590,
+  "cpc": 1.39,
+  "brand": false,
+  "competition_index": 46,
+  "monthly": [
+   590,
+   1300,
+   880,
+   1300,
+   1000,
+   1000,
+   1000,
+   720,
+   720,
+   880,
+   1000,
+   590,
+   480,
+   720,
+   720,
+   880,
+   590,
+   720,
+   720,
+   590,
+   590,
+   480,
+   480,
+   590
+  ],
+  "growth": 0.63,
+  "last_seen": "2026-12-25",
+  "group": "medico trabalho",
+  "components": {
+   "demand": 0.41,
+   "value": 0.32,
+   "growth": 0.17,
+   "gap": null
+  },
+  "score": null,
+  "pre_score": 32.1,
+  "weeks_seen": 2,
+  "variants": [
+   "medico trabalho",
+   "médico do trabalho perto de mim"
+  ]
+ },
+ {
+  "keyword": "persiana para varanda",
+  "category": "1_casa_reforma",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-18",
+   "2026-12-26"
+  ],
+  "volume": 260,
+  "cpc": 1.52,
+  "competition_index": 100,
+  "monthly": [
+   390,
+   390,
+   390,
+   320,
+   260,
+   390,
+   320,
+   320,
+   320,
+   320,
+   320,
+   260,
+   320,
+   320,
+   260,
+   260,
+   260,
+   260,
+   210,
+   260,
+   320,
+   260,
+   210,
+   210
+  ],
+  "growth": 0.76,
+  "last_seen": "2026-12-26",
+  "group": "persiana varanda",
+  "components": {
+   "demand": 0.28,
+   "value": 0.36,
+   "growth": 0.3,
+   "gap": null
+  },
+  "score": null,
+  "pre_score": 32.0,
+  "weeks_seen": 3,
+  "brand": false,
+  "variants": [
+   "persiana varanda"
   ]
  }
 ]
