@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-27T16:21Z",
+ "updated": "2026-12-28T20:08Z",
  "mock": false,
- "category_today": "2_saude_beleza",
+ "category_today": "3_educacao_criancas",
  "status": "ok",
  "keywords_tracked": 3688,
- "supply_checked": 1914,
- "spend_month": 4.55,
+ "supply_checked": 1981,
+ "spend_month": 4.7,
  "budget_month": 15,
  "spend_by_month": {
-  "2026-12": 4.55
+  "2026-12": 4.7
  },
  "categories": [
   "1_casa_reforma",
@@ -21,18 +21,6 @@
   "8_b2b_empresas"
  ],
  "recent_runs": [
-  {
-   "date": "2026-12-15",
-   "category": "6_bens_reparos",
-   "status": "ok",
-   "cost": 0.156,
-   "log": [
-    "run 2026-12-15T06:47:42Z",
-    "6_bens_reparos: 15185 suggestions, 400 kept after filters, 6 unadvertised",
-    "supply check failed for 'ouro branco joia': Task error 40102: No Search Results.",
-    "6_bens_reparos: supply checks done: 29"
-   ]
-  },
   {
    "date": "2026-12-16",
    "category": "7_auto_servicos",
@@ -186,6 +174,18 @@
     "2_saude_beleza: 12092 suggestions, 400 kept after filters, 8 unadvertised",
     "supply check failed for 'depilacao mento': Task error 40102: No Search Results.",
     "2_saude_beleza: supply checks done: 29"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "category": "3_educacao_criancas",
+   "status": "ok",
+   "cost": 0.15,
+   "log": [
+    "run 2026-12-28T20:08:07Z",
+    "3_educacao_criancas: 7527 suggestions, 400 kept after filters, 0 unadvertised",
+    "supply check failed for 'recreação infantil para festas': Task error 40102: No Search Results.",
+    "3_educacao_criancas: supply checks done: 29"
    ]
   }
  ]

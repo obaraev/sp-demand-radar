@@ -280,6 +280,13 @@
   "growth": 1.23
  },
  {
+  "keyword": "caxinguele berçário e escola de educação infantil",
+  "category": "3_educacao_criancas",
+  "volume": 480,
+  "cpc": 0.81,
+  "growth": 0.76
+ },
+ {
   "keyword": "amare clínica veterinária 24 horas",
   "category": "4_pets",
   "volume": 480,
@@ -642,6 +649,13 @@
   "volume": 140,
   "cpc": 2.42,
   "growth": 0.92
+ },
+ {
+  "keyword": "buffet infantil expresso esperança",
+  "category": "3_educacao_criancas",
+  "volume": 140,
+  "cpc": 1.73,
+  "growth": 0.53
  },
  {
   "keyword": "berçário e educação infantil progresso",
@@ -1034,19 +1048,5 @@
   "volume": 50,
   "cpc": 1.88,
   "growth": 1.92
- },
- {
-  "keyword": "envelopamento de elevador",
-  "category": "7_auto_servicos",
-  "volume": 50,
-  "cpc": 1.73,
-  "growth": 1.7
- },
- {
-  "keyword": "barbearia ramos",
-  "category": "2_saude_beleza",
-  "volume": 50,
-  "cpc": 3.37,
-  "growth": 0.93
  }
 ]

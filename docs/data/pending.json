@@ -5604,7 +5604,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-20"
+   "2026-12-20",
+   "2026-12-28"
   ],
   "volume": 70,
   "cpc": 2.72,
@@ -5636,7 +5637,7 @@
    50
   ],
   "growth": 0.91,
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-28",
   "group": "festa infantil recreacao",
   "components": {
    "demand": 0.06,
@@ -5646,7 +5647,7 @@
   },
   "score": null,
   "pre_score": 36.8,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": [
    "recreação festa infantil",
