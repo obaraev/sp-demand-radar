@@ -3982,7 +3982,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 480,
   "cpc": 3.2,
@@ -4014,7 +4015,7 @@
    720
   ],
   "growth": 1.24,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "supply": {
    "checked": "2026-12-12",
    "results": 20,
@@ -4075,7 +4076,7 @@
   },
   "score": 33.4,
   "pre_score": 55.8,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": [
    "vet em domicílio",
@@ -5333,7 +5334,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 390,
   "cpc": 0.66,
@@ -5365,7 +5367,7 @@
    590
   ],
   "growth": 1.72,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "hotel pet",
   "components": {
    "demand": 0.34,
@@ -5375,7 +5377,7 @@
   },
   "score": 31.5,
   "pre_score": 31.5,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -8078,7 +8080,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 480,
   "cpc": 1.27,
@@ -8110,7 +8113,7 @@
    390
   ],
   "growth": 1.79,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "supply": {
    "checked": "2026-12-12",
    "results": 20,
@@ -8171,7 +8174,7 @@
   },
   "score": 26.8,
   "pre_score": 44.8,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": [
    "adestrador"
@@ -8830,7 +8833,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 140,
   "cpc": 0.62,
@@ -8862,7 +8866,7 @@
    110
   ],
   "growth": 2.05,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "castrado fresh gato meat",
   "components": {
    "demand": 0.17,
@@ -8872,7 +8876,7 @@
   },
   "score": 26.4,
   "pre_score": 26.4,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-13",
@@ -9567,7 +9571,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 140,
   "cpc": 2.26,
@@ -9599,7 +9604,7 @@
    110
   ],
   "growth": 1.22,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "atendimento domiciliar veterinario",
   "components": {
    "demand": 0.17,
@@ -9609,7 +9614,7 @@
   },
   "score": 25.0,
   "pre_score": 41.7,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -10111,7 +10116,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 70,
   "cpc": 1.79,
@@ -10143,7 +10149,7 @@
    110
   ],
   "growth": 1.93,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "24h pronto socorro veterinario",
   "components": {
    "demand": 0.06,
@@ -10153,7 +10159,7 @@
   },
   "score": 24.2,
   "pre_score": 40.4,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -10847,7 +10853,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 260,
   "cpc": 1.02,
@@ -10879,7 +10886,7 @@
    320
   ],
   "growth": 2.51,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "adestrador cae",
   "supply": {
    "checked": "2026-12-12",
@@ -10940,7 +10947,7 @@
   },
   "score": 23.3,
   "pre_score": 38.8,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": [
    "adestrador de caes",
@@ -11065,7 +11072,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 1000,
   "cpc": 1.69,
@@ -11097,7 +11105,7 @@
    880
   ],
   "growth": 1.04,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "supply": {
    "checked": "2026-12-12",
    "results": 20,
@@ -11158,7 +11166,7 @@
   },
   "score": 23.0,
   "pre_score": 46.1,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": [
    "hospitais veterinarios 24 horas",
@@ -14600,7 +14608,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 110,
   "cpc": 8.74,
@@ -14632,7 +14641,7 @@
    110
   ],
   "growth": 0.69,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "supply": {
    "checked": "2026-12-12",
    "results": 20,
@@ -14693,7 +14702,7 @@
   },
   "score": 20.0,
   "pre_score": 54.1,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": [
    "tosa de shih tzu",
@@ -15237,7 +15246,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 1600,
   "cpc": 1.47,
@@ -15269,7 +15279,7 @@
    1600
   ],
   "growth": 1.67,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "supply": {
    "checked": "2026-12-12",
    "results": 20,
@@ -15330,7 +15340,7 @@
   },
   "score": 19.8,
   "pre_score": 53.4,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": [
    "veterinario 24h perto de mim",
@@ -16080,7 +16090,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 170,
   "cpc": 1.64,
@@ -16112,7 +16123,7 @@
    170
   ],
   "growth": 1.32,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "24 clinica hora vet",
   "components": {
    "demand": 0.2,
@@ -16122,7 +16133,7 @@
   },
   "score": 19.3,
   "pre_score": 38.5,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -16926,7 +16937,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 390,
   "cpc": 1.99,
@@ -16958,7 +16970,7 @@
    390
   ],
   "growth": 1.08,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "supply": {
    "checked": "2026-12-12",
    "results": 20,
@@ -17019,7 +17031,7 @@
   },
   "score": 18.8,
   "pre_score": 43.8,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": [
    "clinica 24h veterinaria",
@@ -18002,7 +18014,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 390,
   "cpc": 1.34,
@@ -18034,7 +18047,7 @@
    320
   ],
   "growth": 0.66,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "adestrador cachorro",
   "components": {
    "demand": 0.34,
@@ -18044,7 +18057,7 @@
   },
   "score": 17.9,
   "pre_score": 29.8,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-13",
@@ -18109,7 +18122,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 590,
   "cpc": 4.2,
@@ -18141,7 +18155,7 @@
    590
   ],
   "growth": 1.08,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "supply": {
    "checked": "2026-12-12",
    "results": 18,
@@ -18202,7 +18216,7 @@
   },
   "score": 17.8,
   "pre_score": 59.3,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": [
    "crematório pet"
@@ -19705,7 +19719,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 90,
   "cpc": 1.93,
@@ -19737,7 +19752,7 @@
    90
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "24h vet",
   "components": {
    "demand": 0.1,
@@ -19747,7 +19762,7 @@
   },
   "score": 16.9,
   "pre_score": 33.8,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -20870,7 +20885,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 210,
   "cpc": 4.73,
@@ -20902,7 +20918,7 @@
    260
   ],
   "growth": 1.07,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "supply": {
    "checked": "2026-12-12",
    "results": 14,
@@ -20963,7 +20979,7 @@
   },
   "score": 16.6,
   "pre_score": 55.4,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": [
    "cremar cachorro",
@@ -21613,7 +21629,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 210,
   "cpc": 2.06,
@@ -21645,7 +21662,7 @@
    90
   ],
   "growth": 0.88,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "fisio veterinaria",
   "components": {
    "demand": 0.24,
@@ -21655,7 +21672,7 @@
   },
   "score": 16.4,
   "pre_score": 38.2,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -21720,7 +21737,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 70,
   "cpc": 1.67,
@@ -21752,7 +21770,7 @@
    70
   ],
   "growth": 1.19,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "24hr clinica veterinaria",
   "components": {
    "demand": 0.06,
@@ -21762,7 +21780,7 @@
   },
   "score": 16.4,
   "pre_score": 32.7,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -23129,7 +23147,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 590,
   "cpc": 0.64,
@@ -23161,7 +23180,7 @@
    720
   ],
   "growth": 1.07,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "creche pet",
   "components": {
    "demand": 0.41,
@@ -23171,7 +23190,7 @@
   },
   "score": 15.8,
   "pre_score": 26.2,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-13",
@@ -23981,7 +24000,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 320,
   "cpc": 1.43,
@@ -24013,7 +24033,7 @@
    260
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "24h hospitai veterinario",
   "components": {
    "demand": 0.31,
@@ -24023,7 +24043,7 @@
   },
   "score": 15.5,
   "pre_score": 36.2,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -24306,7 +24326,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 1000,
   "cpc": 1.69,
@@ -24338,7 +24359,7 @@
    880
   ],
   "growth": 0.77,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "24 hora veterinaria",
   "supply": {
    "checked": "2026-12-12",
@@ -24399,7 +24420,7 @@
   },
   "score": 15.4,
   "pre_score": 41.7,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": [
    "veterinária 24 horas",
@@ -26121,7 +26142,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 70,
   "cpc": 5.21,
@@ -26153,7 +26175,7 @@
    70
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "supply": {
    "checked": "2026-12-12",
    "results": 17,
@@ -26214,7 +26236,7 @@
   },
   "score": 14.8,
   "pre_score": 49.5,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": [
    "cremação de pet"
@@ -27812,7 +27834,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 590,
   "cpc": 0.83,
@@ -27844,7 +27867,7 @@
    720
   ],
   "growth": 1.22,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "cachorro creche",
   "supply": {
    "checked": "2026-12-12",
@@ -27905,7 +27928,7 @@
   },
   "score": 14.2,
   "pre_score": 33.0,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": [
    "creche cachorro",
@@ -28136,7 +28159,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 1000,
   "cpc": 0.68,
@@ -28168,7 +28192,7 @@
    1000
   ],
   "growth": 1.19,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "banho pet shop tosa",
   "components": {
    "demand": 0.5,
@@ -28178,7 +28202,7 @@
   },
   "score": 13.9,
   "pre_score": 32.4,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -28246,7 +28270,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 720,
   "cpc": 0.63,
@@ -28278,7 +28303,7 @@
    480
   ],
   "growth": 0.79,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "24 hora hospital mutvet taipa veterinario",
   "components": {
    "demand": 0.45,
@@ -28288,7 +28313,7 @@
   },
   "score": 13.9,
   "pre_score": 23.2,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-21",
@@ -28668,7 +28693,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 320,
   "cpc": 3.75,
@@ -28700,7 +28726,7 @@
    260
   ],
   "growth": 0.62,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "supply": {
    "checked": "2026-12-12",
    "results": 20,
@@ -28761,7 +28787,7 @@
   },
   "score": 13.8,
   "pre_score": 46.0,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": [
    "crematório para animais",
@@ -28776,7 +28802,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 210,
   "cpc": 1.78,
@@ -28808,7 +28835,7 @@
    210
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "24 h veterinario",
   "components": {
    "demand": 0.24,
@@ -28818,7 +28845,7 @@
   },
   "score": 13.8,
   "pre_score": 37.3,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -29417,7 +29444,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 90,
   "cpc": 1.17,
@@ -29449,7 +29477,7 @@
    90
   ],
   "growth": 1.16,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "24 centro hora medico veterinario",
   "components": {
    "demand": 0.1,
@@ -29459,7 +29487,7 @@
   },
   "score": 13.7,
   "pre_score": 27.4,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-13",
@@ -29734,7 +29762,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 260,
   "cpc": 1.42,
@@ -29766,7 +29795,7 @@
    260
   ],
   "growth": 0.81,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "cachorro comida natural",
   "components": {
    "demand": 0.28,
@@ -29776,7 +29805,7 @@
   },
   "score": 13.6,
   "pre_score": 31.6,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -30367,7 +30396,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 590,
   "cpc": 0.69,
@@ -30399,7 +30429,7 @@
    720
   ],
   "growth": 1.39,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "hipoalergenica premier racao",
   "components": {
    "demand": 0.41,
@@ -30409,7 +30439,7 @@
   },
   "score": 13.5,
   "pre_score": 31.4,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -30892,7 +30922,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 50,
   "cpc": 1.45,
@@ -30924,7 +30955,7 @@
    20
   ],
   "growth": 1.5,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "24 hora sul veterinario",
   "components": {
    "demand": 0.0,
@@ -30934,7 +30965,7 @@
   },
   "score": 13.4,
   "pre_score": 31.1,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-13",
@@ -31208,7 +31239,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 90,
   "cpc": 1.86,
@@ -31240,7 +31272,7 @@
    70
   ],
   "growth": 1.19,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "emergencia veterinario",
   "components": {
    "demand": 0.1,
@@ -31250,7 +31282,7 @@
   },
   "score": 13.3,
   "pre_score": 35.9,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -31632,7 +31664,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 70,
   "cpc": 1.87,
@@ -31664,7 +31697,7 @@
    110
   ],
   "growth": 0.92,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "promocao racao",
   "components": {
    "demand": 0.06,
@@ -31674,7 +31707,7 @@
   },
   "score": 13.2,
   "pre_score": 30.7,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-13",
@@ -32920,7 +32953,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 90,
   "cpc": 1.41,
@@ -32952,7 +32986,7 @@
    110
   ],
   "growth": 0.85,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "pronto socorro veterinario",
   "components": {
    "demand": 0.1,
@@ -32962,7 +32996,7 @@
   },
   "score": 13.0,
   "pre_score": 26.0,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-13",
@@ -34817,7 +34851,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 590,
   "cpc": 0.89,
@@ -34849,7 +34884,7 @@
    590
   ],
   "growth": 0.87,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "24 hora pet",
   "components": {
    "demand": 0.41,
@@ -34859,7 +34894,7 @@
   },
   "score": 12.5,
   "pre_score": 29.1,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-13",
@@ -36526,7 +36561,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 720,
   "cpc": 0.93,
@@ -36558,7 +36594,7 @@
    720
   ],
   "growth": 0.93,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "cachorro hotei",
   "components": {
    "demand": 0.45,
@@ -36568,7 +36604,7 @@
   },
   "score": 12.0,
   "pre_score": 32.4,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -37815,7 +37851,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 320,
   "cpc": 0.7,
@@ -37847,7 +37884,7 @@
    390
   ],
   "growth": 1.3,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "cachorro hotelzinho",
   "components": {
    "demand": 0.31,
@@ -37857,7 +37894,7 @@
   },
   "score": 11.8,
   "pre_score": 27.3,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-13",
@@ -38460,7 +38497,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 320,
   "cpc": 0.88,
@@ -38492,7 +38530,7 @@
    390
   ],
   "growth": 1.32,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "cachorro natural racao",
   "components": {
    "demand": 0.31,
@@ -38502,7 +38540,7 @@
   },
   "score": 11.7,
   "pre_score": 31.6,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -38991,7 +39029,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 210,
   "cpc": 1.57,
@@ -39023,7 +39062,7 @@
    170
   ],
   "growth": 0.76,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "aberta agora veterinaria",
   "components": {
    "demand": 0.24,
@@ -39033,7 +39072,7 @@
   },
   "score": 11.5,
   "pre_score": 31.1,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-13",
@@ -39529,7 +39568,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 140,
   "cpc": 1.91,
@@ -39561,7 +39601,7 @@
    70
   ],
   "growth": 0.51,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "alimentacao cachorro natural",
   "components": {
    "demand": 0.17,
@@ -39571,7 +39611,7 @@
   },
   "score": 11.4,
   "pre_score": 26.4,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-13",
@@ -41116,7 +41156,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 50,
   "cpc": 2.32,
@@ -41148,7 +41189,7 @@
    20
   ],
   "growth": 0.58,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "24 clinica hora pet",
   "components": {
    "demand": 0.0,
@@ -41158,7 +41199,7 @@
   },
   "score": 11.0,
   "pre_score": 25.6,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-13",
@@ -41968,7 +42009,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 50,
   "cpc": 1.49,
@@ -42000,7 +42042,7 @@
    40
   ],
   "growth": 1.22,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "delivery racao",
   "components": {
    "demand": 0.0,
@@ -42010,7 +42052,7 @@
   },
   "score": 10.6,
   "pre_score": 28.5,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-13",
@@ -42280,7 +42322,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 70,
   "cpc": 0.63,
@@ -42313,7 +42356,7 @@
    90
   ],
   "growth": 1.77,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "guabi natural obeso racao",
   "components": {
    "demand": 0.06,
@@ -42323,7 +42366,7 @@
   },
   "score": 10.6,
   "pre_score": 21.2,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "supply": {
    "checked": "2026-12-21",
    "results": 12,
@@ -43019,7 +43062,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 50,
   "cpc": 2.03,
@@ -43051,7 +43095,7 @@
    50
   ],
   "growth": 0.62,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "24 veterinario",
   "components": {
    "demand": 0.0,
@@ -43061,7 +43105,7 @@
   },
   "score": 10.5,
   "pre_score": 24.3,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-21",
@@ -43437,7 +43481,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 50,
   "cpc": 1.17,
@@ -43469,7 +43514,7 @@
    40
   ],
   "growth": 0.93,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "24 hospital veterinario",
   "components": {
    "demand": 0.0,
@@ -43479,7 +43524,7 @@
   },
   "score": 10.4,
   "pre_score": 20.7,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-21",
@@ -43965,7 +44010,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 90,
   "cpc": 2.49,
@@ -43997,7 +44043,7 @@
    70
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "cao pet",
   "components": {
    "demand": 0.1,
@@ -44007,7 +44053,7 @@
   },
   "score": 10.3,
   "pre_score": 38.3,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -46727,6 +46773,111 @@
   "variants": []
  },
  {
+  "keyword": "dr pet domiciliar",
+  "category": "4_pets",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-13",
+   "2026-12-21",
+   "2026-12-29"
+  ],
+  "volume": 70,
+  "cpc": 1.01,
+  "competition_index": 36,
+  "monthly": [
+   90,
+   70,
+   50,
+   140,
+   90,
+   70,
+   70,
+   90,
+   90,
+   90,
+   70,
+   90,
+   90,
+   90,
+   70,
+   70,
+   70,
+   70,
+   40,
+   50,
+   70,
+   70,
+   40,
+   70
+  ],
+  "growth": 0.72,
+  "last_seen": "2026-12-29",
+  "group": "domiciliar dr pet",
+  "components": {
+   "demand": 0.06,
+   "value": 0.2,
+   "growth": 0.26,
+   "gap": 0.6
+  },
+  "score": 9.8,
+  "pre_score": 16.3,
+  "weeks_seen": 3,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-29",
+   "results": 20,
+   "strong": 2,
+   "avg_rating": 4.93,
+   "median_votes": 38,
+   "top": [
+    {
+     "title": "Dr. 4 Patas Veterinário Domiciliar JARDINS",
+     "category": "Veterinário",
+     "rating": 5,
+     "votes": 33,
+     "url": "https://www.instagram.com/dr.4patasveterinario/"
+    },
+    {
+     "title": "Atendimento veterinário domiciliar - Dra Angelica Rodrigues",
+     "category": "Veterinário",
+     "rating": 5,
+     "votes": 2,
+     "url": "https://eagenda.com.br/vetangelicarodrigues"
+    },
+    {
+     "title": "Dr. 4 Patas Veterinário Domiciliar HIGIENÓPOLIS",
+     "category": "Veterinário",
+     "rating": 5,
+     "votes": 9,
+     "url": "https://sites.google.com/view/dr4patasveterinario"
+    },
+    {
+     "title": "Veterinário",
+     "category": "Veterinário",
+     "rating": 5,
+     "votes": 91,
+     "url": "https://www.telelistas.net/locais/sp/sao+paulo/veterinarios/bu-5692869/veterinario+em+domicilio+em+jardim+paulista"
+    },
+    {
+     "title": "Dra. Jacqueline - Veterinária Domiciliar",
+     "category": "Veterinário",
+     "rating": 5,
+     "votes": 18,
+     "url": null
+    },
+    {
+     "title": "Dra. Gabriela Funari | atendimento veterinário em domicílio",
+     "category": "Veterinário",
+     "rating": 5,
+     "votes": 43,
+     "url": "https://instagram.com/medvetfunari?igshid=NzZlODBkYWE4Ng=="
+    }
+   ]
+  },
+  "variants": []
+ },
+ {
   "keyword": "empresa de higienização de estofados",
   "category": "1_casa_reforma",
   "first_seen": "2026-12-12",
@@ -46945,7 +47096,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 140,
   "cpc": 0.68,
@@ -46977,7 +47129,7 @@
    140
   ],
   "growth": 1.35,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "24h pet",
   "components": {
    "demand": 0.17,
@@ -46987,7 +47139,7 @@
   },
   "score": 9.7,
   "pre_score": 22.6,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-21",
@@ -48322,7 +48474,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 90,
   "cpc": 0.61,
@@ -48354,7 +48507,7 @@
    90
   ],
   "growth": 1.74,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "banho tosa",
   "supply": {
    "checked": "2026-12-12",
@@ -48415,7 +48568,7 @@
   },
   "score": 9.4,
   "pre_score": 22.0,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": [
    "banho e tosa",
@@ -48866,7 +49019,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 50,
   "cpc": 1.4,
@@ -48898,7 +49052,7 @@
    30
   ],
   "growth": 0.65,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "24 hora hospital pet",
   "components": {
    "demand": 0.0,
@@ -48908,7 +49062,7 @@
   },
   "score": 9.3,
   "pre_score": 18.7,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-21",
@@ -49497,7 +49651,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 210,
   "cpc": 1.29,
@@ -49529,7 +49684,7 @@
    210
   ],
   "growth": 0.75,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "cachorro fisioterapia",
   "components": {
    "demand": 0.24,
@@ -49539,7 +49694,7 @@
   },
   "score": 9.1,
   "pre_score": 27.7,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-13",
@@ -49603,7 +49758,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 70,
   "cpc": 0.82,
@@ -49635,7 +49791,7 @@
    110
   ],
   "growth": 2.38,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "banho pet shop",
   "components": {
    "demand": 0.06,
@@ -49645,7 +49801,7 @@
   },
   "score": 9.1,
   "pre_score": 27.5,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-13",
@@ -50448,7 +50604,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 90,
   "cpc": 0.62,
@@ -50480,7 +50637,7 @@
    140
   ],
   "growth": 2.14,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "gastrointestinal life racao vet",
   "components": {
    "demand": 0.1,
@@ -50490,7 +50647,7 @@
   },
   "score": 8.9,
   "pre_score": 23.9,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-21",
@@ -50864,7 +51021,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 210,
   "cpc": 0.61,
@@ -50896,7 +51054,7 @@
    170
   ],
   "growth": 1.12,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "banho pet tosa",
   "components": {
    "demand": 0.24,
@@ -50906,7 +51064,7 @@
   },
   "score": 8.8,
   "pre_score": 20.4,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-21",
@@ -52672,7 +52830,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 50,
   "cpc": 1.88,
@@ -52704,7 +52863,7 @@
    50
   ],
   "growth": 1.06,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "cae fisioterapia",
   "components": {
    "demand": 0.0,
@@ -52714,7 +52873,7 @@
   },
   "score": 8.3,
   "pre_score": 30.6,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-13",
@@ -52779,7 +52938,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 70,
   "cpc": 1.45,
@@ -52811,7 +52971,7 @@
    70
   ],
   "growth": 0.84,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "cachorro caseira comida",
   "components": {
    "demand": 0.06,
@@ -52821,7 +52981,7 @@
   },
   "score": 8.2,
   "pre_score": 24.8,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-21",
@@ -52885,7 +53045,8 @@
   "seen": [
    "2026-12-12",
    "2026-12-13",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-29"
   ],
   "volume": 140,
   "cpc": 0.7,
@@ -52917,7 +53078,7 @@
    140
   ],
   "growth": 1.53,
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-29",
   "group": "pet vila",
   "components": {
    "demand": 0.17,
@@ -52927,7 +53088,7 @@
   },
   "score": 8.2,
   "pre_score": 24.9,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-21",
@@ -52977,110 +53138,6 @@
      "rating": 4.7,
      "votes": 155,
      "url": "https://petshoptocadavila.com.br/"
-    }
-   ]
-  },
-  "variants": []
- },
- {
-  "keyword": "hotelzinho pet",
-  "category": "4_pets",
-  "first_seen": "2026-12-12",
-  "seen": [
-   "2026-12-12",
-   "2026-12-13",
-   "2026-12-21"
-  ],
-  "volume": 90,
-  "cpc": 0.9,
-  "competition_index": 50,
-  "monthly": [
-   140,
-   70,
-   110,
-   140,
-   90,
-   50,
-   110,
-   140,
-   90,
-   70,
-   110,
-   110,
-   170,
-   90,
-   50,
-   70,
-   70,
-   40,
-   70,
-   70,
-   70,
-   50,
-   70,
-   140
-  ],
-  "growth": 0.9,
-  "last_seen": "2026-12-21",
-  "group": "hotelzinho pet",
-  "components": {
-   "demand": 0.1,
-   "value": 0.16,
-   "growth": 0.42,
-   "gap": 0.43
-  },
-  "score": 8.2,
-  "pre_score": 19.1,
-  "weeks_seen": 2,
-  "brand": false,
-  "supply": {
-   "checked": "2026-12-21",
-   "results": 20,
-   "strong": 4,
-   "avg_rating": 4.76,
-   "median_votes": 63,
-   "top": [
-    {
-     "title": "Buddies Daycare & Hotel - JARDINS",
-     "category": "Hotel para animais de estimação",
-     "rating": 5,
-     "votes": 45,
-     "url": "https://www.buddiesdaycare.com.br/"
-    },
-    {
-     "title": "Ponto Dog Creche e Hotel para Cães - Jardins",
-     "category": "Hotel para animais de estimação",
-     "rating": 4.9,
-     "votes": 94,
-     "url": null
-    },
-    {
-     "title": "Quintal do Toddy Hotelzinho Domiciliar & Creche Pet",
-     "category": "Hotel para animais de estimação",
-     "rating": 5,
-     "votes": 11,
-     "url": "https://www.instagram.com/quintaldotoddy?cplk=NWYyZDlrYTJsbnZv&utm_source=qr"
-    },
-    {
-     "title": "PetVitallity",
-     "category": "Hotel para animais de estimação",
-     "rating": 4.6,
-     "votes": 37,
-     "url": null
-    },
-    {
-     "title": "Hotel E Day Care/ Creche Para Cães Capim Limão",
-     "category": "Hotel para animais de estimação",
-     "rating": 4.5,
-     "votes": 48,
-     "url": "http://www.capimlimaorecreacao.com.br/"
-    },
-    {
-     "title": "Pet.Me Creche e Hotelzinho para cães",
-     "category": "Hotel para animais de estimação",
-     "rating": 4.9,
-     "votes": 90,
-     "url": "https://www.instagram.com/petme.creche?igsh=dDZtOXJkYnJwZDM0"
     }
    ]
   },
