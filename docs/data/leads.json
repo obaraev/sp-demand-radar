@@ -3141,7 +3141,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 110,
   "cpc": 2.67,
@@ -3173,7 +3174,7 @@
    10
   ],
   "growth": 1.67,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "group": "assessoria casamento",
   "components": {
    "demand": 0.13,
@@ -3183,7 +3184,7 @@
   },
   "score": 36.0,
   "pre_score": 48.1,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -4415,7 +4416,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 480,
   "cpc": 4.1,
@@ -4447,7 +4449,7 @@
    480
   ],
   "growth": 0.86,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-12",
    "results": 20,
@@ -4508,7 +4510,7 @@
   },
   "score": 32.6,
   "pre_score": 54.4,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": [
    "cardápio digital"
@@ -4520,7 +4522,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 140,
   "cpc": 1.29,
@@ -4552,7 +4555,7 @@
    140
   ],
   "growth": 1.25,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "group": "manjericao restaurante",
   "components": {
    "demand": 0.17,
@@ -4562,7 +4565,7 @@
   },
   "score": 32.6,
   "pre_score": 32.6,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-22",
@@ -5749,7 +5752,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 3600,
   "cpc": 0.74,
@@ -5781,7 +5785,7 @@
    2900
   ],
   "growth": 0.6,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "group": "foodtr",
   "components": {
    "demand": 0.71,
@@ -5791,7 +5795,7 @@
   },
   "score": 31.1,
   "pre_score": 31.1,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-22",
@@ -6044,6 +6048,110 @@
   ]
  },
  {
+  "keyword": "kfc cardapio",
+  "category": "5_comida_eventos",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-22",
+   "2026-12-30"
+  ],
+  "volume": 880,
+  "cpc": 0.69,
+  "competition_index": 1,
+  "monthly": [
+   1300,
+   1300,
+   1000,
+   1300,
+   880,
+   880,
+   880,
+   1000,
+   880,
+   880,
+   880,
+   590,
+   720,
+   720,
+   590,
+   880,
+   880,
+   1000,
+   880,
+   1000,
+   1000,
+   880,
+   880,
+   880
+  ],
+  "growth": 1.12,
+  "last_seen": "2026-12-30",
+  "group": "cardapio kfc",
+  "components": {
+   "demand": 0.48,
+   "value": 0.05,
+   "growth": 0.58,
+   "gap": 1.0
+  },
+  "score": 30.6,
+  "pre_score": 30.6,
+  "weeks_seen": 3,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-30",
+   "results": 20,
+   "strong": 0,
+   "avg_rating": 3.26,
+   "median_votes": 321,
+   "top": [
+    {
+     "title": "KFC - FRANGO FRITO",
+     "category": "Restaurante fast-food",
+     "rating": 4.3,
+     "votes": 3667,
+     "url": "https://www.kfc.com.br/"
+    },
+    {
+     "title": "KFC - FRANGO FRITO",
+     "category": "Restaurante fast-food",
+     "rating": 4.2,
+     "votes": 1919,
+     "url": "https://www.kfc.com.br/"
+    },
+    {
+     "title": "KFC - FRANGO FRITO",
+     "category": "Restaurante fast-food",
+     "rating": 1.8,
+     "votes": 138,
+     "url": "https://www.kfc.com.br/"
+    },
+    {
+     "title": "KFC - FRANGO FRITO",
+     "category": "Restaurante fast-food",
+     "rating": 4.3,
+     "votes": 1902,
+     "url": "https://www.kfc.com.br/"
+    },
+    {
+     "title": "KFC - FRANGO FRITO",
+     "category": "Restaurante fast-food",
+     "rating": 2.5,
+     "votes": 102,
+     "url": "https://www.kfc.com.br/"
+    },
+    {
+     "title": "KFC - FRANGO FRITO",
+     "category": "Restaurante fast-food",
+     "rating": 3.3,
+     "votes": 306,
+     "url": "https://www.kfc.com.br/"
+    }
+   ]
+  },
+  "variants": []
+ },
+ {
   "keyword": "oque e psicopedagoga",
   "category": "3_educacao_criancas",
   "first_seen": "2026-12-12",
@@ -6260,7 +6368,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1000,
   "cpc": 1.18,
@@ -6292,7 +6401,7 @@
    1000
   ],
   "growth": 1.04,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "group": "chef personal",
   "components": {
    "demand": 0.5,
@@ -6302,7 +6411,7 @@
   },
   "score": 29.9,
   "pre_score": 39.8,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -7330,7 +7439,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 170,
   "cpc": 5.53,
@@ -7362,7 +7472,7 @@
    140
   ],
   "growth": 1.02,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-12",
    "results": 6,
@@ -7423,7 +7533,7 @@
   },
   "score": 28.0,
   "pre_score": 55.9,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": []
  },
@@ -7433,7 +7543,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 390,
   "cpc": 7.14,
@@ -7465,7 +7576,7 @@
    320
   ],
   "growth": 0.52,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-12",
    "results": 20,
@@ -7526,7 +7637,7 @@
   },
   "score": 27.8,
   "pre_score": 55.7,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": []
  },
@@ -7640,7 +7751,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1000,
   "cpc": 1.28,
@@ -7672,7 +7784,7 @@
    880
   ],
   "growth": 0.77,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "group": "cerimoniai",
   "components": {
    "demand": 0.5,
@@ -7682,7 +7794,7 @@
   },
   "score": 27.6,
   "pre_score": 36.8,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -9465,7 +9577,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 6600,
   "cpc": 1.66,
@@ -9497,7 +9610,7 @@
    6600
   ],
   "growth": 1.22,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-12",
    "results": 20,
@@ -9558,7 +9671,7 @@
   },
   "score": 25.2,
   "pre_score": 58.7,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": [
    "marmita congelada"
@@ -12043,7 +12156,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 720,
   "cpc": 2.51,
@@ -12075,7 +12189,7 @@
    590
   ],
   "growth": 0.66,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "group": "fazenda preco restaurante",
   "components": {
    "demand": 0.45,
@@ -12085,7 +12199,7 @@
   },
   "score": 22.3,
   "pre_score": 44.5,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -12891,7 +13005,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 140,
   "cpc": 1.98,
@@ -12923,7 +13038,7 @@
    110
   ],
   "growth": 0.93,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "group": "buffet domicilio pizza preco",
   "components": {
    "demand": 0.17,
@@ -12933,7 +13048,7 @@
   },
   "score": 21.4,
   "pre_score": 35.7,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-22",
@@ -15142,7 +15257,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 90,
   "cpc": 1.42,
@@ -15174,7 +15290,7 @@
    90
   ],
   "growth": 1.39,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "group": "art festa",
   "components": {
    "demand": 0.1,
@@ -15184,7 +15300,7 @@
   },
   "score": 19.9,
   "pre_score": 33.1,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-22",
@@ -15357,7 +15473,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 320,
   "cpc": 1.47,
@@ -15389,7 +15506,7 @@
    260
   ],
   "growth": 1.23,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "group": "congelada fitnes marmitinha",
   "components": {
    "demand": 0.31,
@@ -15399,7 +15516,7 @@
   },
   "score": 19.8,
   "pre_score": 39.6,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -17048,7 +17165,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 70,
   "cpc": 2.42,
@@ -17080,7 +17198,7 @@
    70
   ],
   "growth": 0.7,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "group": "evento food truck",
   "components": {
    "demand": 0.06,
@@ -17090,7 +17208,7 @@
   },
   "score": 18.7,
   "pre_score": 31.2,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-22",
@@ -17151,7 +17269,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 210,
   "cpc": 2.55,
@@ -17183,7 +17302,7 @@
    140
   ],
   "growth": 0.62,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "group": "fit marmitinha",
   "components": {
    "demand": 0.24,
@@ -17193,7 +17312,7 @@
   },
   "score": 18.4,
   "pre_score": 36.8,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -17687,7 +17806,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 5400,
   "cpc": 1.57,
@@ -17719,7 +17839,7 @@
    4400
   ],
   "growth": 0.71,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-12",
    "results": 20,
@@ -17780,7 +17900,7 @@
   },
   "score": 18.1,
   "pre_score": 48.9,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": [
    "marmita fit perto de mim",
@@ -18767,7 +18887,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 720,
   "cpc": 2.56,
@@ -18799,7 +18920,7 @@
    590
   ],
   "growth": 0.77,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "group": "marmita",
   "components": {
    "demand": 0.45,
@@ -18809,7 +18930,7 @@
   },
   "score": 17.4,
   "pre_score": 47.2,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -19501,7 +19622,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 110,
   "cpc": 5.14,
@@ -19533,7 +19655,7 @@
    110
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "group": "buffet corporativo",
   "components": {
    "demand": 0.13,
@@ -19543,7 +19665,7 @@
   },
   "score": 17.1,
   "pre_score": 51.9,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -19823,7 +19945,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 390,
   "cpc": 2.99,
@@ -19855,7 +19978,7 @@
    260
   ],
   "growth": 0.76,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "group": "comida congelada saudavei",
   "components": {
    "demand": 0.34,
@@ -19865,7 +19988,7 @@
   },
   "score": 16.9,
   "pre_score": 45.8,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -21308,7 +21431,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 590,
   "cpc": 2.56,
@@ -21340,7 +21464,7 @@
    480
   ],
   "growth": 0.71,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "group": "marmita saudavei",
   "components": {
    "demand": 0.41,
@@ -21350,7 +21474,7 @@
   },
   "score": 16.5,
   "pre_score": 44.6,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -22711,7 +22835,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 720,
   "cpc": 0.95,
@@ -22743,7 +22868,7 @@
    720
   ],
   "growth": 0.88,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "group": "alugar cadeira",
   "components": {
    "demand": 0.45,
@@ -22753,7 +22878,7 @@
   },
   "score": 16.0,
   "pre_score": 32.0,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-22",
@@ -26666,7 +26791,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 720,
   "cpc": 1.64,
@@ -26698,7 +26824,7 @@
    590
   ],
   "growth": 0.77,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "group": "marmitasfit",
   "components": {
    "demand": 0.45,
@@ -26708,7 +26834,7 @@
   },
   "score": 14.6,
   "pre_score": 39.5,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -27505,6 +27631,103 @@
   "variants": []
  },
  {
+  "keyword": "villa das estações buffet e eventos",
+  "category": "5_comida_eventos",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-22",
+   "2026-12-30"
+  ],
+  "volume": 320,
+  "cpc": 0.83,
+  "competition_index": 11,
+  "monthly": [
+   110,
+   90,
+   140,
+   210,
+   260,
+   320,
+   320,
+   260,
+   390,
+   320,
+   260,
+   390,
+   390,
+   320,
+   210,
+   260,
+   210,
+   390,
+   590,
+   390,
+   320,
+   320,
+   390,
+   390
+  ],
+  "growth": 1.13,
+  "last_seen": "2026-12-30",
+  "group": "buffet estacao evento villa",
+  "components": {
+   "demand": 0.31,
+   "value": 0.13,
+   "growth": 0.59,
+   "gap": 0.5
+  },
+  "score": 14.3,
+  "pre_score": 28.5,
+  "weeks_seen": 3,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-30",
+   "results": 5,
+   "strong": 3,
+   "avg_rating": 4.76,
+   "median_votes": 447,
+   "top": [
+    {
+     "title": "Buffet Villa Da Festa",
+     "category": "Buffet infantil",
+     "rating": 4.8,
+     "votes": 52,
+     "url": "https://buffetvilladafesta.wixsite.com/site"
+    },
+    {
+     "title": "Buffet Villa´s Palace Eventos Corporativos",
+     "category": "Serviço de catering",
+     "rating": 5,
+     "votes": 447,
+     "url": "http://www.buffetvillaspalace.com.br/"
+    },
+    {
+     "title": "Espaço Vila Buffet",
+     "category": "Salão de eventos",
+     "rating": 4.8,
+     "votes": 132,
+     "url": "https://grupoespacovila.com.br/vilabuffet/"
+    },
+    {
+     "title": "Villa Pacaembu - Eventos e Gastronomia",
+     "category": "Buffet de casamento",
+     "rating": 4.5,
+     "votes": 654,
+     "url": "http://www.villapacaembu.com.br/"
+    },
+    {
+     "title": "Buffet Estação Vai e Vem na Vila Olímpia - São Paulo",
+     "category": "Buffet infantil",
+     "rating": 4.7,
+     "votes": 454,
+     "url": "http://www.estacaovaievem.com.br/"
+    }
+   ]
+  },
+  "variants": []
+ },
+ {
   "keyword": "moveis planejados para escritório",
   "category": "6_bens_reparos",
   "first_seen": "2026-12-12",
@@ -28151,6 +28374,113 @@
    ]
   },
   "variants": []
+ },
+ {
+  "keyword": "marmitas para emagrecer",
+  "category": "5_comida_eventos",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-22",
+   "2026-12-30"
+  ],
+  "volume": 50,
+  "cpc": 3,
+  "competition_index": 100,
+  "monthly": [
+   90,
+   260,
+   140,
+   110,
+   90,
+   110,
+   90,
+   90,
+   140,
+   90,
+   90,
+   50,
+   50,
+   110,
+   70,
+   90,
+   50,
+   50,
+   70,
+   50,
+   70,
+   40,
+   40,
+   30
+  ],
+  "growth": 0.48,
+  "last_seen": "2026-12-30",
+  "group": "emagrecer marmita",
+  "components": {
+   "demand": 0.0,
+   "value": 0.62,
+   "growth": 0.0,
+   "gap": 0.5
+  },
+  "score": 14.0,
+  "pre_score": 27.9,
+  "weeks_seen": 3,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-30",
+   "results": 20,
+   "strong": 3,
+   "avg_rating": 4.79,
+   "median_votes": 25,
+   "top": [
+    {
+     "title": "Lets Fit Marmitas SP",
+     "category": "Delivery",
+     "rating": 4.9,
+     "votes": 273,
+     "url": "https://bit.ly/LetsFitPedido"
+    },
+    {
+     "title": "Club Fit - Alimentação Saudável",
+     "category": "Loja de alimentos congelados",
+     "rating": 4.9,
+     "votes": 467,
+     "url": "https://clubfitlife.com.br/"
+    },
+    {
+     "title": "011 Marmitas Saudáveis - Marmitas Congeladas - São Paulo",
+     "category": "Loja de alimentos congelados",
+     "rating": 4.8,
+     "votes": 6,
+     "url": "https://www.grupojcx.com/011marmitas"
+    },
+    {
+     "title": "NaturALL Fit | Refeições Saudáveis, Low Carb e Fitness – SP, RJ & USA",
+     "category": "Restaurante",
+     "rating": 4.9,
+     "votes": 40,
+     "url": "https://www.naturallfit.com.br/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=1870023580577307346"
+    },
+    {
+     "title": "NutriCá Marmitas Saudáveis",
+     "category": "Delivery",
+     "rating": 5,
+     "votes": 83,
+     "url": "https://www.nutricamarmitas.com.br/"
+    },
+    {
+     "title": "Da Mamãe Fitness",
+     "category": "Escritório da empresa",
+     "rating": 5,
+     "votes": 369,
+     "url": "http://www.damamaefitness.com.br/"
+    }
+   ]
+  },
+  "variants": [
+   "marmita emagrecer",
+   "marmita emagrecimento"
+  ]
  },
  {
   "keyword": "pet shop banho e tosa perto de mim",
@@ -28909,7 +29239,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 2900,
   "cpc": 2.16,
@@ -28941,7 +29272,7 @@
    2900
   ],
   "growth": 0.2,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-12",
    "results": 20,
@@ -29002,7 +29333,7 @@
   },
   "score": 13.8,
   "pre_score": 45.9,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": [
    "catering em sao paulo",
@@ -29016,7 +29347,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 210,
   "cpc": 1.01,
@@ -29048,7 +29380,7 @@
    260
   ],
   "growth": 2.61,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "group": "congelada marmita pronta",
   "components": {
    "demand": 0.24,
@@ -29058,7 +29390,7 @@
   },
   "score": 13.8,
   "pre_score": 37.4,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -29866,7 +30198,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 70,
   "cpc": 3.56,
@@ -29898,7 +30231,7 @@
    260
   ],
   "growth": 1.65,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "group": "espaco evento pinheiro",
   "components": {
    "demand": 0.06,
@@ -29908,7 +30241,7 @@
   },
   "score": 13.6,
   "pre_score": 50.4,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -33267,7 +33600,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 6600,
   "cpc": 0.82,
@@ -33299,7 +33633,7 @@
    5400
   ],
   "growth": 0.72,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-12",
    "results": 20,
@@ -33360,7 +33694,7 @@
   },
   "score": 12.9,
   "pre_score": 38.9,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": [
    "empórios"
@@ -33372,7 +33706,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 50,
   "cpc": 2.22,
@@ -33404,7 +33739,7 @@
    50
   ],
   "growth": 1.13,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "group": "congelada marmita saudavei",
   "components": {
    "demand": 0.0,
@@ -33414,7 +33749,7 @@
   },
   "score": 12.9,
   "pre_score": 34.8,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-22",
@@ -34108,6 +34443,133 @@
    ]
   },
   "variants": []
+ },
+ {
+  "keyword": "aluguel de mesas e cadeiras",
+  "category": "5_comida_eventos",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-22",
+   "2026-12-30"
+  ],
+  "volume": 880,
+  "cpc": 0.74,
+  "competition_index": 73,
+  "monthly": [
+   1900,
+   1000,
+   1000,
+   1600,
+   1000,
+   1000,
+   1600,
+   1300,
+   1000,
+   1000,
+   720,
+   880,
+   1600,
+   720,
+   590,
+   720,
+   590,
+   590,
+   880,
+   880,
+   880,
+   720,
+   880,
+   880
+  ],
+  "growth": 0.95,
+  "last_seen": "2026-12-30",
+  "group": "aluga cadeira mesa",
+  "components": {
+   "demand": 0.48,
+   "value": 0.08,
+   "growth": 0.46,
+   "gap": 0.43
+  },
+  "score": 12.7,
+  "pre_score": 29.6,
+  "weeks_seen": 3,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-30",
+   "results": 20,
+   "strong": 4,
+   "avg_rating": 4.55,
+   "median_votes": 34,
+   "top": [
+    {
+     "title": "Profestas Locações de Móveis Ltda",
+     "category": "Serviço de aluguel de móveis",
+     "rating": 4.9,
+     "votes": 75,
+     "url": "https://profestas.com.br/"
+    },
+    {
+     "title": "Equipa Festa",
+     "category": "Serviço de locação de artigos de festa",
+     "rating": 4.3,
+     "votes": 127,
+     "url": "https://equipafesta.com.br/?utm_source=google&utm_medium=organic&utm_campaign=perfil-showroom"
+    },
+    {
+     "title": "Imagina Festas - Aluguel de Mesas e Cadeiras",
+     "category": "Serviço de locação de artigos de festa",
+     "rating": 5,
+     "votes": 11,
+     "url": "https://www.instagram.com/imaginafesta_sp/?utm_source=ig_web_button_share_sheet"
+    },
+    {
+     "title": "Espaço Festa - aluguel de mesas e cadeiras",
+     "category": "Serviço de locação de artigos de festa",
+     "rating": 4.8,
+     "votes": 109,
+     "url": "http://kia.kiamorcia.com.br/"
+    },
+    {
+     "title": "La Table - Aluguel de Material para Festas",
+     "category": "Serviço de locação de artigos de festa",
+     "rating": 4.7,
+     "votes": 38,
+     "url": "http://latable.com.br/"
+    },
+    {
+     "title": "Ritz Festas - Pinheiros - Showroom",
+     "category": "Serviço de locação de artigos de festa",
+     "rating": 4.6,
+     "votes": 332,
+     "url": "http://www.ritzfestas.com.br/"
+    }
+   ]
+  },
+  "variants": [
+   "aluga cadeira e mesa",
+   "aluga mesa e cadeira",
+   "aluguel cadeiras e mesas",
+   "aluguel de cadeiras e mesas",
+   "aluguel de mesa cadeira",
+   "aluguel de mesa e cadeira",
+   "aluguel de mesa e cadeira perto de mim",
+   "aluguel de mesas e cadeiras perto de mim",
+   "aluguel de mesas e cadeiras são paulo",
+   "aluguel mesa cadeira",
+   "aluguel mesa e cadeira",
+   "aluguel mesas cadeiras",
+   "aluguel mesas e cadeiras",
+   "cadeira e mesa para alugar",
+   "cadeiras e mesas para alugar",
+   "cadeiras e mesas para aluguel",
+   "mesa e cadeira alugar",
+   "mesa e cadeiras aluguel",
+   "mesas e cadeiras aluguel",
+   "mesas e cadeiras de aluguel",
+   "mesas e cadeiras para alugar",
+   "mesas e cadeiras para aluguel"
+  ]
  },
  {
   "keyword": "empresa de limpeza pós obra",
@@ -35707,7 +36169,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 320,
   "cpc": 0.83,
@@ -35739,7 +36202,7 @@
    320
   ],
   "growth": 1.53,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "group": "cadeira locacao mesa",
   "components": {
    "demand": 0.31,
@@ -35749,7 +36212,7 @@
   },
   "score": 12.2,
   "pre_score": 32.9,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-22",
@@ -37306,6 +37769,112 @@
    ]
   },
   "variants": []
+ },
+ {
+  "keyword": "locação de cadeiras",
+  "category": "5_comida_eventos",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-22",
+   "2026-12-30"
+  ],
+  "volume": 210,
+  "cpc": 1.14,
+  "competition_index": 69,
+  "monthly": [
+   480,
+   210,
+   260,
+   320,
+   320,
+   320,
+   390,
+   320,
+   320,
+   260,
+   320,
+   260,
+   320,
+   210,
+   170,
+   260,
+   170,
+   210,
+   320,
+   210,
+   210,
+   210,
+   260,
+   260
+  ],
+  "growth": 0.87,
+  "last_seen": "2026-12-30",
+  "group": "cadeira locacao",
+  "components": {
+   "demand": 0.24,
+   "value": 0.25,
+   "growth": 0.4,
+   "gap": 0.43
+  },
+  "score": 11.9,
+  "pre_score": 27.7,
+  "weeks_seen": 3,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-30",
+   "results": 20,
+   "strong": 4,
+   "avg_rating": 4.4,
+   "median_votes": 56,
+   "top": [
+    {
+     "title": "Profestas Locações de Móveis Ltda",
+     "category": "Serviço de aluguel de móveis",
+     "rating": 4.9,
+     "votes": 75,
+     "url": "https://profestas.com.br/"
+    },
+    {
+     "title": "Equipa Festa",
+     "category": "Serviço de locação de artigos de festa",
+     "rating": 4.3,
+     "votes": 127,
+     "url": "https://equipafesta.com.br/?utm_source=google&utm_medium=organic&utm_campaign=perfil-showroom"
+    },
+    {
+     "title": "Hub Móveis",
+     "category": "Loja de móveis para escritório",
+     "rating": 5,
+     "votes": 2,
+     "url": "https://hubmoveis.com.br/"
+    },
+    {
+     "title": "Santa Festa Locação",
+     "category": "Serviço de locação de artigos de festa",
+     "rating": 4.3,
+     "votes": 31,
+     "url": "http://www.aluguelmaterialfesta.com.br/"
+    },
+    {
+     "title": "Ritz Festas - Pinheiros - Showroom",
+     "category": "Serviço de locação de artigos de festa",
+     "rating": 4.6,
+     "votes": 332,
+     "url": "http://www.ritzfestas.com.br/"
+    },
+    {
+     "title": "Mesalinho",
+     "category": "Loja de artigos para festas",
+     "rating": 4.9,
+     "votes": 31,
+     "url": "http://www.mesalinho.com.br/"
+    }
+   ]
+  },
+  "variants": [
+   "locação cadeiras"
+  ]
  },
  {
   "keyword": "dedetização de cupim",
@@ -39672,7 +40241,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1300,
   "cpc": 2.18,
@@ -39704,7 +40274,7 @@
    1300
   ],
   "growth": 0.88,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-12",
    "results": 20,
@@ -39765,7 +40335,7 @@
   },
   "score": 11.4,
   "pre_score": 49.6,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": [
    "buffet em são paulo"
@@ -41366,7 +41936,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 50,
   "cpc": 6.13,
@@ -41398,7 +41969,7 @@
    170
   ],
   "growth": 1.32,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "group": "corporativo espaco evento",
   "components": {
    "demand": 0.0,
@@ -41408,7 +41979,7 @@
   },
   "score": 10.9,
   "pre_score": 54.5,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -42113,7 +42684,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 880,
   "cpc": 1.17,
@@ -42145,7 +42717,7 @@
    720
   ],
   "growth": 0.64,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "group": "congelada fit marmita",
   "components": {
    "demand": 0.48,
@@ -42155,7 +42727,7 @@
   },
   "score": 10.6,
   "pre_score": 32.1,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-22",
@@ -42218,7 +42790,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 50,
   "cpc": 2.76,
@@ -42250,7 +42823,7 @@
    70
   ],
   "growth": 0.74,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "group": "cadeira evento locacao",
   "components": {
    "demand": 0.0,
@@ -42260,7 +42833,7 @@
   },
   "score": 10.6,
   "pre_score": 32.1,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-22",
@@ -43587,7 +44160,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 590,
   "cpc": 1.52,
@@ -43619,7 +44193,7 @@
    480
   ],
   "growth": 0.67,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "group": "crepe festa",
   "components": {
    "demand": 0.41,
@@ -43629,7 +44203,7 @@
   },
   "score": 10.4,
   "pre_score": 34.8,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-22",
@@ -45410,7 +45984,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 90,
   "cpc": 3.22,
@@ -45442,7 +46017,7 @@
    70
   ],
   "growth": 1.09,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "group": "restaurante toscana",
   "components": {
    "demand": 0.1,
@@ -45452,7 +46027,7 @@
   },
   "score": 10.1,
   "pre_score": 44.0,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -46253,7 +46828,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 480,
   "cpc": 2.49,
@@ -46285,7 +46861,7 @@
    1000
   ],
   "growth": 1.11,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-12",
    "results": 20,
@@ -46346,7 +46922,7 @@
   },
   "score": 9.9,
   "pre_score": 49.6,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": []
  },
@@ -47200,7 +47776,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 170,
   "cpc": 2.72,
@@ -47232,7 +47809,7 @@
    140
   ],
   "growth": 0.75,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "group": "15 ano buffet",
   "components": {
    "demand": 0.2,
@@ -47242,7 +47819,7 @@
   },
   "score": 9.7,
   "pre_score": 38.9,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -47515,7 +48092,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 5400,
   "cpc": 0.76,
@@ -47547,7 +48125,7 @@
    4400
   ],
   "growth": 0.82,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-12",
    "results": 20,
@@ -47608,7 +48186,7 @@
   },
   "score": 9.6,
   "pre_score": 38.5,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": []
  },
@@ -47946,7 +48524,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 590,
   "cpc": 1.13,
@@ -47978,7 +48557,7 @@
    720
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "group": "churrasqueiro domicilio",
   "components": {
    "demand": 0.41,
@@ -47988,7 +48567,7 @@
   },
   "score": 9.5,
   "pre_score": 35.2,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-22",
@@ -48588,7 +49167,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 880,
   "cpc": 1.77,
@@ -48620,7 +49200,7 @@
    1000
   ],
   "growth": 0.94,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-12",
    "results": 20,
@@ -48681,7 +49261,7 @@
   },
   "score": 9.4,
   "pre_score": 44.9,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "variants": [
    "espaço de eventos em sao paulo",
@@ -49432,6 +50012,110 @@
   "variants": [
    "preço dedetização ratos"
   ]
+ },
+ {
+  "keyword": "festa de aniversário",
+  "category": "5_comida_eventos",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-22",
+   "2026-12-30"
+  ],
+  "volume": 880,
+  "cpc": 0.79,
+  "competition_index": 83,
+  "monthly": [
+   880,
+   1300,
+   1600,
+   1300,
+   1300,
+   1300,
+   1300,
+   1000,
+   1300,
+   1000,
+   1000,
+   880,
+   720,
+   1000,
+   1000,
+   1000,
+   1000,
+   1000,
+   880,
+   880,
+   880,
+   880,
+   720,
+   590
+  ],
+  "growth": 0.76,
+  "last_seen": "2026-12-30",
+  "group": "aniversario festa",
+  "components": {
+   "demand": 0.48,
+   "value": 0.11,
+   "growth": 0.3,
+   "gap": 0.33
+  },
+  "score": 9.2,
+  "pre_score": 27.7,
+  "weeks_seen": 3,
+  "brand": false,
+  "supply": {
+   "checked": "2026-12-30",
+   "results": 20,
+   "strong": 6,
+   "avg_rating": 4.59,
+   "median_votes": 134,
+   "top": [
+    {
+     "title": "A Casa das Ideias | Festa Infantil e Oficinas",
+     "category": "Serviços para festas infantis",
+     "rating": 4.9,
+     "votes": 139,
+     "url": "https://www.acasadasideias.com.br/festas-infantis"
+    },
+    {
+     "title": "Party to Go - Elefante Colorido",
+     "category": "Serviços para festas infantis",
+     "rating": 5,
+     "votes": 23,
+     "url": "https://linktr.ee/elefantecoloridofestas"
+    },
+    {
+     "title": "Elika Festas",
+     "category": "Loja de artigos para festas",
+     "rating": 4.4,
+     "votes": 791,
+     "url": "http://www.elikafestas.com.br/"
+    },
+    {
+     "title": "Dudu Festas",
+     "category": "Loja de artigos para festas",
+     "rating": 4,
+     "votes": 192,
+     "url": null
+    },
+    {
+     "title": "Festolândia Shows e Eventos - Personagens para Festas Infantis",
+     "category": "Serviços para festas infantis",
+     "rating": 4.8,
+     "votes": 125,
+     "url": "https://www.festolandiashowseventos.com.br/"
+    },
+    {
+     "title": "Pequeninas Festas - Spa Party & Sleepover",
+     "category": "Serviços para festas infantis",
+     "rating": 4.9,
+     "votes": 75,
+     "url": "http://pequeninasfestas.com.br/"
+    }
+   ]
+  },
+  "variants": []
  },
  {
   "keyword": "chaveiro mais próximo de mim",
@@ -51236,7 +51920,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1000,
   "cpc": 1.35,
@@ -51268,7 +51953,7 @@
    880
   ],
   "growth": 0.77,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "group": "buffet domicilio",
   "components": {
    "demand": 0.5,
@@ -51278,7 +51963,7 @@
   },
   "score": 8.7,
   "pre_score": 37.6,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -51345,7 +52030,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 320,
   "cpc": 1.92,
@@ -51377,7 +52063,7 @@
    260
   ],
   "growth": 0.54,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "group": "buffet crepe",
   "components": {
    "demand": 0.31,
@@ -51387,7 +52073,7 @@
   },
   "score": 8.7,
   "pre_score": 32.3,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-22",
@@ -52408,7 +53094,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 50,
   "cpc": 3,
@@ -52440,7 +53127,7 @@
    20
   ],
   "growth": 0.95,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "group": "buffet sul",
   "components": {
    "demand": 0.0,
@@ -52450,7 +53137,7 @@
   },
   "score": 8.5,
   "pre_score": 37.1,
-  "weeks_seen": 2,
+  "weeks_seen": 3,
   "brand": false,
   "supply": {
    "checked": "2026-12-12",
@@ -52510,637 +53197,5 @@
    "buffet zona sul sao paulo",
    "buffet zona sul são paulo"
   ]
- },
- {
-  "keyword": "faxina pesada",
-  "category": "7_auto_servicos",
-  "first_seen": "2026-12-12",
-  "seen": [
-   "2026-12-12",
-   "2026-12-16",
-   "2026-12-24"
-  ],
-  "volume": 50,
-  "cpc": 1.87,
-  "competition_index": 68,
-  "monthly": [
-   50,
-   90,
-   70,
-   50,
-   50,
-   40,
-   40,
-   50,
-   70,
-   50,
-   70,
-   50,
-   40,
-   50,
-   40,
-   70,
-   50,
-   50,
-   40,
-   50,
-   50,
-   40,
-   40,
-   70
-  ],
-  "growth": 0.88,
-  "last_seen": "2026-12-24",
-  "group": "faxina pesada",
-  "components": {
-   "demand": 0.0,
-   "value": 0.44,
-   "growth": 0.41,
-   "gap": 0.3
-  },
-  "score": 8.4,
-  "pre_score": 28.0,
-  "weeks_seen": 3,
-  "brand": false,
-  "supply": {
-   "checked": "2026-12-24",
-   "results": 20,
-   "strong": 7,
-   "avg_rating": 4.69,
-   "median_votes": 77,
-   "top": [
-    {
-     "title": "Justa Limpeza - Diaristas",
-     "category": "Serviços de faxina",
-     "rating": 4.9,
-     "votes": 51,
-     "url": "https://justalimpeza.com.br/"
-    },
-    {
-     "title": "Seu Lar Em Boas Mãos",
-     "category": "Serviços de faxina",
-     "rating": 4.6,
-     "votes": 167,
-     "url": "https://www.seularemboasmaoss.com/"
-    },
-    {
-     "title": "Lady Clean - Mais de 10 anos entregando excelência em matéria de limpeza",
-     "category": "Limpeza",
-     "rating": 4.9,
-     "votes": 65,
-     "url": "http://www.ladyclean.com.br/"
-    },
-    {
-     "title": "Parafuzo",
-     "category": "Serviços de faxina",
-     "rating": 4.8,
-     "votes": 16728,
-     "url": "https://www.parafuzo.com/"
-    },
-    {
-     "title": "Damas da Limpeza",
-     "category": "Limpeza",
-     "rating": 4.1,
-     "votes": 27,
-     "url": "http://www.damasdalimpeza.com.br/site/index.php"
-    },
-    {
-     "title": "APÊLIMPO Limpeza e Higienizacao Pós Obras",
-     "category": "Limpeza",
-     "rating": 5,
-     "votes": 119,
-     "url": "http://www.apelimpo.com.br/"
-    }
-   ]
-  },
-  "variants": []
- },
- {
-  "keyword": "reformas de sofá",
-  "category": "6_bens_reparos",
-  "first_seen": "2026-12-12",
-  "seen": [
-   "2026-12-12",
-   "2026-12-15",
-   "2026-12-23"
-  ],
-  "volume": 1900,
-  "cpc": 0.8,
-  "competition_index": 60,
-  "monthly": [
-   3600,
-   3600,
-   2900,
-   2900,
-   2400,
-   2400,
-   1900,
-   2400,
-   1900,
-   2400,
-   2400,
-   1900,
-   1300,
-   1900,
-   1900,
-   2400,
-   1900,
-   1600,
-   1900,
-   2400,
-   1900,
-   1900,
-   1600,
-   1900
-  ],
-  "growth": 0.81,
-  "last_seen": "2026-12-23",
-  "components": {
-   "demand": 0.61,
-   "value": 0.11,
-   "growth": 0.35,
-   "gap": 0.25
-  },
-  "score": 8.3,
-  "pre_score": 33.3,
-  "weeks_seen": 3,
-  "group": "reforma sofa",
-  "brand": false,
-  "supply": {
-   "checked": "2026-12-15",
-   "results": 20,
-   "strong": 9,
-   "avg_rating": 4.85,
-   "median_votes": 67,
-   "top": [
-    {
-     "title": "Tapeçaria ACM - Conserto de sofá elétrico",
-     "category": "Tapeçaria",
-     "rating": 5,
-     "votes": 239,
-     "url": "https://tapecariaacm.com.br/"
-    },
-    {
-     "title": "Tapeçaria 2 irmãs, reforma de sofá e cadeiras",
-     "category": "Tapeçaria",
-     "rating": 5,
-     "votes": 9,
-     "url": null
-    },
-    {
-     "title": "Tapeçaria Incanto - Conserto de Sofá Elétrico São Paulo",
-     "category": "Tapeçaria",
-     "rating": 4.8,
-     "votes": 590,
-     "url": "https://tapecariaincanto.com.br/"
-    },
-    {
-     "title": "Tapeçaria No Jardins Salomão Estofados",
-     "category": "Tapeçaria",
-     "rating": 4.9,
-     "votes": 140,
-     "url": "https://www.salomaoestofados.com/"
-    },
-    {
-     "title": "CSE | Conserto de Sofá Elétrico",
-     "category": "Tapeçaria",
-     "rating": 5,
-     "votes": 38,
-     "url": "https://consertodesofa.com.br/"
-    },
-    {
-     "title": "Tapeçaria Rei Davi",
-     "category": "Tapeçaria",
-     "rating": 4.7,
-     "votes": 67,
-     "url": "https://tapecariareidavid.com.br/"
-    }
-   ]
-  },
-  "variants": []
- },
- {
-  "keyword": "depilação perianal",
-  "category": "2_saude_beleza",
-  "first_seen": "2026-12-12",
-  "seen": [
-   "2026-12-12",
-   "2026-12-19",
-   "2026-12-27"
-  ],
-  "volume": 170,
-  "cpc": 2.88,
-  "competition_index": 26,
-  "monthly": [
-   260,
-   320,
-   210,
-   210,
-   210,
-   210,
-   170,
-   210,
-   210,
-   170,
-   170,
-   210,
-   110,
-   210,
-   170,
-   170,
-   170,
-   140,
-   140,
-   140,
-   140,
-   170,
-   170,
-   170
-  ],
-  "growth": 0.93,
-  "last_seen": "2026-12-27",
-  "group": "depilacao perianal",
-  "components": {
-   "demand": 0.2,
-   "value": 0.61,
-   "growth": 0.45,
-   "gap": 0.19
-  },
-  "score": 8.3,
-  "pre_score": 43.5,
-  "weeks_seen": 3,
-  "brand": false,
-  "supply": {
-   "checked": "2026-12-12",
-   "results": 20,
-   "strong": 13,
-   "avg_rating": 4.85,
-   "median_votes": 168,
-   "top": [
-    {
-     "title": "Pello Menos Depilação SP - Av. Paulista",
-     "category": "Depilação",
-     "rating": 4.7,
-     "votes": 330,
-     "url": "https://pellomenos.com.br/loja/paulista/"
-    },
-    {
-     "title": "Studio Odirlei Calegari Depilacao,Estetica & Massagem Masculina",
-     "category": "Serviço de depilação a cera",
-     "rating": 5,
-     "votes": 480,
-     "url": "https://depilacao.studioodirleicalegari.com.br/"
-    },
-    {
-     "title": "ZEN Esmalteria - Depilação Masculina - Depilação Feminina",
-     "category": "Manicure",
-     "rating": 4.8,
-     "votes": 87,
-     "url": "https://www.instagram.com/anthonianiloficial"
-    },
-    {
-     "title": "Maislaser by Ana Hickmann SP Vila Mariana - Depilação a Laser",
-     "category": "Serviço de depilação a laser",
-     "rating": 4.8,
-     "votes": 464,
-     "url": "https://maislaserspvilamariana.com.br/"
-    },
-    {
-     "title": "Edna Valentim - Depilação Feminina e Masculina na Vila Mariana",
-     "category": "Serviço de depilação a cera",
-     "rating": 5,
-     "votes": 215,
-     "url": "http://www.ednavalentim.com.br/"
-    },
-    {
-     "title": "Atelier de Depilação Sil e Lu",
-     "category": "Depilação",
-     "rating": 5,
-     "votes": 34,
-     "url": null
-    }
-   ]
-  },
-  "variants": []
- },
- {
-  "keyword": "fisioterapia para cães",
-  "category": "4_pets",
-  "first_seen": "2026-12-12",
-  "seen": [
-   "2026-12-12",
-   "2026-12-13",
-   "2026-12-21",
-   "2026-12-29"
-  ],
-  "volume": 50,
-  "cpc": 1.88,
-  "competition_index": 67,
-  "monthly": [
-   50,
-   70,
-   140,
-   110,
-   90,
-   70,
-   70,
-   50,
-   110,
-   40,
-   70,
-   50,
-   70,
-   50,
-   40,
-   40,
-   50,
-   30,
-   40,
-   40,
-   50,
-   50,
-   70,
-   50
-  ],
-  "growth": 1.06,
-  "last_seen": "2026-12-29",
-  "group": "cae fisioterapia",
-  "components": {
-   "demand": 0.0,
-   "value": 0.44,
-   "growth": 0.54,
-   "gap": 0.27
-  },
-  "score": 8.3,
-  "pre_score": 30.6,
-  "weeks_seen": 3,
-  "brand": false,
-  "supply": {
-   "checked": "2026-12-13",
-   "results": 20,
-   "strong": 8,
-   "avg_rating": 4.69,
-   "median_votes": 133,
-   "top": [
-    {
-     "title": "Nouvet Centro Veterinário 24h",
-     "category": "Veterinário",
-     "rating": 4.5,
-     "votes": 344,
-     "url": "http://www.nouvet.com.br/"
-    },
-    {
-     "title": "Fisio Care Pet Vila Mariana - Fisioterapia, Ortopedia, Neurologia, Ozonioterapia e Acupuntura Veterinária",
-     "category": "Veterinário",
-     "rating": 5,
-     "votes": 135,
-     "url": "https://fisiocarepet.com.br/unidades/vila-mariana-sp/?utm_source=gmn&utm_medium=unidade_vilamariana&utm_campaign=clin_reab"
-    },
-    {
-     "title": "Vet Therapy Reabilitação Animal Rebouças. Clínica de Fisioterapia Veterinária em Pinheiros",
-     "category": "Veterinário",
-     "rating": 4.8,
-     "votes": 132,
-     "url": "https://www.vetherapy.com.br/"
-    },
-    {
-     "title": "UFAPE - HOSPITAL VETERINÁRIO E UTI 24H",
-     "category": "Hospital Veterinário",
-     "rating": 4.3,
-     "votes": 442,
-     "url": "http://ufape.com.br/"
-    },
-    {
-     "title": "Pet care Ibirapuera",
-     "category": "Hospital Veterinário",
-     "rating": 4.1,
-     "votes": 430,
-     "url": "http://www.petcare.com.br/"
-    },
-    {
-     "title": "Pet Pillow Clínica Veterinária",
-     "category": "Veterinário",
-     "rating": 4.6,
-     "votes": 234,
-     "url": "http://www.petpillow.com.br/"
-    }
-   ]
-  },
-  "variants": [
-   "fisioterapia cães",
-   "fisioterapia em cães"
-  ]
- },
- {
-  "keyword": "comida caseira para cachorro",
-  "category": "4_pets",
-  "first_seen": "2026-12-12",
-  "seen": [
-   "2026-12-12",
-   "2026-12-13",
-   "2026-12-21",
-   "2026-12-29"
-  ],
-  "volume": 70,
-  "cpc": 1.45,
-  "competition_index": 100,
-  "monthly": [
-   110,
-   170,
-   110,
-   170,
-   110,
-   90,
-   90,
-   110,
-   90,
-   90,
-   90,
-   70,
-   90,
-   70,
-   70,
-   70,
-   70,
-   70,
-   70,
-   90,
-   70,
-   70,
-   70,
-   70
-  ],
-  "growth": 0.84,
-  "last_seen": "2026-12-29",
-  "group": "cachorro caseira comida",
-  "components": {
-   "demand": 0.06,
-   "value": 0.34,
-   "growth": 0.37,
-   "gap": 0.33
-  },
-  "score": 8.2,
-  "pre_score": 24.8,
-  "weeks_seen": 3,
-  "brand": false,
-  "supply": {
-   "checked": "2026-12-21",
-   "results": 20,
-   "strong": 6,
-   "avg_rating": 4.71,
-   "median_votes": 228,
-   "top": [
-    {
-     "title": "Pet Chef Chico - Alimentação Natural para Pets",
-     "category": "Pet Shop",
-     "rating": 5,
-     "votes": 932,
-     "url": "http://petchefchico.com.br/"
-    },
-    {
-     "title": "Dog Natural Food",
-     "category": "Fabricante",
-     "rating": 4.8,
-     "votes": 487,
-     "url": "https://www.dognaturalfood.com.br/"
-    },
-    {
-     "title": "La Pet Cuisine - Alimentação Natural para Cachorro e Gato",
-     "category": "Loja de suprimentos para animais de estimação",
-     "rating": 4.5,
-     "votes": 73,
-     "url": "http://www.lapetcuisine.com.br/"
-    },
-    {
-     "title": "Dog Fit Alimentação natural",
-     "category": "Fabricação de alimentos",
-     "rating": 5,
-     "votes": 1,
-     "url": null
-    },
-    {
-     "title": "4dogs Alimentação Natural para Cães",
-     "category": null,
-     "rating": 4.3,
-     "votes": 6,
-     "url": null
-    },
-    {
-     "title": "Animal Natural",
-     "category": "Pet Shop",
-     "rating": 4.8,
-     "votes": 104,
-     "url": null
-    }
-   ]
-  },
-  "variants": [
-   "comida caseira cachorro"
-  ]
- },
- {
-  "keyword": "vila pets",
-  "category": "4_pets",
-  "first_seen": "2026-12-12",
-  "seen": [
-   "2026-12-12",
-   "2026-12-13",
-   "2026-12-21",
-   "2026-12-29"
-  ],
-  "volume": 140,
-  "cpc": 0.7,
-  "competition_index": 26,
-  "monthly": [
-   110,
-   110,
-   90,
-   90,
-   110,
-   110,
-   110,
-   110,
-   110,
-   140,
-   90,
-   110,
-   140,
-   140,
-   110,
-   140,
-   110,
-   140,
-   110,
-   210,
-   170,
-   170,
-   210,
-   140
-  ],
-  "growth": 1.53,
-  "last_seen": "2026-12-29",
-  "group": "pet vila",
-  "components": {
-   "demand": 0.17,
-   "value": 0.06,
-   "growth": 0.81,
-   "gap": 0.33
-  },
-  "score": 8.2,
-  "pre_score": 24.9,
-  "weeks_seen": 3,
-  "brand": false,
-  "supply": {
-   "checked": "2026-12-21",
-   "results": 20,
-   "strong": 6,
-   "avg_rating": 4.71,
-   "median_votes": 76,
-   "top": [
-    {
-     "title": "Pet da Vila",
-     "category": "Veterinário",
-     "rating": 4.5,
-     "votes": 137,
-     "url": "https://pet-da-vila-clinica-e-daycare.negocio.site/"
-    },
-    {
-     "title": "VILA PET STORE",
-     "category": "Pet Shop",
-     "rating": 4.9,
-     "votes": 206,
-     "url": "https://instagram.com/vila_pet_store?igshid=YmMyMTA2M2Y="
-    },
-    {
-     "title": "Pet da Villa | Banho e Tosa, Creche e Hotel em Pinheiros",
-     "category": "Pet Shop",
-     "rating": 4.8,
-     "votes": 71,
-     "url": "https://instagram.com/petdavilla_pinheiros?igshid=MzRlODBiNWFlZA=="
-    },
-    {
-     "title": "Villa's Pet",
-     "category": "Pet Shop",
-     "rating": 4.8,
-     "votes": 28,
-     "url": "https://www.instagram.com/villaspetcaiograco/"
-    },
-    {
-     "title": "Pet da Vila Nova",
-     "category": "Pet Shop",
-     "rating": 4.5,
-     "votes": 82,
-     "url": null
-    },
-    {
-     "title": "Toca da Vila Pet Shop - Banho e Tosa - Leva e Traz - Alto de Pinheiros",
-     "category": "Pet Shop",
-     "rating": 4.7,
-     "votes": 155,
-     "url": "https://petshoptocadavila.com.br/"
-    }
-   ]
-  },
-  "variants": []
  }
 ]

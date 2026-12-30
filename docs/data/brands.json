@@ -119,6 +119,20 @@
   "growth": 0.81
  },
  {
+  "keyword": "dom restaurante",
+  "category": "5_comida_eventos",
+  "volume": 2400,
+  "cpc": 0.79,
+  "growth": 0.61
+ },
+ {
+  "keyword": "restaurante dom",
+  "category": "5_comida_eventos",
+  "volume": 2400,
+  "cpc": 0.79,
+  "growth": 0.61
+ },
+ {
   "keyword": "urbã cozinha vegana",
   "category": "5_comida_eventos",
   "volume": 1900,
@@ -145,6 +159,13 @@
   "volume": 1600,
   "cpc": 0.6,
   "growth": 1.33
+ },
+ {
+  "keyword": "seen sao paulo",
+  "category": "5_comida_eventos",
+  "volume": 1600,
+  "cpc": 0.74,
+  "growth": 0.8
  },
  {
   "keyword": "carlota restaurante",
@@ -308,6 +329,13 @@
   "growth": 1.74
  },
  {
+  "keyword": "meu quintal espaço para eventos",
+  "category": "5_comida_eventos",
+  "volume": 480,
+  "cpc": 0.73,
+  "growth": 1.1
+ },
+ {
   "keyword": "restaurante seen",
   "category": "5_comida_eventos",
   "volume": 480,
@@ -397,6 +425,20 @@
   "volume": 320,
   "cpc": 0.73,
   "growth": 1.07
+ },
+ {
+  "keyword": "modi restaurante",
+  "category": "5_comida_eventos",
+  "volume": 320,
+  "cpc": 1.66,
+  "growth": 0.58
+ },
+ {
+  "keyword": "espaço madri eventos",
+  "category": "5_comida_eventos",
+  "volume": 320,
+  "cpc": 0.75,
+  "growth": 1.26
  },
  {
   "keyword": "marc blindagens",
@@ -560,6 +602,13 @@
   "growth": 0.94
  },
  {
+  "keyword": "espaço k festas e eventos",
+  "category": "5_comida_eventos",
+  "volume": 210,
+  "cpc": 0.63,
+  "growth": 2.3
+ },
+ {
   "keyword": "cart blindagens",
   "category": "7_auto_servicos",
   "volume": 210,
@@ -684,6 +733,13 @@
   "volume": 140,
   "cpc": 0.76,
   "growth": 2.4
+ },
+ {
+  "keyword": "patos pizza",
+  "category": "5_comida_eventos",
+  "volume": 140,
+  "cpc": 1.1,
+  "growth": 1.31
  },
  {
   "keyword": "arco iris funilaria",
@@ -831,6 +887,13 @@
   "volume": 110,
   "cpc": 1.43,
   "growth": 1.18
+ },
+ {
+  "keyword": "adélia prado buffet",
+  "category": "5_comida_eventos",
+  "volume": 110,
+  "cpc": 0.77,
+  "growth": 2.27
  },
  {
   "keyword": "colchao guldi solteiro",
@@ -985,68 +1048,5 @@
   "volume": 70,
   "cpc": 1.98,
   "growth": 1.12
- },
- {
-  "keyword": "lavanderia rosa branca",
-  "category": "6_bens_reparos",
-  "volume": 70,
-  "cpc": 1.58,
-  "growth": 1.56
- },
- {
-  "keyword": "guldi colchoes",
-  "category": "6_bens_reparos",
-  "volume": 70,
-  "cpc": 1.31,
-  "growth": 1.12
- },
- {
-  "keyword": "ondo moveis",
-  "category": "6_bens_reparos",
-  "volume": 70,
-  "cpc": 1.18,
-  "growth": 2.45
- },
- {
-  "keyword": "aubrick escola bilingue",
-  "category": "3_educacao_criancas",
-  "volume": 50,
-  "cpc": 4.82,
-  "growth": 1.07
- },
- {
-  "keyword": "veterinário av mutinga 24 horas",
-  "category": "4_pets",
-  "volume": 50,
-  "cpc": 1.87,
-  "growth": 0.79
- },
- {
-  "keyword": "pet shop rebelo",
-  "category": "4_pets",
-  "volume": 50,
-  "cpc": 1.29,
-  "growth": 0.82
- },
- {
-  "keyword": "truffi blindagem",
-  "category": "7_auto_servicos",
-  "volume": 50,
-  "cpc": 5.42,
-  "growth": 0.94
- },
- {
-  "keyword": "truffi blindagens",
-  "category": "7_auto_servicos",
-  "volume": 50,
-  "cpc": 5.42,
-  "growth": 0.94
- },
- {
-  "keyword": "blindadora bss",
-  "category": "7_auto_servicos",
-  "volume": 50,
-  "cpc": 5.19,
-  "growth": 1.21
  }
 ]

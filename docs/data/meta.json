@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-29T17:23Z",
+ "updated": "2026-12-30T20:18Z",
  "mock": false,
- "category_today": "4_pets",
+ "category_today": "5_comida_eventos",
  "status": "ok",
  "keywords_tracked": 3688,
- "supply_checked": 2022,
- "spend_month": 4.85,
+ "supply_checked": 2084,
+ "spend_month": 5.04,
  "budget_month": 15,
  "spend_by_month": {
-  "2026-12": 4.85
+  "2026-12": 5.04
  },
  "categories": [
   "1_casa_reforma",
@@ -21,18 +21,6 @@
   "8_b2b_empresas"
  ],
  "recent_runs": [
-  {
-   "date": "2026-12-16",
-   "category": "7_auto_servicos",
-   "status": "ok",
-   "cost": 0.152,
-   "log": [
-    "run 2026-12-16T19:30:11Z",
-    "7_auto_servicos: 9083 suggestions, 400 kept after filters, 4 unadvertised",
-    "supply check failed for 'blindagem nivel 3a': Task error 40102: No Search Results.",
-    "7_auto_servicos: supply checks done: 29"
-   ]
-  },
   {
    "date": "2026-12-17",
    "category": "8_b2b_empresas",
@@ -185,6 +173,20 @@
     "run 2026-12-29T17:22:34Z",
     "4_pets: 8745 suggestions, 264 kept after filters, 3 unadvertised",
     "4_pets: supply checks done: 30"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "category": "5_comida_eventos",
+   "status": "ok",
+   "cost": 0.19,
+   "log": [
+    "run 2026-12-30T20:17:38Z",
+    "5_comida_eventos: 14154 suggestions, 400 kept after filters, 182 unadvertised",
+    "supply check failed for 'buffet para eventos': Task error 40102: No Search Results.",
+    "supply check failed for 'aluguel de mesa e cadeira para festa': Task error 40102: No Search Results.",
+    "supply check failed for 'salão de festa para casamento': Task error 40102: No Search Results.",
+    "5_comida_eventos: supply checks done: 27"
    ]
   }
  ]

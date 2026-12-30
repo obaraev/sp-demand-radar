@@ -5,7 +5,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 60500,
   "cpc": 0.06,
@@ -37,7 +38,7 @@
    60500
   ],
   "growth": 1.14,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-22",
    "results": 20,
@@ -90,7 +91,7 @@
    ]
   },
   "variants": [],
-  "weeks_seen": 2
+  "weeks_seen": 3
  },
  {
   "keyword": "restaurante da fazenda",
@@ -98,7 +99,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 33100,
   "cpc": 0.18,
@@ -130,7 +132,7 @@
    33100
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-22",
    "results": 10,
@@ -188,7 +190,7 @@
    "restaurante a fazenda",
    "restaurante fazenda"
   ],
-  "weeks_seen": 2
+  "weeks_seen": 3
  },
  {
   "keyword": "cardapio outback",
@@ -196,7 +198,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 12100,
   "cpc": 0.08,
@@ -228,7 +231,7 @@
    9900
   ],
   "growth": 0.82,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-22",
    "results": 20,
@@ -285,7 +288,7 @@
    "cardápio outback",
    "outback cardápio"
   ],
-  "weeks_seen": 2
+  "weeks_seen": 3
  },
  {
   "keyword": "restaurantes shopping morumbi",
@@ -293,7 +296,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 12100,
   "cpc": 0.22,
@@ -325,7 +329,7 @@
    12100
   ],
   "growth": 1.7,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-22",
    "results": 20,
@@ -380,7 +384,7 @@
   "variants": [
    "shopping morumbi restaurantes"
   ],
-  "weeks_seen": 2
+  "weeks_seen": 3
  },
  {
   "keyword": "sapateiro",
@@ -580,7 +584,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 6600,
   "cpc": 0.1,
@@ -612,7 +617,7 @@
    6600
   ],
   "growth": 0.87,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-22",
    "results": 20,
@@ -667,7 +672,7 @@
   "variants": [
    "shopping eldorado restaurantes"
   ],
-  "weeks_seen": 2
+  "weeks_seen": 3
  },
  {
   "keyword": "galeteria",
@@ -675,7 +680,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 5400,
   "cpc": 0.15,
@@ -707,7 +713,7 @@
    5400
   ],
   "growth": 0.87,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-22",
    "results": 20,
@@ -760,7 +766,7 @@
    ]
   },
   "variants": [],
-  "weeks_seen": 2
+  "weeks_seen": 3
  },
  {
   "keyword": "bar do alemão",
@@ -768,7 +774,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 5400,
   "cpc": 0.21,
@@ -800,7 +807,7 @@
    6600
   ],
   "growth": 1.07,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-22",
    "results": 20,
@@ -853,7 +860,7 @@
    ]
   },
   "variants": [],
-  "weeks_seen": 2
+  "weeks_seen": 3
  },
  {
   "keyword": "churrascaria marginal tiete",
@@ -861,7 +868,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 5400,
   "cpc": 0.08,
@@ -893,7 +901,7 @@
    5400
   ],
   "growth": 0.87,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-22",
    "results": 15,
@@ -948,7 +956,7 @@
   "variants": [
    "churrascaria na marginal tiete"
   ],
-  "weeks_seen": 2
+  "weeks_seen": 3
  },
  {
   "keyword": "sushi sao mateus",
@@ -956,7 +964,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 5400,
   "cpc": 0.11,
@@ -988,7 +997,7 @@
    4400
   ],
   "growth": 0.88,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-22",
    "results": 16,
@@ -1041,7 +1050,7 @@
    ]
   },
   "variants": [],
-  "weeks_seen": 2
+  "weeks_seen": 3
  },
  {
   "keyword": "concierge",
@@ -1131,6 +1140,574 @@
      "rating": 4.7,
      "votes": 16,
      "url": "http://www.docconcierge.com.br/"
+    }
+   ]
+  },
+  "variants": [],
+  "weeks_seen": 3
+ },
+ {
+  "keyword": "pao padaria artesanal orgânica",
+  "category": "5_comida_eventos",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-22",
+   "2026-12-30"
+  ],
+  "volume": 4400,
+  "cpc": 0.17,
+  "competition_index": 8,
+  "monthly": [
+   1900,
+   1900,
+   4400,
+   5400,
+   5400,
+   6600,
+   5400,
+   5400,
+   5400,
+   4400,
+   5400,
+   6600,
+   4400,
+   5400,
+   5400,
+   5400,
+   4400,
+   5400,
+   3600,
+   4400,
+   4400,
+   3600,
+   2400,
+   2400
+  ],
+  "growth": 0.51,
+  "last_seen": "2026-12-30",
+  "supply": {
+   "checked": "2026-12-30",
+   "results": 20,
+   "strong": 10,
+   "avg_rating": 4.55,
+   "median_votes": 613,
+   "top": [
+    {
+     "title": "PÃO Padaria Artesanal Orgânica",
+     "category": "Padaria",
+     "rating": 4.3,
+     "votes": 668,
+     "url": "https://www.padariaartesanal.com.br/"
+    },
+    {
+     "title": "PÃO - Padaria Artesanal Orgânica (Exclusivo para pacientes do Hospital Sírio Libanês)",
+     "category": "Cafeteria",
+     "rating": 3.7,
+     "votes": 30,
+     "url": "https://padariaartesanal.com.br/"
+    },
+    {
+     "title": "A Fornada Padaria Jardins",
+     "category": "Padaria",
+     "rating": 4.6,
+     "votes": 1544,
+     "url": "http://www.afornadapadaria.com.br/"
+    },
+    {
+     "title": "padaria artesanal orgânica",
+     "category": "Padaria",
+     "rating": 4.8,
+     "votes": 4,
+     "url": null
+    },
+    {
+     "title": "Artô Padaria Artesanal & Orgânica",
+     "category": "Padaria",
+     "rating": 4,
+     "votes": 36,
+     "url": null
+    },
+    {
+     "title": "O Pão Padaria Artesanal",
+     "category": "Padaria",
+     "rating": 4.6,
+     "votes": 97,
+     "url": null
+    }
+   ]
+  },
+  "variants": [],
+  "weeks_seen": 3
+ },
+ {
+  "keyword": "restaurante jacquin",
+  "category": "5_comida_eventos",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-22",
+   "2026-12-30"
+  ],
+  "volume": 3600,
+  "cpc": 0.14,
+  "competition_index": 14,
+  "monthly": [
+   5400,
+   5400,
+   5400,
+   8100,
+   9900,
+   8100,
+   8100,
+   8100,
+   8100,
+   6600,
+   5400,
+   5400,
+   4400,
+   4400,
+   3600,
+   5400,
+   4400,
+   5400,
+   4400,
+   3600,
+   3600,
+   2900,
+   2900,
+   2900
+  ],
+  "growth": 0.5,
+  "last_seen": "2026-12-30",
+  "supply": {
+   "checked": "2026-12-30",
+   "results": 10,
+   "strong": 2,
+   "avg_rating": 4.43,
+   "median_votes": 1903,
+   "top": [
+    {
+     "title": "Restaurante Les Présidents - Chef Erick Jacquin",
+     "category": "Restaurante francês moderno",
+     "rating": 4.3,
+     "votes": 3325,
+     "url": "http://lespresidents.com.br/"
+    },
+    {
+     "title": "Restaurante Lvtetia - Chef Erick Jacquin",
+     "category": "Restaurante italiano",
+     "rating": 4.5,
+     "votes": 1050,
+     "url": "https://lvtetiarestaurante.com.br/"
+    },
+    {
+     "title": "Ça-Va Restaurant Bistrô - Chef Erick Jacquin (Paulista)",
+     "category": "Restaurante francês",
+     "rating": 4.5,
+     "votes": 4242,
+     "url": "https://restaurantecava.com.br/"
+    },
+    {
+     "title": "Ça-Va Bistrô - Chef Erick Jacquin (Itaim Bibi - Kinoplex)",
+     "category": "Restaurante francês",
+     "rating": 4.6,
+     "votes": 1903,
+     "url": "https://restaurantecava.com.br/"
+    },
+    {
+     "title": "Ça-Va Bistrô e Café - Chef Erick Jacquin (Faria Lima)",
+     "category": "Restaurante",
+     "rating": 4,
+     "votes": 1774,
+     "url": "https://restaurantecava.com.br/"
+    },
+    {
+     "title": "Steak Bife - Chef Erick Jacquin (Rebouças)",
+     "category": "Restaurante de carne",
+     "rating": 4.2,
+     "votes": 1903,
+     "url": "https://steakbife.com.br/"
+    }
+   ]
+  },
+  "variants": [
+   "restaurante do jacquin"
+  ],
+  "weeks_seen": 3
+ },
+ {
+  "keyword": "cocobambu cardápio",
+  "category": "5_comida_eventos",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-22",
+   "2026-12-30"
+  ],
+  "volume": 3600,
+  "cpc": 0.03,
+  "competition_index": 14,
+  "monthly": [
+   6600,
+   4400,
+   4400,
+   5400,
+   5400,
+   6600,
+   5400,
+   4400,
+   5400,
+   5400,
+   5400,
+   4400,
+   4400,
+   3600,
+   3600,
+   4400,
+   3600,
+   4400,
+   3600,
+   2900,
+   2900,
+   2900,
+   2900,
+   2900
+  ],
+  "growth": 0.57,
+  "last_seen": "2026-12-30",
+  "supply": {
+   "checked": "2026-12-30",
+   "results": 13,
+   "strong": 12,
+   "avg_rating": 4.75,
+   "median_votes": 12023,
+   "top": [
+    {
+     "title": "Coco Bambu JK",
+     "category": "Restaurante de frutos do mar",
+     "rating": 4.7,
+     "votes": 24881,
+     "url": "https://qr.cocobambu.com/jk?brid=0AYQe0GtlxyN0UzGybaAOA"
+    },
+    {
+     "title": "Coco Bambu Conceito Pátio Paulista",
+     "category": "Restaurante",
+     "rating": 4.8,
+     "votes": 14822,
+     "url": "https://cocobambu.com/unidades/conceito-patio-paulista/"
+    },
+    {
+     "title": "Coco Bambu - Eldorado",
+     "category": "Restaurante",
+     "rating": 4.8,
+     "votes": 12480,
+     "url": "http://www.cocobambu.com/"
+    },
+    {
+     "title": "Coco Bambu Bourbon",
+     "category": "Restaurante",
+     "rating": 4.9,
+     "votes": 5125,
+     "url": "https://cocobambu.com/"
+    },
+    {
+     "title": "Restaurante Coco Bambu Anhembi",
+     "category": "Restaurante de frutos do mar",
+     "rating": 4.8,
+     "votes": 51385,
+     "url": "https://cocobambu.com/unidades/anhembi/"
+    },
+    {
+     "title": "Coco Bambu Plaza Sul",
+     "category": "Restaurante",
+     "rating": 4.8,
+     "votes": 6850,
+     "url": "http://www.cocobambu.com/"
+    }
+   ]
+  },
+  "variants": [
+   "cardapio cocobambu"
+  ],
+  "weeks_seen": 3
+ },
+ {
+  "keyword": "floresta negra bolo",
+  "category": "5_comida_eventos",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-22",
+   "2026-12-30"
+  ],
+  "volume": 2900,
+  "cpc": 0.07,
+  "competition_index": 5,
+  "monthly": [
+   2900,
+   2900,
+   2400,
+   2900,
+   2900,
+   3600,
+   2900,
+   2900,
+   3600,
+   3600,
+   2900,
+   2900,
+   2400,
+   2400,
+   2400,
+   2900,
+   2900,
+   2900,
+   2900,
+   2900,
+   2900,
+   2900,
+   2400,
+   2400
+  ],
+  "growth": 0.82,
+  "last_seen": "2026-12-30",
+  "supply": {
+   "checked": "2026-12-30",
+   "results": 20,
+   "strong": 8,
+   "avg_rating": 4.56,
+   "median_votes": 271,
+   "top": [
+    {
+     "title": "Padaria Galeria dos Pães",
+     "category": "Padaria",
+     "rating": 4.4,
+     "votes": 21745,
+     "url": "http://galeriadospaes.com.br/"
+    },
+    {
+     "title": "Sweet Point",
+     "category": "Loja de bolos",
+     "rating": 4.7,
+     "votes": 188,
+     "url": "http://www.sweetpoint.com.br/"
+    },
+    {
+     "title": "Mil Mil Folhas",
+     "category": "Confeitaria",
+     "rating": 4.5,
+     "votes": 281,
+     "url": "https://instagram.com/mil.milfolhas"
+    },
+    {
+     "title": "Doceria Fantasias Jardins",
+     "category": "Doceria",
+     "rating": 4.6,
+     "votes": 31,
+     "url": "https://www.doceriafantasias.com.br/"
+    },
+    {
+     "title": "Confeitaria Asti",
+     "category": "Confeitaria",
+     "rating": 4.8,
+     "votes": 76,
+     "url": null
+    },
+    {
+     "title": "Nanica Augusta",
+     "category": "Loja de tortas",
+     "rating": 4.6,
+     "votes": 2121,
+     "url": "https://www.instagram.com/nanica.augusta.sp/"
+    }
+   ]
+  },
+  "variants": [],
+  "weeks_seen": 3
+ },
+ {
+  "keyword": "restaurante indiano",
+  "category": "5_comida_eventos",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-22",
+   "2026-12-30"
+  ],
+  "volume": 2400,
+  "cpc": 0.11,
+  "competition_index": 11,
+  "monthly": [
+   2900,
+   2900,
+   2400,
+   3600,
+   2900,
+   2900,
+   2900,
+   2900,
+   2400,
+   1900,
+   2400,
+   2400,
+   1900,
+   2400,
+   2400,
+   2400,
+   2400,
+   2400,
+   1900,
+   2400,
+   2400,
+   2400,
+   1900,
+   1900
+  ],
+  "growth": 0.93,
+  "last_seen": "2026-12-30",
+  "supply": {
+   "checked": "2026-12-30",
+   "results": 20,
+   "strong": 11,
+   "avg_rating": 4.63,
+   "median_votes": 608,
+   "top": [
+    {
+     "title": "Currys & Grill",
+     "category": "Restaurante indiano",
+     "rating": 4.9,
+     "votes": 154,
+     "url": "https://www.instagram.com/punjabi_currys/"
+    },
+    {
+     "title": "Laxmi Culinária Indiana",
+     "category": "Restaurante indiano",
+     "rating": 4.4,
+     "votes": 256,
+     "url": null
+    },
+    {
+     "title": "Reet Namastê",
+     "category": "Restaurante indiano",
+     "rating": 4.5,
+     "votes": 612,
+     "url": "http://www.reetnamaste.com.br/"
+    },
+    {
+     "title": "The taste of India",
+     "category": "Restaurante indiano",
+     "rating": 4.9,
+     "votes": 293,
+     "url": null
+    },
+    {
+     "title": "Tempero Indiano",
+     "category": "Restaurante indiano",
+     "rating": 4.9,
+     "votes": 605,
+     "url": null
+    },
+    {
+     "title": "Atithi - Restaurante Indiano",
+     "category": "Restaurante indiano",
+     "rating": 4.5,
+     "votes": 567,
+     "url": "https://fehsolution.netlify.app/cardapio-atithi-sem-valores/"
+    }
+   ]
+  },
+  "variants": [],
+  "weeks_seen": 3
+ },
+ {
+  "keyword": "restaurante nordestino",
+  "category": "5_comida_eventos",
+  "first_seen": "2026-12-12",
+  "seen": [
+   "2026-12-12",
+   "2026-12-22",
+   "2026-12-30"
+  ],
+  "volume": 2400,
+  "cpc": 0.05,
+  "competition_index": 17,
+  "monthly": [
+   2400,
+   2400,
+   2400,
+   2900,
+   2400,
+   2900,
+   2900,
+   2400,
+   2400,
+   2400,
+   1900,
+   2400,
+   1900,
+   2400,
+   2400,
+   2400,
+   2400,
+   2900,
+   1900,
+   1900,
+   2400,
+   1900,
+   2400,
+   1900
+  ],
+  "growth": 0.93,
+  "last_seen": "2026-12-30",
+  "supply": {
+   "checked": "2026-12-30",
+   "results": 20,
+   "strong": 9,
+   "avg_rating": 4.55,
+   "median_votes": 941,
+   "top": [
+    {
+     "title": "Baião Cozinha Nordestina",
+     "category": "Restaurante",
+     "rating": 4.5,
+     "votes": 1505,
+     "url": "https://www.baiaocozinhanordestina.com.br/"
+    },
+    {
+     "title": "Rancho Nordestino",
+     "category": "Restaurante brasileiro",
+     "rating": 4.5,
+     "votes": 2863,
+     "url": "http://www.facebook.com/RanchoNordestinoOficial"
+    },
+    {
+     "title": "Baião Cozinha Nordestina",
+     "category": "Restaurante brasileiro",
+     "rating": 4.5,
+     "votes": 2530,
+     "url": "http://www.baiaocozinhanordestina.com.br/"
+    },
+    {
+     "title": "Paladar Nordestino",
+     "category": "Restaurante",
+     "rating": 4.6,
+     "votes": 63,
+     "url": "https://paladarnordestino.com.br/"
+    },
+    {
+     "title": "Baião Cozinha Nordestina - CTN",
+     "category": "Restaurante brasileiro",
+     "rating": 4.8,
+     "votes": 844,
+     "url": "http://www.baiaocozinhanordestina.com.br/"
+    },
+    {
+     "title": "Restaurante Nordestino - Casa do Norte Bucho Quebrado",
+     "category": "Restaurante brasileiro",
+     "rating": 4.7,
+     "votes": 635,
+     "url": "https://www.instagram.com/buchoquebrado_cn/profilecard/?igsh=MTlibzZnN2w0cmszdA=="
     }
    ]
   },

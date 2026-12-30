@@ -878,7 +878,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 60500,
   "cpc": 0.06,
@@ -910,7 +911,7 @@
    60500
   ],
   "growth": 1.14,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-22",
    "results": 20,
@@ -969,7 +970,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 33100,
   "cpc": 0.18,
@@ -1001,7 +1003,7 @@
    33100
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-22",
    "results": 10,
@@ -1060,7 +1062,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 18100,
   "cpc": 0.21,
@@ -1092,7 +1095,7 @@
    14800
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-22",
    "results": 1,
@@ -1116,7 +1119,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 18100,
   "cpc": 0.11,
@@ -1148,7 +1152,7 @@
    22200
   ],
   "growth": 1.41,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-22",
    "results": 6,
@@ -1207,7 +1211,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 14800,
   "cpc": 0.19,
@@ -1239,7 +1244,7 @@
    14800
   ],
   "growth": 0.87,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-22",
    "results": 1,
@@ -1263,7 +1268,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 14800,
   "cpc": 0.23,
@@ -1295,7 +1301,7 @@
    14800
   ],
   "growth": 0.94,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-22",
    "results": 2,
@@ -1326,7 +1332,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 12100,
   "cpc": 0.08,
@@ -1358,7 +1365,7 @@
    9900
   ],
   "growth": 0.82,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-22",
    "results": 20,
@@ -1417,7 +1424,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 12100,
   "cpc": 0.08,
@@ -1449,7 +1457,7 @@
    9900
   ],
   "growth": 0.82,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-22",
    "results": 20,
@@ -1508,7 +1516,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 12100,
   "cpc": 0.22,
@@ -1540,7 +1549,7 @@
    12100
   ],
   "growth": 1.7,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-22",
    "results": 20,
@@ -1599,7 +1608,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 12100,
   "cpc": 0.22,
@@ -1631,7 +1641,7 @@
    12100
   ],
   "growth": 1.7,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-22",
    "results": 20,
@@ -1690,7 +1700,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 9900,
   "cpc": 0.05,
@@ -1722,7 +1733,7 @@
    8100
   ],
   "growth": 0.88,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-22",
    "results": 20,
@@ -1781,7 +1792,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 9900,
   "cpc": 0.05,
@@ -1813,7 +1825,7 @@
    8100
   ],
   "growth": 0.88,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-22",
    "results": 20,
@@ -1872,7 +1884,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 9900,
   "cpc": 0.23,
@@ -1904,7 +1917,7 @@
    9900
   ],
   "growth": 0.77,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-22",
    "results": 2,
@@ -1935,7 +1948,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 9900,
   "cpc": 0.23,
@@ -1967,7 +1981,7 @@
    9900
   ],
   "growth": 0.77,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-22",
    "results": 2,
@@ -1998,7 +2012,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 9900,
   "cpc": 0.23,
@@ -2030,7 +2045,7 @@
    9900
   ],
   "growth": 0.77,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-22",
    "results": 1,
@@ -2054,7 +2069,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 8100,
   "cpc": 0.08,
@@ -2086,7 +2102,7 @@
    22200
   ],
   "growth": 3.55,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-22",
    "results": 5,
@@ -2138,7 +2154,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 6600,
   "cpc": 0.17,
@@ -2170,7 +2187,7 @@
    6600
   ],
   "growth": 0.93,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-22",
    "results": 10,
@@ -2229,7 +2246,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 6600,
   "cpc": 0.1,
@@ -2261,7 +2279,7 @@
    6600
   ],
   "growth": 0.87,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-22",
    "results": 20,
@@ -2320,7 +2338,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 6600,
   "cpc": 0.1,
@@ -2352,7 +2371,7 @@
    6600
   ],
   "growth": 0.87,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-22",
    "results": 20,
@@ -2411,7 +2430,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 6600,
   "cpc": 0.19,
@@ -2443,7 +2463,7 @@
    5400
   ],
   "growth": 0.76,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-22",
    "results": 3,
@@ -2481,7 +2501,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 6600,
   "cpc": 0.2,
@@ -2513,7 +2534,7 @@
    6600
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-22",
    "results": 1,
@@ -2537,7 +2558,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 5400,
   "cpc": 0.15,
@@ -2569,7 +2591,7 @@
    5400
   ],
   "growth": 0.87,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-22",
    "results": 20,
@@ -2628,7 +2650,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 5400,
   "cpc": 0.21,
@@ -2660,7 +2683,7 @@
    6600
   ],
   "growth": 1.07,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-22",
    "results": 20,
@@ -2719,7 +2742,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 5400,
   "cpc": 0.08,
@@ -2751,7 +2775,7 @@
    5400
   ],
   "growth": 0.87,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-22",
    "results": 15,
@@ -2810,7 +2834,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 5400,
   "cpc": 0.11,
@@ -2842,7 +2867,7 @@
    4400
   ],
   "growth": 0.88,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-22",
    "results": 16,
@@ -2901,7 +2926,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 5400,
   "cpc": 0.08,
@@ -2933,7 +2959,7 @@
    5400
   ],
   "growth": 0.87,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-22",
    "results": 15,
@@ -2992,7 +3018,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 5400,
   "cpc": 0.16,
@@ -3024,7 +3051,7 @@
    5400
   ],
   "growth": 0.93,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-22",
    "results": 4,
@@ -3069,7 +3096,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 5400,
   "cpc": 0.12,
@@ -3101,7 +3129,7 @@
    5400
   ],
   "growth": 0.94,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-22",
    "results": 1,
@@ -3125,7 +3153,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 5400,
   "cpc": 0,
@@ -3157,7 +3186,30 @@
    170
   ],
   "growth": 0.22,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30",
+  "supply": {
+   "checked": "2026-12-30",
+   "results": 2,
+   "strong": 1,
+   "avg_rating": 4.65,
+   "median_votes": 462,
+   "top": [
+    {
+     "title": "Feito à Mão Moema | Padaria Artesanal",
+     "category": "Padaria",
+     "rating": 4.6,
+     "votes": 850,
+     "url": "https://padariafeitoamao.com.br/"
+    },
+    {
+     "title": "Feito à Mão Itaim | Padaria Artesanal",
+     "category": "Padaria",
+     "rating": 4.7,
+     "votes": 75,
+     "url": "https://padariafeitoamao.com.br/"
+    }
+   ]
+  }
  },
  "o pao padaria artesanal": {
   "keyword": "o pao padaria artesanal",
@@ -3165,7 +3217,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 5400,
   "cpc": 0.11,
@@ -3197,7 +3250,58 @@
    5400
   ],
   "growth": 1.07,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30",
+  "supply": {
+   "checked": "2026-12-30",
+   "results": 7,
+   "strong": 3,
+   "avg_rating": 4.43,
+   "median_votes": 670,
+   "top": [
+    {
+     "title": "O Pão - Padaria Artesanal",
+     "category": "Padaria",
+     "rating": 4.5,
+     "votes": 1012,
+     "url": "https://www.padariaartesanalonline.com.br/"
+    },
+    {
+     "title": "O Pão Padaria Artesanal",
+     "category": "Padaria",
+     "rating": 4.6,
+     "votes": 97,
+     "url": null
+    },
+    {
+     "title": "PÃO Padaria Artesanal Orgânica",
+     "category": "Padaria",
+     "rating": 4.3,
+     "votes": 668,
+     "url": "https://www.padariaartesanal.com.br/"
+    },
+    {
+     "title": "A Fornada Padaria Jardins",
+     "category": "Padaria",
+     "rating": 4.6,
+     "votes": 1544,
+     "url": "http://www.afornadapadaria.com.br/"
+    },
+    {
+     "title": "De Lá Do Pão Padaria Artesanal",
+     "category": "Padaria",
+     "rating": 4.7,
+     "votes": 670,
+     "url": "https://www.instagram.com/deladopao/"
+    },
+    {
+     "title": "Tu És Pão - Padaria Artesanal",
+     "category": "Padaria",
+     "rating": 4.6,
+     "votes": 2294,
+     "url": "https://tuespao.com/"
+    }
+   ]
+  }
  },
  "hanami confeitaria": {
   "keyword": "hanami confeitaria",
@@ -3205,7 +3309,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 4400,
   "cpc": 0.22,
@@ -3237,7 +3342,23 @@
    3600
   ],
   "growth": 0.47,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30",
+  "supply": {
+   "checked": "2026-12-30",
+   "results": 1,
+   "strong": 0,
+   "avg_rating": 4.4,
+   "median_votes": 916,
+   "top": [
+    {
+     "title": "Hanami Confeitaria",
+     "category": "Confeitaria",
+     "rating": 4.4,
+     "votes": 916,
+     "url": "http://www.hanamiconfeitaria.com.br/"
+    }
+   ]
+  }
  },
  "mediterrain padaria artesanal": {
   "keyword": "mediterrain padaria artesanal",
@@ -3245,7 +3366,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 4400,
   "cpc": 0.15,
@@ -3277,7 +3399,23 @@
    4400
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30",
+  "supply": {
+   "checked": "2026-12-30",
+   "results": 1,
+   "strong": 1,
+   "avg_rating": 4.7,
+   "median_votes": 1272,
+   "top": [
+    {
+     "title": "Mediterrain Padaria Artesanal",
+     "category": "Padaria",
+     "rating": 4.7,
+     "votes": 1272,
+     "url": "https://www.instagram.com/mediterrainpadaria?igsh=MTNmc2Ztbms2ZDFscQ=="
+    }
+   ]
+  }
  },
  "pao padaria artesanal orgânica": {
   "keyword": "pao padaria artesanal orgânica",
@@ -3285,7 +3423,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 4400,
   "cpc": 0.17,
@@ -3317,7 +3456,58 @@
    2400
   ],
   "growth": 0.51,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30",
+  "supply": {
+   "checked": "2026-12-30",
+   "results": 20,
+   "strong": 10,
+   "avg_rating": 4.55,
+   "median_votes": 613,
+   "top": [
+    {
+     "title": "PÃO Padaria Artesanal Orgânica",
+     "category": "Padaria",
+     "rating": 4.3,
+     "votes": 668,
+     "url": "https://www.padariaartesanal.com.br/"
+    },
+    {
+     "title": "PÃO - Padaria Artesanal Orgânica (Exclusivo para pacientes do Hospital Sírio Libanês)",
+     "category": "Cafeteria",
+     "rating": 3.7,
+     "votes": 30,
+     "url": "https://padariaartesanal.com.br/"
+    },
+    {
+     "title": "A Fornada Padaria Jardins",
+     "category": "Padaria",
+     "rating": 4.6,
+     "votes": 1544,
+     "url": "http://www.afornadapadaria.com.br/"
+    },
+    {
+     "title": "padaria artesanal orgânica",
+     "category": "Padaria",
+     "rating": 4.8,
+     "votes": 4,
+     "url": null
+    },
+    {
+     "title": "Artô Padaria Artesanal & Orgânica",
+     "category": "Padaria",
+     "rating": 4,
+     "votes": 36,
+     "url": null
+    },
+    {
+     "title": "O Pão Padaria Artesanal",
+     "category": "Padaria",
+     "rating": 4.6,
+     "votes": 97,
+     "url": null
+    }
+   ]
+  }
  },
  "sainte marie gastronomia": {
   "keyword": "sainte marie gastronomia",
@@ -3325,7 +3515,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 4400,
   "cpc": 0.18,
@@ -3357,7 +3548,23 @@
    3600
   ],
   "growth": 0.79,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30",
+  "supply": {
+   "checked": "2026-12-30",
+   "results": 1,
+   "strong": 1,
+   "avg_rating": 4.8,
+   "median_votes": 1357,
+   "top": [
+    {
+     "title": "Nour - Restaurante Árabe",
+     "category": "Restaurante libanês",
+     "rating": 4.8,
+     "votes": 1357,
+     "url": "https://instagram.com/nourbrasil"
+    }
+   ]
+  }
  },
  "restaurante jacquin": {
   "keyword": "restaurante jacquin",
@@ -3365,7 +3572,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 3600,
   "cpc": 0.14,
@@ -3397,7 +3605,58 @@
    2900
   ],
   "growth": 0.5,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30",
+  "supply": {
+   "checked": "2026-12-30",
+   "results": 10,
+   "strong": 2,
+   "avg_rating": 4.43,
+   "median_votes": 1903,
+   "top": [
+    {
+     "title": "Restaurante Les Présidents - Chef Erick Jacquin",
+     "category": "Restaurante francês moderno",
+     "rating": 4.3,
+     "votes": 3325,
+     "url": "http://lespresidents.com.br/"
+    },
+    {
+     "title": "Restaurante Lvtetia - Chef Erick Jacquin",
+     "category": "Restaurante italiano",
+     "rating": 4.5,
+     "votes": 1050,
+     "url": "https://lvtetiarestaurante.com.br/"
+    },
+    {
+     "title": "Ça-Va Restaurant Bistrô - Chef Erick Jacquin (Paulista)",
+     "category": "Restaurante francês",
+     "rating": 4.5,
+     "votes": 4242,
+     "url": "https://restaurantecava.com.br/"
+    },
+    {
+     "title": "Ça-Va Bistrô - Chef Erick Jacquin (Itaim Bibi - Kinoplex)",
+     "category": "Restaurante francês",
+     "rating": 4.6,
+     "votes": 1903,
+     "url": "https://restaurantecava.com.br/"
+    },
+    {
+     "title": "Ça-Va Bistrô e Café - Chef Erick Jacquin (Faria Lima)",
+     "category": "Restaurante",
+     "rating": 4,
+     "votes": 1774,
+     "url": "https://restaurantecava.com.br/"
+    },
+    {
+     "title": "Steak Bife - Chef Erick Jacquin (Rebouças)",
+     "category": "Restaurante de carne",
+     "rating": 4.2,
+     "votes": 1903,
+     "url": "https://steakbife.com.br/"
+    }
+   ]
+  }
  },
  "bodogami": {
   "keyword": "bodogami",
@@ -3405,7 +3664,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 3600,
   "cpc": 0.02,
@@ -3437,7 +3697,23 @@
    2900
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30",
+  "supply": {
+   "checked": "2026-12-30",
+   "results": 1,
+   "strong": 1,
+   "avg_rating": 4.6,
+   "median_votes": 3908,
+   "top": [
+    {
+     "title": "Bodogami Restaurante e Cafeteria",
+     "category": "Restaurante",
+     "rating": 4.6,
+     "votes": 3908,
+     "url": "https://www.bodogami.com.br/"
+    }
+   ]
+  }
  },
  "cais restaurante": {
   "keyword": "cais restaurante",
@@ -3445,7 +3721,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 3600,
   "cpc": 0.22,
@@ -3477,7 +3754,23 @@
    2900
   ],
   "growth": 0.71,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30",
+  "supply": {
+   "checked": "2026-12-30",
+   "results": 1,
+   "strong": 0,
+   "avg_rating": 4.4,
+   "median_votes": 639,
+   "top": [
+    {
+     "title": "Cais Restaurante",
+     "category": "Restaurante",
+     "rating": 4.4,
+     "votes": 639,
+     "url": "http://instagram.com/restaurantecais"
+    }
+   ]
+  }
  },
  "cocobambu cardápio": {
   "keyword": "cocobambu cardápio",
@@ -3485,7 +3778,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 3600,
   "cpc": 0.03,
@@ -3517,7 +3811,58 @@
    2900
   ],
   "growth": 0.57,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30",
+  "supply": {
+   "checked": "2026-12-30",
+   "results": 13,
+   "strong": 12,
+   "avg_rating": 4.75,
+   "median_votes": 12023,
+   "top": [
+    {
+     "title": "Coco Bambu JK",
+     "category": "Restaurante de frutos do mar",
+     "rating": 4.7,
+     "votes": 24881,
+     "url": "https://qr.cocobambu.com/jk?brid=0AYQe0GtlxyN0UzGybaAOA"
+    },
+    {
+     "title": "Coco Bambu Conceito Pátio Paulista",
+     "category": "Restaurante",
+     "rating": 4.8,
+     "votes": 14822,
+     "url": "https://cocobambu.com/unidades/conceito-patio-paulista/"
+    },
+    {
+     "title": "Coco Bambu - Eldorado",
+     "category": "Restaurante",
+     "rating": 4.8,
+     "votes": 12480,
+     "url": "http://www.cocobambu.com/"
+    },
+    {
+     "title": "Coco Bambu Bourbon",
+     "category": "Restaurante",
+     "rating": 4.9,
+     "votes": 5125,
+     "url": "https://cocobambu.com/"
+    },
+    {
+     "title": "Restaurante Coco Bambu Anhembi",
+     "category": "Restaurante de frutos do mar",
+     "rating": 4.8,
+     "votes": 51385,
+     "url": "https://cocobambu.com/unidades/anhembi/"
+    },
+    {
+     "title": "Coco Bambu Plaza Sul",
+     "category": "Restaurante",
+     "rating": 4.8,
+     "votes": 6850,
+     "url": "http://www.cocobambu.com/"
+    }
+   ]
+  }
  },
  "restaurante cais": {
   "keyword": "restaurante cais",
@@ -3525,7 +3870,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 3600,
   "cpc": 0.22,
@@ -3557,7 +3903,23 @@
    2900
   ],
   "growth": 0.71,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30",
+  "supply": {
+   "checked": "2026-12-30",
+   "results": 1,
+   "strong": 0,
+   "avg_rating": 4.4,
+   "median_votes": 639,
+   "top": [
+    {
+     "title": "Cais Restaurante",
+     "category": "Restaurante",
+     "rating": 4.4,
+     "votes": 639,
+     "url": "http://instagram.com/restaurantecais"
+    }
+   ]
+  }
  },
  "santiago padaria artesanal": {
   "keyword": "santiago padaria artesanal",
@@ -3565,7 +3927,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 3600,
   "cpc": 0.22,
@@ -3597,7 +3960,23 @@
    3600
   ],
   "growth": 1.45,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30",
+  "supply": {
+   "checked": "2026-12-30",
+   "results": 1,
+   "strong": 1,
+   "avg_rating": 4.6,
+   "median_votes": 2739,
+   "top": [
+    {
+     "title": "Santiago Padaria Artesanal",
+     "category": "Padaria",
+     "rating": 4.6,
+     "votes": 2739,
+     "url": "http://www.santiagopadariaartesanal.com.br/"
+    }
+   ]
+  }
  },
  "cardapio cocobambu": {
   "keyword": "cardapio cocobambu",
@@ -3605,7 +3984,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 2900,
   "cpc": 0.03,
@@ -3637,7 +4017,58 @@
    2900
   ],
   "growth": 0.75,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30",
+  "supply": {
+   "checked": "2026-12-30",
+   "results": 13,
+   "strong": 12,
+   "avg_rating": 4.75,
+   "median_votes": 12023,
+   "top": [
+    {
+     "title": "Coco Bambu JK",
+     "category": "Restaurante de frutos do mar",
+     "rating": 4.7,
+     "votes": 24881,
+     "url": "https://qr.cocobambu.com/jk?brid=0AYQe0GtlxyN0UzGybaAOA"
+    },
+    {
+     "title": "Coco Bambu Conceito Pátio Paulista",
+     "category": "Restaurante",
+     "rating": 4.8,
+     "votes": 14822,
+     "url": "https://cocobambu.com/unidades/conceito-patio-paulista/"
+    },
+    {
+     "title": "Coco Bambu - Eldorado",
+     "category": "Restaurante",
+     "rating": 4.8,
+     "votes": 12480,
+     "url": "http://www.cocobambu.com/"
+    },
+    {
+     "title": "Coco Bambu Bourbon",
+     "category": "Restaurante",
+     "rating": 4.9,
+     "votes": 5125,
+     "url": "https://cocobambu.com/"
+    },
+    {
+     "title": "Restaurante Coco Bambu Anhembi",
+     "category": "Restaurante de frutos do mar",
+     "rating": 4.8,
+     "votes": 51385,
+     "url": "https://cocobambu.com/unidades/anhembi/"
+    },
+    {
+     "title": "Coco Bambu Plaza Sul",
+     "category": "Restaurante",
+     "rating": 4.8,
+     "votes": 6850,
+     "url": "http://www.cocobambu.com/"
+    }
+   ]
+  }
  },
  "futuro refeitorio": {
   "keyword": "futuro refeitorio",
@@ -3645,7 +4076,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 2900,
   "cpc": 0,
@@ -3677,7 +4109,23 @@
    2900
   ],
   "growth": 1.06,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30",
+  "supply": {
+   "checked": "2026-12-30",
+   "results": 1,
+   "strong": 0,
+   "avg_rating": 4.3,
+   "median_votes": 3777,
+   "top": [
+    {
+     "title": "Futuro Refeitório",
+     "category": "Restaurante de café da manhã",
+     "rating": 4.3,
+     "votes": 3777,
+     "url": "https://www.futurorefeitorio.com.br/"
+    }
+   ]
+  }
  },
  "floresta negra bolo": {
   "keyword": "floresta negra bolo",
@@ -3685,7 +4133,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 2900,
   "cpc": 0.07,
@@ -3717,7 +4166,58 @@
    2400
   ],
   "growth": 0.82,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30",
+  "supply": {
+   "checked": "2026-12-30",
+   "results": 20,
+   "strong": 8,
+   "avg_rating": 4.56,
+   "median_votes": 271,
+   "top": [
+    {
+     "title": "Padaria Galeria dos Pães",
+     "category": "Padaria",
+     "rating": 4.4,
+     "votes": 21745,
+     "url": "http://galeriadospaes.com.br/"
+    },
+    {
+     "title": "Sweet Point",
+     "category": "Loja de bolos",
+     "rating": 4.7,
+     "votes": 188,
+     "url": "http://www.sweetpoint.com.br/"
+    },
+    {
+     "title": "Mil Mil Folhas",
+     "category": "Confeitaria",
+     "rating": 4.5,
+     "votes": 281,
+     "url": "https://instagram.com/mil.milfolhas"
+    },
+    {
+     "title": "Doceria Fantasias Jardins",
+     "category": "Doceria",
+     "rating": 4.6,
+     "votes": 31,
+     "url": "https://www.doceriafantasias.com.br/"
+    },
+    {
+     "title": "Confeitaria Asti",
+     "category": "Confeitaria",
+     "rating": 4.8,
+     "votes": 76,
+     "url": null
+    },
+    {
+     "title": "Nanica Augusta",
+     "category": "Loja de tortas",
+     "rating": 4.6,
+     "votes": 2121,
+     "url": "https://www.instagram.com/nanica.augusta.sp/"
+    }
+   ]
+  }
  },
  "hira ramen": {
   "keyword": "hira ramen",
@@ -3725,7 +4225,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 2900,
   "cpc": 0,
@@ -3757,7 +4258,23 @@
    1600
   ],
   "growth": 0.74,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30",
+  "supply": {
+   "checked": "2026-12-30",
+   "results": 1,
+   "strong": 0,
+   "avg_rating": 4.5,
+   "median_votes": 3982,
+   "top": [
+    {
+     "title": "Hirá Ramen Izakaya",
+     "category": "Restaurantes Izakayas Modernos",
+     "rating": 4.5,
+     "votes": 3982,
+     "url": "https://www.hiraramenizakaya.com.br/"
+    }
+   ]
+  }
  },
  "imakay": {
   "keyword": "imakay",
@@ -3765,7 +4282,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 2900,
   "cpc": 0.23,
@@ -3797,7 +4315,30 @@
    1600
   ],
   "growth": 0.74,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30",
+  "supply": {
+   "checked": "2026-12-30",
+   "results": 2,
+   "strong": 1,
+   "avg_rating": 4.2,
+   "median_votes": 299,
+   "top": [
+    {
+     "title": "Imakay Itaim",
+     "category": "Restaurante japonês",
+     "rating": 4.6,
+     "votes": 583,
+     "url": "https://reservas.imakay.com.br/landing/sao-paulo?utm_source=google&utm_medium=organic&utm_campaign=perfil_empresa"
+    },
+    {
+     "title": "Imakay Villa Lobos",
+     "category": "Restaurante japonês",
+     "rating": 3.8,
+     "votes": 16,
+     "url": "https://mesa.imakay.com.br/villa-lobos"
+    }
+   ]
+  }
  },
  "restaurante serra da cantareira": {
   "keyword": "restaurante serra da cantareira",
@@ -3805,7 +4346,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 2900,
   "cpc": 0.05,
@@ -3837,7 +4379,23 @@
    2400
   ],
   "growth": 0.62,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30",
+  "supply": {
+   "checked": "2026-12-30",
+   "results": 1,
+   "strong": 0,
+   "avg_rating": 3.3,
+   "median_votes": 4,
+   "top": [
+    {
+     "title": "Dib Restaurante",
+     "category": "Restaurante",
+     "rating": 3.3,
+     "votes": 4,
+     "url": null
+    }
+   ]
+  }
  },
  "zestzing padaria artesanal": {
   "keyword": "zestzing padaria artesanal",
@@ -3845,7 +4403,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 2900,
   "cpc": 0.13,
@@ -3877,7 +4436,23 @@
    2900
   ],
   "growth": 0.93,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30",
+  "supply": {
+   "checked": "2026-12-30",
+   "results": 1,
+   "strong": 1,
+   "avg_rating": 4.7,
+   "median_votes": 319,
+   "top": [
+    {
+     "title": "Zestzing Padaria Artesanal",
+     "category": "Padaria",
+     "rating": 4.7,
+     "votes": 319,
+     "url": "https://www.zestzing.com.br/"
+    }
+   ]
+  }
  },
  "restaurante indiano": {
   "keyword": "restaurante indiano",
@@ -3885,7 +4460,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 2400,
   "cpc": 0.11,
@@ -3917,7 +4493,58 @@
    1900
   ],
   "growth": 0.93,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30",
+  "supply": {
+   "checked": "2026-12-30",
+   "results": 20,
+   "strong": 11,
+   "avg_rating": 4.63,
+   "median_votes": 608,
+   "top": [
+    {
+     "title": "Currys & Grill",
+     "category": "Restaurante indiano",
+     "rating": 4.9,
+     "votes": 154,
+     "url": "https://www.instagram.com/punjabi_currys/"
+    },
+    {
+     "title": "Laxmi Culinária Indiana",
+     "category": "Restaurante indiano",
+     "rating": 4.4,
+     "votes": 256,
+     "url": null
+    },
+    {
+     "title": "Reet Namastê",
+     "category": "Restaurante indiano",
+     "rating": 4.5,
+     "votes": 612,
+     "url": "http://www.reetnamaste.com.br/"
+    },
+    {
+     "title": "The taste of India",
+     "category": "Restaurante indiano",
+     "rating": 4.9,
+     "votes": 293,
+     "url": null
+    },
+    {
+     "title": "Tempero Indiano",
+     "category": "Restaurante indiano",
+     "rating": 4.9,
+     "votes": 605,
+     "url": null
+    },
+    {
+     "title": "Atithi - Restaurante Indiano",
+     "category": "Restaurante indiano",
+     "rating": 4.5,
+     "votes": 567,
+     "url": "https://fehsolution.netlify.app/cardapio-atithi-sem-valores/"
+    }
+   ]
+  }
  },
  "paris 6 cardapio": {
   "keyword": "paris 6 cardapio",
@@ -3925,7 +4552,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 2400,
   "cpc": 0.04,
@@ -3957,7 +4585,30 @@
    1600
   ],
   "growth": 0.66,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30",
+  "supply": {
+   "checked": "2026-12-30",
+   "results": 2,
+   "strong": 1,
+   "avg_rating": 4.5,
+   "median_votes": 5141,
+   "top": [
+    {
+     "title": "PARIS 6 - Matriz Classique",
+     "category": "Restaurante",
+     "rating": 4.4,
+     "votes": 9733,
+     "url": "https://www.paris6.com.br/"
+    },
+    {
+     "title": "PARIS 6 - Vaudeville",
+     "category": "Restaurante francês moderno",
+     "rating": 4.6,
+     "votes": 550,
+     "url": null
+    }
+   ]
+  }
  },
  "cardapio paris 6": {
   "keyword": "cardapio paris 6",
@@ -3965,7 +4616,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 2400,
   "cpc": 0.04,
@@ -3997,7 +4649,30 @@
    1600
   ],
   "growth": 0.66,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30",
+  "supply": {
+   "checked": "2026-12-30",
+   "results": 2,
+   "strong": 1,
+   "avg_rating": 4.5,
+   "median_votes": 5141,
+   "top": [
+    {
+     "title": "PARIS 6 - Matriz Classique",
+     "category": "Restaurante",
+     "rating": 4.4,
+     "votes": 9733,
+     "url": "https://www.paris6.com.br/"
+    },
+    {
+     "title": "PARIS 6 - Vaudeville",
+     "category": "Restaurante francês moderno",
+     "rating": 4.6,
+     "votes": 550,
+     "url": null
+    }
+   ]
+  }
  },
  "restaurante nordestino": {
   "keyword": "restaurante nordestino",
@@ -4005,7 +4680,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 2400,
   "cpc": 0.05,
@@ -4037,7 +4713,58 @@
    1900
   ],
   "growth": 0.93,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30",
+  "supply": {
+   "checked": "2026-12-30",
+   "results": 20,
+   "strong": 9,
+   "avg_rating": 4.55,
+   "median_votes": 941,
+   "top": [
+    {
+     "title": "Baião Cozinha Nordestina",
+     "category": "Restaurante",
+     "rating": 4.5,
+     "votes": 1505,
+     "url": "https://www.baiaocozinhanordestina.com.br/"
+    },
+    {
+     "title": "Rancho Nordestino",
+     "category": "Restaurante brasileiro",
+     "rating": 4.5,
+     "votes": 2863,
+     "url": "http://www.facebook.com/RanchoNordestinoOficial"
+    },
+    {
+     "title": "Baião Cozinha Nordestina",
+     "category": "Restaurante brasileiro",
+     "rating": 4.5,
+     "votes": 2530,
+     "url": "http://www.baiaocozinhanordestina.com.br/"
+    },
+    {
+     "title": "Paladar Nordestino",
+     "category": "Restaurante",
+     "rating": 4.6,
+     "votes": 63,
+     "url": "https://paladarnordestino.com.br/"
+    },
+    {
+     "title": "Baião Cozinha Nordestina - CTN",
+     "category": "Restaurante brasileiro",
+     "rating": 4.8,
+     "votes": 844,
+     "url": "http://www.baiaocozinhanordestina.com.br/"
+    },
+    {
+     "title": "Restaurante Nordestino - Casa do Norte Bucho Quebrado",
+     "category": "Restaurante brasileiro",
+     "rating": 4.7,
+     "votes": 635,
+     "url": "https://www.instagram.com/buchoquebrado_cn/profilecard/?igsh=MTlibzZnN2w0cmszdA=="
+    }
+   ]
+  }
  },
  "tasca da esquina": {
   "keyword": "tasca da esquina",
@@ -4045,7 +4772,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 2400,
   "cpc": 0.1,
@@ -4077,7 +4805,7 @@
    1900
   ],
   "growth": 0.66,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "restaurante america": {
   "keyword": "restaurante america",
@@ -4085,7 +4813,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 2400,
   "cpc": 0.03,
@@ -4117,7 +4846,7 @@
    1900
   ],
   "growth": 0.71,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "estancia churrascaria": {
   "keyword": "estancia churrascaria",
@@ -4125,7 +4854,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 2400,
   "cpc": 0.1,
@@ -4157,7 +4887,7 @@
    2900
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "restaurante a fazenda": {
   "keyword": "restaurante a fazenda",
@@ -4165,7 +4895,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 2400,
   "cpc": 0.18,
@@ -4197,7 +4928,7 @@
    2400
   ],
   "growth": 0.82,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-22",
    "results": 10,
@@ -4256,7 +4987,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 2400,
   "cpc": 0.15,
@@ -4288,7 +5020,7 @@
    1900
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "churrascaria estancia": {
   "keyword": "churrascaria estancia",
@@ -4296,7 +5028,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 2400,
   "cpc": 0.12,
@@ -4328,7 +5061,7 @@
    2900
   ],
   "growth": 1.4,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "restaurante cabana": {
   "keyword": "restaurante cabana",
@@ -4336,7 +5069,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 2400,
   "cpc": 0.22,
@@ -4368,7 +5102,7 @@
    1900
   ],
   "growth": 0.76,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "restaurante cantareira": {
   "keyword": "restaurante cantareira",
@@ -4376,7 +5110,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 2400,
   "cpc": 0.09,
@@ -4408,7 +5143,7 @@
    2400
   ],
   "growth": 0.58,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "restaurante varanda": {
   "keyword": "restaurante varanda",
@@ -4416,7 +5151,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 2400,
   "cpc": 0.2,
@@ -4448,7 +5184,7 @@
    2400
   ],
   "growth": 0.88,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "sushi alvim": {
   "keyword": "sushi alvim",
@@ -4456,7 +5192,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 2400,
   "cpc": 0.16,
@@ -4488,7 +5225,7 @@
    2400
   ],
   "growth": 0.94,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "tu és pão padaria artesanal": {
   "keyword": "tu és pão padaria artesanal",
@@ -4496,7 +5233,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 2400,
   "cpc": 0.17,
@@ -4528,7 +5266,7 @@
    2900
   ],
   "growth": 1.38,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "varanda restaurante": {
   "keyword": "varanda restaurante",
@@ -4536,7 +5274,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 2400,
   "cpc": 0.2,
@@ -4568,7 +5307,7 @@
    2400
   ],
   "growth": 0.88,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "rodizio mexicano": {
   "keyword": "rodizio mexicano",
@@ -4576,7 +5315,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1900,
   "cpc": 0.06,
@@ -4608,7 +5348,7 @@
    1900
   ],
   "growth": 0.81,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "restaurante em são roque": {
   "keyword": "restaurante em são roque",
@@ -4616,7 +5356,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1900,
   "cpc": 0.05,
@@ -4648,7 +5389,7 @@
    1300
   ],
   "growth": 0.68,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "restaurante do jacquin": {
   "keyword": "restaurante do jacquin",
@@ -4656,7 +5397,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1900,
   "cpc": 0.19,
@@ -4688,7 +5430,58 @@
    1600
   ],
   "growth": 0.62,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30",
+  "supply": {
+   "checked": "2026-12-30",
+   "results": 10,
+   "strong": 2,
+   "avg_rating": 4.43,
+   "median_votes": 1903,
+   "top": [
+    {
+     "title": "Restaurante Les Présidents - Chef Erick Jacquin",
+     "category": "Restaurante francês moderno",
+     "rating": 4.3,
+     "votes": 3325,
+     "url": "http://lespresidents.com.br/"
+    },
+    {
+     "title": "Restaurante Lvtetia - Chef Erick Jacquin",
+     "category": "Restaurante italiano",
+     "rating": 4.5,
+     "votes": 1050,
+     "url": "https://lvtetiarestaurante.com.br/"
+    },
+    {
+     "title": "Ça-Va Restaurant Bistrô - Chef Erick Jacquin (Paulista)",
+     "category": "Restaurante francês",
+     "rating": 4.5,
+     "votes": 4242,
+     "url": "https://restaurantecava.com.br/"
+    },
+    {
+     "title": "Ça-Va Bistrô - Chef Erick Jacquin (Itaim Bibi - Kinoplex)",
+     "category": "Restaurante francês",
+     "rating": 4.6,
+     "votes": 1903,
+     "url": "https://restaurantecava.com.br/"
+    },
+    {
+     "title": "Ça-Va Bistrô e Café - Chef Erick Jacquin (Faria Lima)",
+     "category": "Restaurante",
+     "rating": 4,
+     "votes": 1774,
+     "url": "https://restaurantecava.com.br/"
+    },
+    {
+     "title": "Steak Bife - Chef Erick Jacquin (Rebouças)",
+     "category": "Restaurante de carne",
+     "rating": 4.2,
+     "votes": 1903,
+     "url": "https://steakbife.com.br/"
+    }
+   ]
+  }
  },
  "restaurante sao roque": {
   "keyword": "restaurante sao roque",
@@ -4696,7 +5489,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1900,
   "cpc": 0.05,
@@ -4728,7 +5522,7 @@
    1300
   ],
   "growth": 0.68,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "fogaça restaurante": {
   "keyword": "fogaça restaurante",
@@ -4736,7 +5530,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1900,
   "cpc": 0.2,
@@ -4768,7 +5563,7 @@
    1900
   ],
   "growth": 0.2,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "fuji restaurante": {
   "keyword": "fuji restaurante",
@@ -4776,7 +5571,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1900,
   "cpc": 0.08,
@@ -4808,7 +5604,7 @@
    1900
   ],
   "growth": 1.06,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "mirante restaurante": {
   "keyword": "mirante restaurante",
@@ -4816,7 +5612,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1900,
   "cpc": 0.12,
@@ -4848,7 +5645,7 @@
    2400
   ],
   "growth": 0.9,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "restaurante do fogaça": {
   "keyword": "restaurante do fogaça",
@@ -4856,7 +5653,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1900,
   "cpc": 0.2,
@@ -4888,7 +5686,7 @@
    1900
   ],
   "growth": 0.2,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "restaurante fogaça": {
   "keyword": "restaurante fogaça",
@@ -4896,7 +5694,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1900,
   "cpc": 0.2,
@@ -4928,7 +5727,7 @@
    1900
   ],
   "growth": 0.2,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "restaurante mirante": {
   "keyword": "restaurante mirante",
@@ -4936,7 +5735,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1900,
   "cpc": 0.12,
@@ -4968,7 +5768,7 @@
    2400
   ],
   "growth": 0.9,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "restaurantes iguatemi": {
   "keyword": "restaurantes iguatemi",
@@ -4976,7 +5776,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1900,
   "cpc": 0.23,
@@ -5008,7 +5809,7 @@
    1900
   ],
   "growth": 0.62,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "outback cardápio preços": {
   "keyword": "outback cardápio preços",
@@ -5016,7 +5817,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1600,
   "cpc": 0.14,
@@ -5048,7 +5850,7 @@
    1300
   ],
   "growth": 0.75,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "churrascada do mar": {
   "keyword": "churrascada do mar",
@@ -5056,7 +5858,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1600,
   "cpc": 0.17,
@@ -5088,7 +5891,7 @@
    1000
   ],
   "growth": 0.34,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "entrecote de paris": {
   "keyword": "entrecote de paris",
@@ -5096,7 +5899,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1600,
   "cpc": 0.03,
@@ -5128,7 +5932,7 @@
    1600
   ],
   "growth": 1.06,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "salvatore restaurante": {
   "keyword": "salvatore restaurante",
@@ -5136,7 +5940,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1600,
   "cpc": 0,
@@ -5168,7 +5973,7 @@
    1300
   ],
   "growth": 0.66,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "fazenda restaurante": {
   "keyword": "fazenda restaurante",
@@ -5176,7 +5981,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1600,
   "cpc": 0.13,
@@ -5208,7 +6014,7 @@
    1900
   ],
   "growth": 0.97,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-22",
    "results": 10,
@@ -5267,7 +6073,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1600,
   "cpc": 0.14,
@@ -5299,7 +6106,7 @@
    1600
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "a fazenda restaurante": {
   "keyword": "a fazenda restaurante",
@@ -5307,7 +6114,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1600,
   "cpc": 0.1,
@@ -5339,7 +6147,7 @@
    1300
   ],
   "growth": 1.07,
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-30",
   "supply": {
    "checked": "2026-12-22",
    "results": 10,
@@ -5398,7 +6206,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1600,
   "cpc": 0.23,
@@ -5430,7 +6239,7 @@
    1600
   ],
   "growth": 0.76,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "churrascaria marginal": {
   "keyword": "churrascaria marginal",
@@ -5438,7 +6247,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1600,
   "cpc": 0.05,
@@ -5470,7 +6280,7 @@
    1300
   ],
   "growth": 0.87,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "estrela michelin": {
   "keyword": "estrela michelin",
@@ -5478,7 +6288,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1600,
   "cpc": 0.06,
@@ -5510,7 +6321,7 @@
    1300
   ],
   "growth": 0.72,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "estrelas michelin": {
   "keyword": "estrelas michelin",
@@ -5518,7 +6329,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1600,
   "cpc": 0.06,
@@ -5550,7 +6362,7 @@
    1300
   ],
   "growth": 0.72,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "forno restaurante": {
   "keyword": "forno restaurante",
@@ -5558,7 +6370,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1600,
   "cpc": 0.2,
@@ -5590,7 +6403,7 @@
    1900
   ],
   "growth": 0.95,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "miado restaurante": {
   "keyword": "miado restaurante",
@@ -5598,7 +6411,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1600,
   "cpc": 0.18,
@@ -5630,7 +6444,7 @@
    1900
   ],
   "growth": 1.21,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "quintal restaurante": {
   "keyword": "quintal restaurante",
@@ -5638,7 +6452,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1600,
   "cpc": 0.13,
@@ -5670,7 +6485,7 @@
    1000
   ],
   "growth": 0.56,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "recanto mineiro": {
   "keyword": "recanto mineiro",
@@ -5678,7 +6493,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1600,
   "cpc": 0.18,
@@ -5710,7 +6526,7 @@
    1600
   ],
   "growth": 0.89,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "republica grao padaria artesanal": {
   "keyword": "republica grao padaria artesanal",
@@ -5718,7 +6534,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1600,
   "cpc": 0.05,
@@ -5750,7 +6567,7 @@
    1300
   ],
   "growth": 0.81,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "restaurante alecrim": {
   "keyword": "restaurante alecrim",
@@ -5758,7 +6575,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1600,
   "cpc": 0.14,
@@ -5790,7 +6608,7 @@
    1600
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "restaurante moma": {
   "keyword": "restaurante moma",
@@ -5798,7 +6616,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1600,
   "cpc": 0.15,
@@ -5830,7 +6649,7 @@
    1600
   ],
   "growth": 0.75,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "restaurante quintal": {
   "keyword": "restaurante quintal",
@@ -5838,7 +6657,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1600,
   "cpc": 0.13,
@@ -5870,7 +6690,7 @@
    1000
   ],
   "growth": 0.56,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "sushi itaim": {
   "keyword": "sushi itaim",
@@ -5878,7 +6698,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1600,
   "cpc": 0.09,
@@ -5910,7 +6731,7 @@
    1600
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "um rooftop espaço para eventos": {
   "keyword": "um rooftop espaço para eventos",
@@ -5918,7 +6739,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1600,
   "cpc": 0.19,
@@ -5950,7 +6772,7 @@
    1600
   ],
   "growth": 0.62,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "ypeaman": {
   "keyword": "ypeaman",
@@ -5958,7 +6780,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1600,
   "cpc": 0.11,
@@ -5990,7 +6813,7 @@
    1600
   ],
   "growth": 1.23,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "eat asia": {
   "keyword": "eat asia",
@@ -5998,7 +6821,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1300,
   "cpc": 0.16,
@@ -6030,7 +6854,7 @@
    1000
   ],
   "growth": 0.65,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "restaurante tailandes": {
   "keyword": "restaurante tailandes",
@@ -6038,7 +6862,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1300,
   "cpc": 0.08,
@@ -6070,7 +6895,7 @@
    1300
   ],
   "growth": 0.93,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "habib's cardápio": {
   "keyword": "habib's cardápio",
@@ -6078,7 +6903,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1300,
   "cpc": 0.01,
@@ -6110,7 +6936,7 @@
    1000
   ],
   "growth": 0.59,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "cardapio habibs": {
   "keyword": "cardapio habibs",
@@ -6118,7 +6944,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1300,
   "cpc": 0.01,
@@ -6150,7 +6977,7 @@
    1000
   ],
   "growth": 0.59,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "almanara cardapio": {
   "keyword": "almanara cardapio",
@@ -6158,7 +6985,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1300,
   "cpc": 0.22,
@@ -6190,7 +7018,7 @@
    1000
   ],
   "growth": 0.77,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "mineiro restaurante": {
   "keyword": "mineiro restaurante",
@@ -6198,7 +7026,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1300,
   "cpc": 0.17,
@@ -6230,7 +7059,7 @@
    1600
   ],
   "growth": 1.08,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "restaurante garden": {
   "keyword": "restaurante garden",
@@ -6238,7 +7067,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1300,
   "cpc": 0.23,
@@ -6270,7 +7100,7 @@
    1300
   ],
   "growth": 1.09,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "animus restaurante": {
   "keyword": "animus restaurante",
@@ -6278,7 +7108,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1300,
   "cpc": 0,
@@ -6310,7 +7141,7 @@
    390
   ],
   "growth": 0.15,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "costelaria radial": {
   "keyword": "costelaria radial",
@@ -6318,7 +7149,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1300,
   "cpc": 0,
@@ -6350,7 +7182,7 @@
    1000
   ],
   "growth": 0.92,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "eco espaco eventos": {
   "keyword": "eco espaco eventos",
@@ -6358,7 +7190,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1300,
   "cpc": 0.22,
@@ -6390,7 +7223,7 @@
    1600
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "kome moema": {
   "keyword": "kome moema",
@@ -6398,7 +7231,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1300,
   "cpc": 0,
@@ -6430,7 +7264,7 @@
    1000
   ],
   "growth": 1.04,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "mica restaurante": {
   "keyword": "mica restaurante",
@@ -6438,7 +7272,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1300,
   "cpc": 0.13,
@@ -6470,7 +7305,7 @@
    1600
   ],
   "growth": 1.4,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "padoca do bairro": {
   "keyword": "padoca do bairro",
@@ -6478,7 +7313,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1300,
   "cpc": 0,
@@ -6510,7 +7346,7 @@
    1300
   ],
   "growth": 1.3,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "varanda mineira": {
   "keyword": "varanda mineira",
@@ -6518,7 +7354,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1300,
   "cpc": 0,
@@ -6550,7 +7387,7 @@
    1300
   ],
   "growth": 1.08,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "vista restaurante": {
   "keyword": "vista restaurante",
@@ -6558,7 +7395,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1300,
   "cpc": 0.22,
@@ -6590,7 +7428,7 @@
    720
   ],
   "growth": 0.45,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "fila outback": {
   "keyword": "fila outback",
@@ -6598,7 +7436,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1000,
   "cpc": 0.02,
@@ -6630,7 +7469,7 @@
    1000
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "nectar restaurante": {
   "keyword": "nectar restaurante",
@@ -6638,7 +7477,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1000,
   "cpc": 0.19,
@@ -6670,7 +7510,7 @@
    720
   ],
   "growth": 0.59,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "sabor nordestino": {
   "keyword": "sabor nordestino",
@@ -6678,7 +7518,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1000,
   "cpc": 0.16,
@@ -6710,7 +7551,7 @@
    1000
   ],
   "growth": 1.14,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "rufinos restaurante": {
   "keyword": "rufinos restaurante",
@@ -6718,7 +7559,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1000,
   "cpc": 0.08,
@@ -6750,7 +7592,7 @@
    880
   ],
   "growth": 0.81,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "churrascaria zona norte": {
   "keyword": "churrascaria zona norte",
@@ -6758,7 +7600,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1000,
   "cpc": 0.07,
@@ -6790,7 +7633,7 @@
    880
   ],
   "growth": 0.84,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "gula doces": {
   "keyword": "gula doces",
@@ -6798,7 +7641,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1000,
   "cpc": 0,
@@ -6830,7 +7674,7 @@
    880
   ],
   "growth": 0.64,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "mil confeitaria": {
   "keyword": "mil confeitaria",
@@ -6838,7 +7682,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1000,
   "cpc": 0.11,
@@ -6870,7 +7715,7 @@
    260
   ],
   "growth": 0.12,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "padaria vitória": {
   "keyword": "padaria vitória",
@@ -6878,7 +7723,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1000,
   "cpc": 0.16,
@@ -6910,7 +7756,7 @@
    1000
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "restaurante do mineiro": {
   "keyword": "restaurante do mineiro",
@@ -6918,7 +7764,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1000,
   "cpc": 0.2,
@@ -6950,7 +7797,7 @@
    1000
   ],
   "growth": 0.91,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "restaurante praça são lourenço": {
   "keyword": "restaurante praça são lourenço",
@@ -6958,7 +7805,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1000,
   "cpc": 0.21,
@@ -6990,7 +7838,7 @@
    1000
   ],
   "growth": 0.86,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "rico pão padaria artesanal": {
   "keyword": "rico pão padaria artesanal",
@@ -6998,7 +7846,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1000,
   "cpc": 0.06,
@@ -7030,7 +7879,7 @@
    1000
   ],
   "growth": 1.1,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "venancio bar": {
   "keyword": "venancio bar",
@@ -7038,7 +7887,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 1000,
   "cpc": 0,
@@ -7070,7 +7920,7 @@
    1300
   ],
   "growth": 0.87,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "sabor peruano": {
   "keyword": "sabor peruano",
@@ -7078,7 +7928,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 880,
   "cpc": 0.17,
@@ -7110,7 +7961,7 @@
    880
   ],
   "growth": 1.14,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "churrasquinho": {
   "keyword": "churrasquinho",
@@ -7118,7 +7969,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 880,
   "cpc": 0.13,
@@ -7150,7 +8002,7 @@
    720
   ],
   "growth": 0.91,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "cardápio do mcdonald's": {
   "keyword": "cardápio do mcdonald's",
@@ -7158,7 +8010,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 880,
   "cpc": 0.19,
@@ -7190,7 +8043,7 @@
    1300
   ],
   "growth": 1.37,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "restaurante praia grande": {
   "keyword": "restaurante praia grande",
@@ -7198,7 +8051,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 880,
   "cpc": 0.06,
@@ -7230,7 +8084,7 @@
    720
   ],
   "growth": 0.72,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "taberna": {
   "keyword": "taberna",
@@ -7238,7 +8092,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 880,
   "cpc": 0.07,
@@ -7270,7 +8125,7 @@
    720
   ],
   "growth": 0.9,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "restaurante boa vista": {
   "keyword": "restaurante boa vista",
@@ -7278,7 +8133,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 880,
   "cpc": 0.18,
@@ -7310,7 +8166,7 @@
    880
   ],
   "growth": 0.88,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "restaurante ribeirao preto": {
   "keyword": "restaurante ribeirao preto",
@@ -7318,7 +8174,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 880,
   "cpc": 0.05,
@@ -7350,7 +8207,7 @@
    590
   ],
   "growth": 0.63,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "restaurante em ribeirão preto": {
   "keyword": "restaurante em ribeirão preto",
@@ -7358,7 +8215,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 880,
   "cpc": 0.05,
@@ -7390,7 +8248,7 @@
    590
   ],
   "growth": 0.63,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "charco restaurante": {
   "keyword": "charco restaurante",
@@ -7398,7 +8256,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 880,
   "cpc": 0,
@@ -7430,7 +8289,7 @@
    590
   ],
   "growth": 0.45,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "restaurantes praia grande": {
   "keyword": "restaurantes praia grande",
@@ -7438,7 +8297,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 880,
   "cpc": 0.06,
@@ -7470,7 +8330,7 @@
    720
   ],
   "growth": 0.72,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "botanikafe jardins": {
   "keyword": "botanikafe jardins",
@@ -7478,7 +8338,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 880,
   "cpc": 0,
@@ -7510,7 +8371,7 @@
    720
   ],
   "growth": 0.48,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "churrascaria boi gaucho": {
   "keyword": "churrascaria boi gaucho",
@@ -7518,7 +8379,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 880,
   "cpc": 0.18,
@@ -7550,7 +8412,7 @@
    590
   ],
   "growth": 0.7,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "churrascaria estrela dos pampas": {
   "keyword": "churrascaria estrela dos pampas",
@@ -7558,7 +8420,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 880,
   "cpc": 0.05,
@@ -7590,7 +8453,7 @@
    880
   ],
   "growth": 1.71,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "fazemospao": {
   "keyword": "fazemospao",
@@ -7598,7 +8461,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 880,
   "cpc": 0,
@@ -7630,7 +8494,7 @@
    880
   ],
   "growth": 0.75,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "magdalena padaria artesanal": {
   "keyword": "magdalena padaria artesanal",
@@ -7638,7 +8502,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 880,
   "cpc": 0,
@@ -7670,7 +8535,7 @@
    880
   ],
   "growth": 0.96,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "michelin restaurantes": {
   "keyword": "michelin restaurantes",
@@ -7678,7 +8543,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 880,
   "cpc": 0.08,
@@ -7710,7 +8576,7 @@
    720
   ],
   "growth": 0.78,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "restaurante casa branca": {
   "keyword": "restaurante casa branca",
@@ -7718,7 +8584,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 880,
   "cpc": 0.1,
@@ -7750,7 +8617,7 @@
    480
   ],
   "growth": 0.72,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "restaurante dino": {
   "keyword": "restaurante dino",
@@ -7758,7 +8625,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 880,
   "cpc": 0.07,
@@ -7790,7 +8658,7 @@
    590
   ],
   "growth": 0.71,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "restaurante do gaucho": {
   "keyword": "restaurante do gaucho",
@@ -7798,7 +8666,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 880,
   "cpc": 0.24,
@@ -7830,7 +8699,7 @@
    720
   ],
   "growth": 0.45,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "restaurante do gaúcho": {
   "keyword": "restaurante do gaúcho",
@@ -7838,7 +8707,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 880,
   "cpc": 0.24,
@@ -7870,7 +8740,7 @@
    720
   ],
   "growth": 0.45,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "restaurante michelin": {
   "keyword": "restaurante michelin",
@@ -7878,7 +8748,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 880,
   "cpc": 0.08,
@@ -7910,7 +8781,7 @@
    720
   ],
   "growth": 0.78,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "restaurante recanto": {
   "keyword": "restaurante recanto",
@@ -7918,7 +8789,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 880,
   "cpc": 0.18,
@@ -7950,7 +8822,7 @@
    1000
   ],
   "growth": 2.42,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "restaurante hello kitty": {
   "keyword": "restaurante hello kitty",
@@ -7958,7 +8830,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 720,
   "cpc": 0.17,
@@ -7990,7 +8863,7 @@
    480
   ],
   "growth": 0.68,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "restaurante comida caseira": {
   "keyword": "restaurante comida caseira",
@@ -7998,7 +8871,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 720,
   "cpc": 0.1,
@@ -8030,7 +8904,7 @@
    720
   ],
   "growth": 1.22,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "restaurante bragança paulista": {
   "keyword": "restaurante bragança paulista",
@@ -8038,7 +8912,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 720,
   "cpc": 0.08,
@@ -8070,7 +8945,7 @@
    720
   ],
   "growth": 0.87,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "restaurante gaucho": {
   "keyword": "restaurante gaucho",
@@ -8078,7 +8953,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 720,
   "cpc": 0.14,
@@ -8110,7 +8986,7 @@
    590
   ],
   "growth": 0.94,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "bolos quadrado": {
   "keyword": "bolos quadrado",
@@ -8118,7 +8994,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 720,
   "cpc": 0.11,
@@ -8150,7 +9027,7 @@
    590
   ],
   "growth": 0.79,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "churrascaria do bosque": {
   "keyword": "churrascaria do bosque",
@@ -8158,7 +9035,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 720,
   "cpc": 0,
@@ -8190,7 +9068,7 @@
    720
   ],
   "growth": 0.77,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "churrascaria gaucho": {
   "keyword": "churrascaria gaucho",
@@ -8198,7 +9076,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 720,
   "cpc": 0.12,
@@ -8230,7 +9109,7 @@
    880
   ],
   "growth": 0.89,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "paty albuquerque confeitaria": {
   "keyword": "paty albuquerque confeitaria",
@@ -8238,7 +9117,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 720,
   "cpc": 0.05,
@@ -8270,7 +9150,7 @@
    1300
   ],
   "growth": 2.18,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "picchi restaurante": {
   "keyword": "picchi restaurante",
@@ -8278,7 +9158,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 720,
   "cpc": 0,
@@ -8310,7 +9191,7 @@
    320
   ],
   "growth": 0.5,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "recanto do sabor": {
   "keyword": "recanto do sabor",
@@ -8318,7 +9199,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 720,
   "cpc": 0.08,
@@ -8350,7 +9232,7 @@
    590
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "restaurante central": {
   "keyword": "restaurante central",
@@ -8358,7 +9240,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 720,
   "cpc": 0.09,
@@ -8390,7 +9273,7 @@
    590
   ],
   "growth": 0.74,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "restaurante e": {
   "keyword": "restaurante e",
@@ -8398,7 +9281,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 720,
   "cpc": 0,
@@ -8430,7 +9314,7 @@
    90
   ],
   "growth": 0.46,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "restaurante erick jacquin": {
   "keyword": "restaurante erick jacquin",
@@ -8438,7 +9322,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 720,
   "cpc": 0.08,
@@ -8470,7 +9355,7 @@
    480
   ],
   "growth": 0.55,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "restaurante gael": {
   "keyword": "restaurante gael",
@@ -8478,7 +9363,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 720,
   "cpc": 0,
@@ -8510,7 +9396,7 @@
    720
   ],
   "growth": 0.77,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "roi restaurante": {
   "keyword": "roi restaurante",
@@ -8518,7 +9404,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 720,
   "cpc": 0,
@@ -8550,7 +9437,7 @@
    320
   ],
   "growth": 0.34,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "si senor rodizio": {
   "keyword": "si senor rodizio",
@@ -8558,7 +9445,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 720,
   "cpc": 0.12,
@@ -8590,7 +9478,7 @@
    590
   ],
   "growth": 0.55,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "pizza nostra": {
   "keyword": "pizza nostra",
@@ -8598,7 +9486,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 590,
   "cpc": 0.18,
@@ -8630,7 +9519,7 @@
    590
   ],
   "growth": 0.87,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "cardápio burger king": {
   "keyword": "cardápio burger king",
@@ -8638,7 +9527,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 590,
   "cpc": 0.22,
@@ -8670,7 +9560,7 @@
    720
   ],
   "growth": 0.88,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "burger king cardápio": {
   "keyword": "burger king cardápio",
@@ -8678,7 +9568,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 590,
   "cpc": 0.21,
@@ -8710,7 +9601,7 @@
    590
   ],
   "growth": 0.87,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "gaucho restaurante": {
   "keyword": "gaucho restaurante",
@@ -8718,7 +9609,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 590,
   "cpc": 0.19,
@@ -8750,7 +9642,7 @@
    720
   ],
   "growth": 1.23,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "aizome restaurante": {
   "keyword": "aizome restaurante",
@@ -8758,7 +9650,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 590,
   "cpc": 0.14,
@@ -8790,7 +9683,7 @@
    590
   ],
   "growth": 1.04,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "cardapio giraffas": {
   "keyword": "cardapio giraffas",
@@ -8798,7 +9691,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 590,
   "cpc": 0.23,
@@ -8830,7 +9724,7 @@
    480
   ],
   "growth": 0.87,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "churrascaria vivano": {
   "keyword": "churrascaria vivano",
@@ -8838,7 +9732,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 590,
   "cpc": 0,
@@ -8870,7 +9765,7 @@
    480
   ],
   "growth": 0.58,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "clementino padaria artesanal": {
   "keyword": "clementino padaria artesanal",
@@ -8878,7 +9773,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 590,
   "cpc": 0,
@@ -8910,7 +9806,7 @@
    590
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "com c alma padaria artesanal": {
   "keyword": "com c alma padaria artesanal",
@@ -8918,7 +9814,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 590,
   "cpc": 0.06,
@@ -8950,7 +9847,7 @@
    590
   ],
   "growth": 1.07,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "filone padaria artesanal": {
   "keyword": "filone padaria artesanal",
@@ -8958,7 +9855,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 590,
   "cpc": 0,
@@ -8990,7 +9888,7 @@
    1000
   ],
   "growth": 3.38,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "garoupa restaurante": {
   "keyword": "garoupa restaurante",
@@ -8998,7 +9896,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 590,
   "cpc": 0,
@@ -9030,7 +9929,7 @@
    590
   ],
   "growth": 0.67,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "helena rizzo restaurante": {
   "keyword": "helena rizzo restaurante",
@@ -9038,7 +9937,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 590,
   "cpc": 0.05,
@@ -9070,7 +9970,7 @@
    880
   ],
   "growth": 1.03,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "itoya sushi vila maria": {
   "keyword": "itoya sushi vila maria",
@@ -9078,7 +9978,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 590,
   "cpc": 0,
@@ -9110,7 +10011,7 @@
    110
   ],
   "growth": 0.3,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "mandacaru restaurante": {
   "keyword": "mandacaru restaurante",
@@ -9118,7 +10019,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 590,
   "cpc": 0.08,
@@ -9150,7 +10052,7 @@
    590
   ],
   "growth": 1.14,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "manjericão restaurante": {
   "keyword": "manjericão restaurante",
@@ -9158,7 +10060,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 590,
   "cpc": 0,
@@ -9190,7 +10093,7 @@
    590
   ],
   "growth": 1.98,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "padaria delícia": {
   "keyword": "padaria delícia",
@@ -9198,7 +10101,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 590,
   "cpc": 0.18,
@@ -9230,7 +10134,7 @@
    590
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "restaurante colonial": {
   "keyword": "restaurante colonial",
@@ -9238,7 +10142,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 590,
   "cpc": 0.19,
@@ -9270,7 +10175,7 @@
    590
   ],
   "growth": 0.71,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "restaurante cruzeiro": {
   "keyword": "restaurante cruzeiro",
@@ -9278,7 +10183,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 590,
   "cpc": 0.08,
@@ -9310,7 +10216,7 @@
    480
   ],
   "growth": 0.76,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "restaurante da maria": {
   "keyword": "restaurante da maria",
@@ -9318,7 +10224,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 590,
   "cpc": 0,
@@ -9350,7 +10257,7 @@
    720
   ],
   "growth": 0.94,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "restaurante guanabara": {
   "keyword": "restaurante guanabara",
@@ -9358,7 +10265,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 590,
   "cpc": 0.08,
@@ -9390,7 +10298,7 @@
    480
   ],
   "growth": 1.0,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "restaurante o farol": {
   "keyword": "restaurante o farol",
@@ -9398,7 +10306,8 @@
   "first_seen": "2026-12-12",
   "seen": [
    "2026-12-12",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-30"
   ],
   "volume": 590,
   "cpc": 0.18,
@@ -9430,7 +10339,7 @@
    880
   ],
   "growth": 3.61,
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-30"
  },
  "sapateiro": {
   "keyword": "sapateiro",
