@@ -285,6 +285,16 @@
     "supply check failed for 'salão de festa para casamento': Task error 40102: No Search Results.",
     "5_comida_eventos: supply checks done: 27"
    ]
+  },
+  {
+   "date": "2026-12-31",
+   "category": "6_bens_reparos",
+   "status": "error",
+   "cost": 0.0,
+   "log": [
+    "run 2026-12-31T17:18:56Z",
+    "ERROR: RuntimeError: Task error 50301: cURL error 28: Failed to connect to 88.198.134.78 port 765 after 35630 ms: Couldn't connect to server (see https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://oauth2.googleapis.com/token"
+   ]
   }
  ],
  "spend": {
