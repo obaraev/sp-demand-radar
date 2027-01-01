@@ -1,14 +1,15 @@
 {
- "updated": "2026-12-31T17:19Z",
+ "updated": "2027-01-01T17:34Z",
  "mock": false,
- "category_today": "6_bens_reparos",
- "status": "error",
+ "category_today": "7_auto_servicos",
+ "status": "ok",
  "keywords_tracked": 3688,
- "supply_checked": 2084,
- "spend_month": 5.04,
+ "supply_checked": 2122,
+ "spend_month": 0.15,
  "budget_month": 15,
  "spend_by_month": {
-  "2026-12": 5.04
+  "2026-12": 5.04,
+  "2027-01": 0.152
  },
  "categories": [
   "1_casa_reforma",
@@ -21,18 +22,6 @@
   "8_b2b_empresas"
  ],
  "recent_runs": [
-  {
-   "date": "2026-12-18",
-   "category": "1_casa_reforma",
-   "status": "ok",
-   "cost": 0.15,
-   "log": [
-    "run 2026-12-18T15:50:23Z",
-    "1_casa_reforma: 12524 suggestions, 400 kept after filters, 0 unadvertised",
-    "supply check failed for 'desentupidor de cano de esgoto': Task error 40102: No Search Results.",
-    "1_casa_reforma: supply checks done: 29"
-   ]
-  },
   {
    "date": "2026-12-19",
    "category": "2_saude_beleza",
@@ -186,6 +175,18 @@
    "log": [
     "run 2026-12-31T17:18:56Z",
     "ERROR: RuntimeError: Task error 50301: cURL error 28: Failed to connect to 88.198.134.78 port 765 after 35630 ms: Couldn't connect to server (see https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://oauth2.googleapis.com/token"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "category": "7_auto_servicos",
+   "status": "ok",
+   "cost": 0.152,
+   "log": [
+    "run 2027-01-01T17:33:46Z",
+    "7_auto_servicos: 9083 suggestions, 400 kept after filters, 4 unadvertised",
+    "supply check failed for 'blindagem nivel 3a': Task error 40102: No Search Results.",
+    "7_auto_servicos: supply checks done: 29"
    ]
   }
  ]
