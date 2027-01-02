@@ -91,6 +91,13 @@
   "growth": 1.06
  },
  {
+  "keyword": "sso medicina ocupacional",
+  "category": "8_b2b_empresas",
+  "volume": 2900,
+  "cpc": 0.99,
+  "growth": 9.89
+ },
+ {
   "keyword": "santo sofa",
   "category": "6_bens_reparos",
   "volume": 2400,
@@ -658,6 +665,27 @@
   "growth": 1.33
  },
  {
+  "keyword": "software erp oracle",
+  "category": "8_b2b_empresas",
+  "volume": 210,
+  "cpc": 5.04,
+  "growth": 0.66
+ },
+ {
+  "keyword": "ogura contabilidade",
+  "category": "8_b2b_empresas",
+  "volume": 210,
+  "cpc": 3.94,
+  "growth": 0.89
+ },
+ {
+  "keyword": "irko contabil",
+  "category": "8_b2b_empresas",
+  "volume": 210,
+  "cpc": 3.4,
+  "growth": 1.38
+ },
+ {
   "keyword": "mix moveis shopping d",
   "category": "6_bens_reparos",
   "volume": 170,
@@ -719,6 +747,13 @@
   "volume": 170,
   "cpc": 0.7,
   "growth": 1.67
+ },
+ {
+  "keyword": "tradução juramentada fast translation",
+  "category": "8_b2b_empresas",
+  "volume": 170,
+  "cpc": 2.22,
+  "growth": 2.47
  },
  {
   "keyword": "jóias brasil",
@@ -1013,40 +1048,5 @@
   "volume": 70,
   "cpc": 3.28,
   "growth": 1.0
- },
- {
-  "keyword": "marc blindados",
-  "category": "7_auto_servicos",
-  "volume": 70,
-  "cpc": 2.82,
-  "growth": 0.92
- },
- {
-  "keyword": "marc blindagem",
-  "category": "7_auto_servicos",
-  "volume": 70,
-  "cpc": 2.82,
-  "growth": 0.92
- },
- {
-  "keyword": "grafeno blindagem",
-  "category": "7_auto_servicos",
-  "volume": 70,
-  "cpc": 1.17,
-  "growth": 0.84
- },
- {
-  "keyword": "carbon blindagens",
-  "category": "7_auto_servicos",
-  "volume": 70,
-  "cpc": 1.08,
-  "growth": 1.11
- },
- {
-  "keyword": "supley laboratório",
-  "category": "2_saude_beleza",
-  "volume": 70,
-  "cpc": 1.78,
-  "growth": 1.13
  }
 ]
